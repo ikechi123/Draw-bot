@@ -1,0 +1,25 @@
+# DrawBot evaluation protocol v1
+
+Declared before running model comparisons. Scores are regulation-time full-time outcomes. Only the three initial leagues with verified data are modelled. Same-date matches are processed as one batch: none of that day's results can affect any of that day's features, even when times are present. All cutoffs are UTC date boundaries; source kickoff zones are unknown.
+
+- Training: records before 2020-07-01.
+- Validation: 2020-07-01 inclusive to 2022-07-01 exclusive.
+- Gap: 2022-07-01 inclusive to 2024-07-01 exclusive is used only for pre-test coefficient refit and causal state updates, never candidate selection.
+- Final test: 2024-07-01 inclusive to 2025-07-01 exclusive.
+- Later data: live-model refit only, never used to select models or report the final test.
+- Missing league-seasons are retained as coverage gaps, not invented or filled from another league.
+- Each eligible forecast needs 200 prior league matches and 5 prior appearances for both teams; excluded cold starts are counted. Promoted/unknown teams are withheld until enough history exists.
+
+Fixed candidate budget (no search): smoothed expanding league draw frequency; ridge-regularized, time-weighted attack/defence Poisson; the same model with Dixon–Coles rho fixed at -0.05; pooled logistic with league indicators; independent league logistic. Logistic C=1, unweighted classes, standardization fitted only on the training partition. Poisson uses a 365-day half-life, four-year history, ridge=10, and monthly expanding refits. Unknown teams inherit neutral Poisson strengths but fail forecast eligibility until minimum appearances. Logistic features describe expected goals/balance, Elo gap, long and recent attack/defence, home/away context, league baseline and sample size.
+
+The best global candidate by validation Brier score (log loss breaks ties) replaces the baseline only when its Brier improvement is at least 0.001 and the 95% upper bound of its paired date-block-bootstrap difference from baseline is below zero (200 resamples, seed 1729, at least 10 date blocks). Otherwise the simpler baseline is retained. This conservative gate was declared before comparisons; it is not a claim of statistical confirmation after model search. League-specific validation results are reported. Logistic coefficients are refitted with all eligible pre-test records then held fixed for final test. Historical feature states continue expanding using only results strictly before each prediction day. No recalibration is fitted in v1: logistic is naturally probabilistic, Poisson is a probability distribution, and empirical reliability is measured, not asserted. A calibration transformation needs a separately budgeted future study. This is a research probability estimate, not a claim of validated calibration.
+
+Final test is evaluated once per invocation with the predeclared deterministic selection rule; reruns reproduce the same protocol and must not be used for tuning. Running multiple changed protocols would compromise independence. Sportbot historical exploration, if reused, would further reduce independence; inspect its audit report. No positive performance or profitability is a completion requirement.
+
+Report Brier, binary log loss, probability-band reliability with Wilson intervals, league and season subsets, and fixed-seed 95% date-block-bootstrap intervals for Brier and log loss. Intervals describe sampling variability; they are not individual forecast confidence. Performance stability is shown by season/month. Benchmarks are calculated on identical eligible fixtures. Historical odds are benchmarked only when all H/D/A values are present and valid; absent/unknown timestamps prohibit early-price profitability claims. No BET status is permitted. Positive expected value can produce RESEARCH only, subject to odds freshness and data gates.
+
+Feature heuristics are fixed statistical priors, not invented observations: Beta(8.4,21.6) initial draw-rate prior, 20-match shrinkage of team scoring to historical league scoring, and Elo 1500/K=20/home advantage=60. Reported performance determines whether these features help. Optional injuries, incentives, head-to-head, standings, weather, tactical data and partial pooling are deferred without reliable timestamped evidence.
+
+Live forecasts with verified league results older than 60 days at fixture date are PASS with probability withheld. A cached historical archive is not evidence of current team strength. Dates after the final report period are used in deployment refits only; they are not advertised as independently held out after fitting. Some later archives were previously inspected in Sportbot; the final test is out of sample for this pipeline but is not a pristine prospective assessment.
+
+After the first evaluation, `refresh_artifact` reuses the selected candidate and refits deployment coefficients on verified updated data. It does not rerun selection or evaluate final-test outcomes. The original selection dataset hash is retained, and unknown model/protocol identifiers are rejected.

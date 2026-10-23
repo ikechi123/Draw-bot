@@ -1,0 +1,149 @@
+{
+  "updated_at": "2026-10-23T15:19:14.558242+00:00",
+  "outcomes": [
+    {
+      "league": "EN2",
+      "season": "2018-19",
+      "status": "downloaded",
+      "path": "/workspace/Draw-bot/data/raw/openfootball/2018-19/en.2.json"
+    },
+    {
+      "league": "EN2",
+      "season": "2019-20",
+      "status": "downloaded",
+      "path": "/workspace/Draw-bot/data/raw/openfootball/2019-20/en.2.json"
+    },
+    {
+      "league": "EN2",
+      "season": "2020-21",
+      "status": "downloaded",
+      "path": "/workspace/Draw-bot/data/raw/openfootball/2020-21/en.2.json"
+    },
+    {
+      "league": "EN2",
+      "season": "2021-22",
+      "status": "downloaded",
+      "path": "/workspace/Draw-bot/data/raw/openfootball/2021-22/en.2.json"
+    },
+    {
+      "league": "EN2",
+      "season": "2022-23",
+      "status": "downloaded",
+      "path": "/workspace/Draw-bot/data/raw/openfootball/2022-23/en.2.json"
+    },
+    {
+      "league": "EN2",
+      "season": "2023-24",
+      "status": "downloaded",
+      "path": "/workspace/Draw-bot/data/raw/openfootball/2023-24/en.2.json"
+    },
+    {
+      "league": "EN2",
+      "season": "2024-25",
+      "status": "downloaded",
+      "path": "/workspace/Draw-bot/data/raw/openfootball/2024-25/en.2.json"
+    },
+    {
+      "league": "EN2",
+      "season": "2025-26",
+      "status": "downloaded",
+      "path": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json"
+    },
+    {
+      "league": "FR2",
+      "season": "2018-19",
+      "status": "downloaded",
+      "path": "/workspace/Draw-bot/data/raw/openfootball/2018-19/fr.2.json"
+    },
+    {
+      "league": "FR2",
+      "season": "2019-20",
+      "status": "downloaded",
+      "path": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json"
+    },
+    {
+      "league": "FR2",
+      "season": "2020-21",
+      "status": "downloaded",
+      "path": "/workspace/Draw-bot/data/raw/openfootball/2020-21/fr.2.json"
+    },
+    {
+      "league": "FR2",
+      "season": "2021-22",
+      "status": "error",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "league": "FR2",
+      "season": "2022-23",
+      "status": "error",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "league": "FR2",
+      "season": "2023-24",
+      "status": "error",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "league": "FR2",
+      "season": "2024-25",
+      "status": "downloaded",
+      "path": "/workspace/Draw-bot/data/raw/openfootball/2024-25/fr.2.json"
+    },
+    {
+      "league": "FR2",
+      "season": "2025-26",
+      "status": "downloaded",
+      "path": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json"
+    },
+    {
+      "league": "IT2",
+      "season": "2018-19",
+      "status": "downloaded",
+      "path": "/workspace/Draw-bot/data/raw/openfootball/2018-19/it.2.json"
+    },
+    {
+      "league": "IT2",
+      "season": "2019-20",
+      "status": "downloaded",
+      "path": "/workspace/Draw-bot/data/raw/openfootball/2019-20/it.2.json"
+    },
+    {
+      "league": "IT2",
+      "season": "2020-21",
+      "status": "downloaded",
+      "path": "/workspace/Draw-bot/data/raw/openfootball/2020-21/it.2.json"
+    },
+    {
+      "league": "IT2",
+      "season": "2021-22",
+      "status": "error",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "league": "IT2",
+      "season": "2022-23",
+      "status": "error",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "league": "IT2",
+      "season": "2023-24",
+      "status": "error",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "league": "IT2",
+      "season": "2024-25",
+      "status": "downloaded",
+      "path": "/workspace/Draw-bot/data/raw/openfootball/2024-25/it.2.json"
+    },
+    {
+      "league": "IT2",
+      "season": "2025-26",
+      "status": "downloaded",
+      "path": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json"
+    }
+  ]
+}

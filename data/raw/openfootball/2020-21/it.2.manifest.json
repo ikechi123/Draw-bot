@@ -1,0 +1,13 @@
+{
+  "source_name": "openfootball/football.json",
+  "source_url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2020-21/it.2.json",
+  "downloaded_at": "2026-10-23T15:19:12.918256+00:00",
+  "sha256": "757d914ba0e95aaf014d99b9909d0174d0de1d2357b308daaf0aead2231f0ed5",
+  "data_version": "757d914ba0e95aaf014d99b9909d0174d0de1d2357b308daaf0aead2231f0ed5",
+  "competition": "IT2",
+  "season": "2020-21",
+  "bytes": 115792,
+  "etag": "\"334ea82fffe04ff906956841c74a1d93db3eec703a3d1922d0e1a294d13599b9\"",
+  "coverage": "Regular-season full-time results after conservative exclusions; no odds",
+  "license": "Upstream public domain/CC0 football data; see docs/SOURCES.md"
+}

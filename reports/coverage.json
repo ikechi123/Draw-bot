@@ -1,0 +1,167 @@
+[
+  {
+    "league": "IT2",
+    "name": "Italy — Serie B",
+    "training_ready": true,
+    "completed_matches": 1762,
+    "seasons": [
+      "2018-19",
+      "2019-20",
+      "2020-21",
+      "2024-25",
+      "2025-26"
+    ],
+    "first_date": "2018-08-24 00:00:00+00:00",
+    "last_date": "2026-03-17 00:00:00+00:00",
+    "matches_with_draw_odds": 0,
+    "missing_fields": [
+      "known historical odds timestamps",
+      "verified injury/lineup/xG data",
+      "neutral/awarded flags"
+    ],
+    "note": "Date-only; strict prior-date features; regular numbered matchdays only"
+  },
+  {
+    "league": "FR2",
+    "name": "France — Ligue 2",
+    "training_ready": true,
+    "completed_matches": 1452,
+    "seasons": [
+      "2018-19",
+      "2019-20",
+      "2020-21",
+      "2024-25",
+      "2025-26"
+    ],
+    "first_date": "2018-07-27 00:00:00+00:00",
+    "last_date": "2025-11-03 00:00:00+00:00",
+    "matches_with_draw_odds": 0,
+    "missing_fields": [
+      "known historical odds timestamps",
+      "verified injury/lineup/xG data",
+      "neutral/awarded flags"
+    ],
+    "note": "Date-only; strict prior-date features; regular numbered matchdays only"
+  },
+  {
+    "league": "EN2",
+    "name": "England — Championship",
+    "training_ready": true,
+    "completed_matches": 4381,
+    "seasons": [
+      "2018-19",
+      "2019-20",
+      "2020-21",
+      "2021-22",
+      "2022-23",
+      "2023-24",
+      "2024-25",
+      "2025-26"
+    ],
+    "first_date": "2018-08-03 00:00:00+00:00",
+    "last_date": "2026-05-02 00:00:00+00:00",
+    "matches_with_draw_odds": 1104,
+    "missing_fields": [
+      "known historical odds timestamps",
+      "verified injury/lineup/xG data",
+      "neutral/awarded flags"
+    ],
+    "note": "Date-only; strict prior-date features; regular numbered matchdays only"
+  },
+  {
+    "league": "IR1",
+    "name": "Iran — Persian Gulf Pro League",
+    "training_ready": false,
+    "completed_matches": 0,
+    "seasons": [],
+    "first_date": null,
+    "last_date": null,
+    "matches_with_draw_odds": 0,
+    "missing_fields": [
+      "known historical odds timestamps",
+      "verified injury/lineup/xG data",
+      "neutral/awarded flags"
+    ],
+    "note": "Pending verified downloadable source; no forecasts"
+  },
+  {
+    "league": "AR2",
+    "name": "Argentina — Primera Nacional",
+    "training_ready": false,
+    "completed_matches": 0,
+    "seasons": [],
+    "first_date": null,
+    "last_date": null,
+    "matches_with_draw_odds": 0,
+    "missing_fields": [
+      "known historical odds timestamps",
+      "verified injury/lineup/xG data",
+      "neutral/awarded flags"
+    ],
+    "note": "Pending verified downloadable source; no forecasts"
+  },
+  {
+    "league": "AR4",
+    "name": "Argentina — Primera C",
+    "training_ready": false,
+    "completed_matches": 0,
+    "seasons": [],
+    "first_date": null,
+    "last_date": null,
+    "matches_with_draw_odds": 0,
+    "missing_fields": [
+      "known historical odds timestamps",
+      "verified injury/lineup/xG data",
+      "neutral/awarded flags"
+    ],
+    "note": "Pending verified downloadable source; no forecasts"
+  },
+  {
+    "league": "IT3A",
+    "name": "Italy — Serie C, Group A",
+    "training_ready": false,
+    "completed_matches": 0,
+    "seasons": [],
+    "first_date": null,
+    "last_date": null,
+    "matches_with_draw_odds": 0,
+    "missing_fields": [
+      "known historical odds timestamps",
+      "verified injury/lineup/xG data",
+      "neutral/awarded flags"
+    ],
+    "note": "Pending verified downloadable source; no forecasts"
+  },
+  {
+    "league": "ZA1",
+    "name": "South Africa — Premier Soccer League",
+    "training_ready": false,
+    "completed_matches": 0,
+    "seasons": [],
+    "first_date": null,
+    "last_date": null,
+    "matches_with_draw_odds": 0,
+    "missing_fields": [
+      "known historical odds timestamps",
+      "verified injury/lineup/xG data",
+      "neutral/awarded flags"
+    ],
+    "note": "Pending verified downloadable source; no forecasts"
+  },
+  {
+    "league": "KE1",
+    "name": "Kenya — Premier League",
+    "training_ready": false,
+    "completed_matches": 0,
+    "seasons": [],
+    "first_date": null,
+    "last_date": null,
+    "matches_with_draw_odds": 0,
+    "missing_fields": [
+      "known historical odds timestamps",
+      "verified injury/lineup/xG data",
+      "neutral/awarded flags"
+    ],
+    "note": "Pending verified downloadable source; no forecasts"
+  }
+]

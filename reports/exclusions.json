@@ -1,0 +1,3986 @@
+[
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/it.2.json",
+    "row": 12,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2018-09-01",
+    "home": "Cosenza Calcio",
+    "away": "Hellas Verona"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/it.2.json",
+    "row": 343,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2019-06-05",
+    "home": "US Salernitana 1919",
+    "away": "Venezia FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/it.2.json",
+    "row": 344,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2019-06-09",
+    "home": "Venezia FC",
+    "away": "US Salernitana 1919"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/it.2.json",
+    "row": 345,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2019-05-17",
+    "home": "Spezia Calcio",
+    "away": "AS Cittadella"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/it.2.json",
+    "row": 346,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2019-05-18",
+    "home": "Hellas Verona",
+    "away": "AC Perugia Calcio"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/it.2.json",
+    "row": 347,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2019-05-21",
+    "home": "AS Cittadella",
+    "away": "Benevento Calcio"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/it.2.json",
+    "row": 348,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2019-05-22",
+    "home": "Hellas Verona",
+    "away": "Delfino Pescara"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/it.2.json",
+    "row": 349,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2019-05-25",
+    "home": "Benevento Calcio",
+    "away": "AS Cittadella"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/it.2.json",
+    "row": 350,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2019-05-26",
+    "home": "Delfino Pescara",
+    "away": "Hellas Verona"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/it.2.json",
+    "row": 351,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2019-05-30",
+    "home": "AS Cittadella",
+    "away": "Hellas Verona"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/it.2.json",
+    "row": 352,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2019-06-02",
+    "home": "Hellas Verona",
+    "away": "AS Cittadella"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/en.2.json",
+    "row": 529,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2019-04-27",
+    "home": "Bolton Wanderers",
+    "away": "Brentford FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/it.2.json",
+    "row": 381,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2020-08-10",
+    "home": "Delfino Pescara",
+    "away": "AC Perugia Calcio"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/it.2.json",
+    "row": 382,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2020-08-14",
+    "home": "AC Perugia Calcio",
+    "away": "Delfino Pescara"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/it.2.json",
+    "row": 383,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2020-08-04",
+    "home": "Chievo Verona",
+    "away": "Empoli FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/it.2.json",
+    "row": 384,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2020-08-05",
+    "home": "AS Cittadella",
+    "away": "Frosinone Calcio"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/it.2.json",
+    "row": 385,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2020-08-08",
+    "home": "Chievo Verona",
+    "away": "Spezia Calcio"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/it.2.json",
+    "row": 386,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2020-08-09",
+    "home": "Frosinone Calcio",
+    "away": "Pordenone Calcio"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/it.2.json",
+    "row": 387,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2020-08-11",
+    "home": "Spezia Calcio",
+    "away": "Chievo Verona"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/it.2.json",
+    "row": 388,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2020-08-12",
+    "home": "Pordenone Calcio",
+    "away": "Frosinone Calcio"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/it.2.json",
+    "row": 389,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2020-08-16",
+    "home": "Frosinone Calcio",
+    "away": "Spezia Calcio"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/it.2.json",
+    "row": 390,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2020-08-20",
+    "home": "Spezia Calcio",
+    "away": "Frosinone Calcio"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 281,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-03-13",
+    "home": "AS Nancy Lorraine",
+    "away": "AC Ajaccio"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 282,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-03-13",
+    "home": "EA Guingamp",
+    "away": "Chamois Niortais"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 283,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-03-13",
+    "home": "Paris FC",
+    "away": "LB Châteauroux"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 284,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-03-13",
+    "home": "FC Sochaux",
+    "away": "FC Chambly"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 285,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-03-13",
+    "home": "Valenciennes FC",
+    "away": "SM Caen"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 286,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-03-13",
+    "home": "Le Mans FC",
+    "away": "ESTAC Troyes"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 287,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-03-13",
+    "home": "Rodez AF",
+    "away": "Clermont Foot 63"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 288,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-03-13",
+    "home": "US Orléans",
+    "away": "Grenoble Foot 38"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 289,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-03-14",
+    "home": "AJ Auxerre",
+    "away": "RC Lens"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 290,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-03-16",
+    "home": "FC Lorient",
+    "away": "Havre AC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 291,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-03-20",
+    "home": "AC Ajaccio",
+    "away": "FC Sochaux"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 292,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-03-20",
+    "home": "Havre AC",
+    "away": "Valenciennes FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 293,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-03-20",
+    "home": "Clermont Foot 63",
+    "away": "EA Guingamp"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 294,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-03-20",
+    "home": "FC Chambly",
+    "away": "Rodez AF"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 295,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-03-20",
+    "home": "Chamois Niortais",
+    "away": "Le Mans FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 296,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-03-20",
+    "home": "Grenoble Foot 38",
+    "away": "AJ Auxerre"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 297,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-03-20",
+    "home": "LB Châteauroux",
+    "away": "US Orléans"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 298,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-03-20",
+    "home": "SM Caen",
+    "away": "Paris FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 299,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-03-21",
+    "home": "ESTAC Troyes",
+    "away": "FC Lorient"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 300,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-03-23",
+    "home": "RC Lens",
+    "away": "AS Nancy Lorraine"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 301,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-03",
+    "home": "AJ Auxerre",
+    "away": "LB Châteauroux"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 302,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-03",
+    "home": "AS Nancy Lorraine",
+    "away": "Havre AC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 303,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-03",
+    "home": "EA Guingamp",
+    "away": "FC Chambly"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 304,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-03",
+    "home": "FC Lorient",
+    "away": "RC Lens"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 305,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-03",
+    "home": "Paris FC",
+    "away": "Grenoble Foot 38"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 306,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-03",
+    "home": "FC Sochaux",
+    "away": "Chamois Niortais"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 307,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-03",
+    "home": "Valenciennes FC",
+    "away": "ESTAC Troyes"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 308,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-03",
+    "home": "Le Mans FC",
+    "away": "Clermont Foot 63"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 309,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-03",
+    "home": "Rodez AF",
+    "away": "AC Ajaccio"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 310,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-03",
+    "home": "US Orléans",
+    "away": "SM Caen"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 311,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-10",
+    "home": "AC Ajaccio",
+    "away": "EA Guingamp"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 312,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-10",
+    "home": "Havre AC",
+    "away": "FC Sochaux"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 313,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-10",
+    "home": "Clermont Foot 63",
+    "away": "FC Chambly"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 314,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-10",
+    "home": "ESTAC Troyes",
+    "away": "AS Nancy Lorraine"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 315,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-10",
+    "home": "Chamois Niortais",
+    "away": "FC Lorient"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 316,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-10",
+    "home": "Paris FC",
+    "away": "US Orléans"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 317,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-10",
+    "home": "Grenoble Foot 38",
+    "away": "Le Mans FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 318,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-10",
+    "home": "LB Châteauroux",
+    "away": "Valenciennes FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 319,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-10",
+    "home": "RC Lens",
+    "away": "Rodez AF"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 320,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-10",
+    "home": "SM Caen",
+    "away": "AJ Auxerre"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 321,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-17",
+    "home": "AJ Auxerre",
+    "away": "Paris FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 322,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-17",
+    "home": "AS Nancy Lorraine",
+    "away": "Grenoble Foot 38"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 323,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-17",
+    "home": "Clermont Foot 63",
+    "away": "AC Ajaccio"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 324,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-17",
+    "home": "EA Guingamp",
+    "away": "Havre AC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 325,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-17",
+    "home": "FC Chambly",
+    "away": "ESTAC Troyes"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 326,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-17",
+    "home": "FC Lorient",
+    "away": "LB Châteauroux"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 327,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-17",
+    "home": "FC Sochaux",
+    "away": "RC Lens"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 328,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-17",
+    "home": "Valenciennes FC",
+    "away": "US Orléans"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 329,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-17",
+    "home": "Le Mans FC",
+    "away": "SM Caen"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 330,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-17",
+    "home": "Rodez AF",
+    "away": "Chamois Niortais"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 331,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-21",
+    "home": "AC Ajaccio",
+    "away": "FC Chambly"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 332,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-21",
+    "home": "Havre AC",
+    "away": "Rodez AF"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 333,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-21",
+    "home": "ESTAC Troyes",
+    "away": "FC Sochaux"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 334,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-21",
+    "home": "Chamois Niortais",
+    "away": "Clermont Foot 63"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 335,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-21",
+    "home": "Paris FC",
+    "away": "AS Nancy Lorraine"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 336,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-21",
+    "home": "Grenoble Foot 38",
+    "away": "FC Lorient"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 337,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-21",
+    "home": "LB Châteauroux",
+    "away": "Le Mans FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 338,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-21",
+    "home": "RC Lens",
+    "away": "Valenciennes FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 339,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-21",
+    "home": "SM Caen",
+    "away": "EA Guingamp"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 340,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-21",
+    "home": "US Orléans",
+    "away": "AJ Auxerre"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 341,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-24",
+    "home": "AC Ajaccio",
+    "away": "Chamois Niortais"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 342,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-24",
+    "home": "AS Nancy Lorraine",
+    "away": "SM Caen"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 343,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-24",
+    "home": "Clermont Foot 63",
+    "away": "Grenoble Foot 38"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 344,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-24",
+    "home": "EA Guingamp",
+    "away": "Paris FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 345,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-24",
+    "home": "FC Chambly",
+    "away": "RC Lens"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 346,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-24",
+    "home": "FC Lorient",
+    "away": "US Orléans"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 347,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-24",
+    "home": "FC Sochaux",
+    "away": "LB Châteauroux"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 348,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-24",
+    "home": "Valenciennes FC",
+    "away": "AJ Auxerre"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 349,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-24",
+    "home": "Le Mans FC",
+    "away": "Havre AC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 350,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-04-24",
+    "home": "Rodez AF",
+    "away": "ESTAC Troyes"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 351,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-05-01",
+    "home": "Havre AC",
+    "away": "Clermont Foot 63"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 352,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-05-01",
+    "home": "AJ Auxerre",
+    "away": "FC Lorient"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 353,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-05-01",
+    "home": "ESTAC Troyes",
+    "away": "EA Guingamp"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 354,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-05-01",
+    "home": "Chamois Niortais",
+    "away": "FC Chambly"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 355,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-05-01",
+    "home": "Paris FC",
+    "away": "Valenciennes FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 356,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-05-01",
+    "home": "Grenoble Foot 38",
+    "away": "FC Sochaux"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 357,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-05-01",
+    "home": "LB Châteauroux",
+    "away": "AS Nancy Lorraine"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 358,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-05-01",
+    "home": "RC Lens",
+    "away": "AC Ajaccio"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 359,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-05-01",
+    "home": "SM Caen",
+    "away": "Rodez AF"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 360,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-05-01",
+    "home": "US Orléans",
+    "away": "Le Mans FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 361,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-05-08",
+    "home": "AC Ajaccio",
+    "away": "ESTAC Troyes"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 362,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-05-08",
+    "home": "AS Nancy Lorraine",
+    "away": "AJ Auxerre"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 363,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-05-08",
+    "home": "Clermont Foot 63",
+    "away": "SM Caen"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 364,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-05-08",
+    "home": "EA Guingamp",
+    "away": "LB Châteauroux"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 365,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-05-08",
+    "home": "FC Chambly",
+    "away": "Havre AC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 366,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-05-08",
+    "home": "Chamois Niortais",
+    "away": "RC Lens"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 367,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-05-08",
+    "home": "FC Lorient",
+    "away": "Valenciennes FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 368,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-05-08",
+    "home": "FC Sochaux",
+    "away": "US Orléans"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 369,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-05-08",
+    "home": "Le Mans FC",
+    "away": "Paris FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 370,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-05-08",
+    "home": "Rodez AF",
+    "away": "Grenoble Foot 38"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 371,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-05-15",
+    "home": "Havre AC",
+    "away": "AC Ajaccio"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 372,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-05-15",
+    "home": "AJ Auxerre",
+    "away": "Rodez AF"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 373,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-05-15",
+    "home": "ESTAC Troyes",
+    "away": "Chamois Niortais"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 374,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-05-15",
+    "home": "Paris FC",
+    "away": "FC Lorient"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 375,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-05-15",
+    "home": "Valenciennes FC",
+    "away": "FC Chambly"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 376,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-05-15",
+    "home": "Grenoble Foot 38",
+    "away": "EA Guingamp"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 377,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-05-15",
+    "home": "LB Châteauroux",
+    "away": "Clermont Foot 63"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 378,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-05-15",
+    "home": "RC Lens",
+    "away": "Le Mans FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 379,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-05-15",
+    "home": "SM Caen",
+    "away": "FC Sochaux"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+    "row": 380,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-05-15",
+    "home": "US Orléans",
+    "away": "AS Nancy Lorraine"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/it.2.json",
+    "row": 51,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-10-31",
+    "home": "US Salernitana 1919",
+    "away": "AC Reggiana 1919"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/it.2.json",
+    "row": 381,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2021-05-13",
+    "home": "Venezia FC",
+    "away": "Chievo Verona"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/it.2.json",
+    "row": 382,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2021-05-13",
+    "home": "AS Cittadella",
+    "away": "Brescia Calcio"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/it.2.json",
+    "row": 383,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2021-05-17",
+    "home": "Venezia FC",
+    "away": "US Lecce"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/it.2.json",
+    "row": 384,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2021-05-17",
+    "home": "AS Cittadella",
+    "away": "AC Monza"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/it.2.json",
+    "row": 385,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2021-05-20",
+    "home": "AC Monza",
+    "away": "AS Cittadella"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/it.2.json",
+    "row": 386,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2021-05-20",
+    "home": "US Lecce",
+    "away": "Venezia FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/it.2.json",
+    "row": 387,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2021-05-23",
+    "home": "AS Cittadella",
+    "away": "Venezia FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/it.2.json",
+    "row": 388,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2021-05-27",
+    "home": "Venezia FC",
+    "away": "AS Cittadella"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/fr.2.json",
+    "row": 161,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2020-12-22",
+    "home": "Chamois Niortais",
+    "away": "Valenciennes FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2021-22/en.2.json",
+    "row": 553,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2022-05-13",
+    "home": "Luton Town FC",
+    "away": "Huddersfield Town AFC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2021-22/en.2.json",
+    "row": 554,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2022-05-14",
+    "home": "Sheffield United FC",
+    "away": "Nottingham Forest FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2021-22/en.2.json",
+    "row": 555,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2022-05-16",
+    "home": "Huddersfield Town AFC",
+    "away": "Luton Town FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2021-22/en.2.json",
+    "row": 556,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2022-05-17",
+    "home": "Nottingham Forest FC",
+    "away": "Sheffield United FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2021-22/en.2.json",
+    "row": 557,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2022-05-29",
+    "home": "Huddersfield Town AFC",
+    "away": "Nottingham Forest FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2022-23/en.2.json",
+    "row": 553,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2023-05-13",
+    "home": "Sunderland AFC",
+    "away": "Luton Town FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2022-23/en.2.json",
+    "row": 554,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2023-05-14",
+    "home": "Coventry City FC",
+    "away": "Middlesbrough FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2022-23/en.2.json",
+    "row": 555,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2023-05-16",
+    "home": "Luton Town FC",
+    "away": "Sunderland AFC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2022-23/en.2.json",
+    "row": 556,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2023-05-17",
+    "home": "Middlesbrough FC",
+    "away": "Coventry City FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2022-23/en.2.json",
+    "row": 557,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2023-05-27",
+    "home": "Coventry City FC",
+    "away": "Luton Town FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2023-24/en.2.json",
+    "row": 553,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2024-05-12",
+    "home": "Norwich City FC",
+    "away": "Leeds United FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2023-24/en.2.json",
+    "row": 554,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2024-05-12",
+    "home": "West Bromwich Albion FC",
+    "away": "Southampton FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2023-24/en.2.json",
+    "row": 555,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2024-05-16",
+    "home": "Leeds United FC",
+    "away": "Norwich City FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2023-24/en.2.json",
+    "row": 556,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2024-05-17",
+    "home": "Southampton FC",
+    "away": "West Bromwich Albion FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2023-24/en.2.json",
+    "row": 557,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2024-05-26",
+    "home": "Leeds United FC",
+    "away": "Southampton FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/it.2.json",
+    "row": 23,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2024-08-27",
+    "home": "AS Cittadella",
+    "away": "Pisa SC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/it.2.json",
+    "row": 381,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2025-05-17",
+    "home": "US Catanzaro",
+    "away": "Cesena FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/it.2.json",
+    "row": 382,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2025-05-17",
+    "home": "Juve Stabia",
+    "away": "Palermo FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/it.2.json",
+    "row": 383,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2025-05-21",
+    "home": "Juve Stabia",
+    "away": "US Cremonese"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/it.2.json",
+    "row": 384,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2025-05-21",
+    "home": "US Catanzaro",
+    "away": "Spezia Calcio"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/it.2.json",
+    "row": 385,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2025-05-25",
+    "home": "US Cremonese",
+    "away": "Juve Stabia"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/it.2.json",
+    "row": 386,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2025-05-25",
+    "home": "Spezia Calcio",
+    "away": "US Catanzaro"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/it.2.json",
+    "row": 387,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2025-05-29",
+    "home": "US Cremonese",
+    "away": "Spezia Calcio"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/it.2.json",
+    "row": 388,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2025-06-01",
+    "home": "Spezia Calcio",
+    "away": "US Cremonese"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/it.2.json",
+    "row": 389,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2025-05-19",
+    "home": "US Salernitana 1919",
+    "away": "Frosinone Calcio"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/it.2.json",
+    "row": 390,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2025-05-26",
+    "home": "Frosinone Calcio",
+    "away": "US Salernitana 1919"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/en.2.json",
+    "row": 553,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2025-05-08",
+    "home": "Bristol City FC",
+    "away": "Sheffield United FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/en.2.json",
+    "row": 554,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2025-05-09",
+    "home": "Coventry City FC",
+    "away": "Sunderland AFC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/en.2.json",
+    "row": 555,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2025-05-12",
+    "home": "Sheffield United FC",
+    "away": "Bristol City FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/en.2.json",
+    "row": 556,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2025-05-13",
+    "home": "Sunderland AFC",
+    "away": "Coventry City FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/en.2.json",
+    "row": 557,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2025-05-24",
+    "home": "Sheffield United FC",
+    "away": "Sunderland AFC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 12,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-08-30",
+    "home": "Juve Stabia",
+    "away": "Venezia FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 15,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-08-30",
+    "home": "Palermo FC",
+    "away": "Frosinone Calcio"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 16,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-08-30",
+    "home": "Spezia Calcio",
+    "away": "US Catanzaro"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 17,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-08-31",
+    "home": "Carrarese Calcio",
+    "away": "Calcio Padova"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 22,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-09-13",
+    "home": "Juve Stabia",
+    "away": "AC Reggiana 1919"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 55,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-09-30",
+    "home": "Palermo FC",
+    "away": "Venezia FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 57,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-10-01",
+    "home": "Carrarese Calcio",
+    "away": "Modena FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 60,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-10-01",
+    "home": "Sampdoria",
+    "away": "US Catanzaro"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 61,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-10-04",
+    "home": "US Avellino",
+    "away": "Mantova 1911 SSD"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 97,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-10-29",
+    "home": "Juve Stabia",
+    "away": "SSC Bari"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 115,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-11-08",
+    "home": "AC Reggiana 1919",
+    "away": "Virtus Entella"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 123,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-11-22",
+    "home": "Carrarese Calcio",
+    "away": "AC Reggiana 1919"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 128,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-11-23",
+    "home": "Modena FC",
+    "away": "FC Südtirol"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 155,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-12-13",
+    "home": "FC Südtirol",
+    "away": "SSC Bari"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 173,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-12-27",
+    "home": "Carrarese Calcio",
+    "away": "Mantova 1911 SSD"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 202,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2026-01-24",
+    "home": "US Catanzaro",
+    "away": "Sampdoria"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 207,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2026-01-24",
+    "home": "Modena FC",
+    "away": "Palermo FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 213,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2026-01-31",
+    "home": "Empoli FC",
+    "away": "Modena FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 221,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2026-02-07",
+    "home": "Carrarese Calcio",
+    "away": "FC Südtirol"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 232,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2026-02-10",
+    "home": "SSC Bari",
+    "away": "Spezia Calcio"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 239,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2026-02-10",
+    "home": "FC Südtirol",
+    "away": "AC Monza"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 261,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2026-02-28",
+    "home": "US Avellino",
+    "away": "Juve Stabia"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 286,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2026-03-07",
+    "home": "Modena FC",
+    "away": "Cesena FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 299,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2026-03-14",
+    "home": "Sampdoria",
+    "away": "Venezia FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 300,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2026-03-14",
+    "home": "FC Südtirol",
+    "away": "Delfino Pescara"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 303,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-17",
+    "home": "US Catanzaro",
+    "away": "Modena FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 308,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2026-03-17",
+    "home": "AC Reggiana 1919",
+    "away": "AC Monza"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 311,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-21",
+    "home": "SSC Bari",
+    "away": "Carrarese Calcio"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 312,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-21",
+    "home": "Cesena FC",
+    "away": "US Catanzaro"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 313,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-21",
+    "home": "Empoli FC",
+    "away": "Delfino Pescara"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 314,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-21",
+    "home": "Virtus Entella",
+    "away": "AC Reggiana 1919"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 315,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-21",
+    "home": "Juve Stabia",
+    "away": "Spezia Calcio"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 316,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-21",
+    "home": "Modena FC",
+    "away": "Mantova 1911 SSD"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 317,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-21",
+    "home": "AC Monza",
+    "away": "Venezia FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 318,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-21",
+    "home": "Calcio Padova",
+    "away": "Palermo FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 319,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-21",
+    "home": "Sampdoria",
+    "away": "US Avellino"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 320,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-21",
+    "home": "FC Südtirol",
+    "away": "Frosinone Calcio"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 321,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-06",
+    "home": "SSC Bari",
+    "away": "Modena FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 322,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-06",
+    "home": "Carrarese Calcio",
+    "away": "Spezia Calcio"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 323,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-06",
+    "home": "US Catanzaro",
+    "away": "AC Monza"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 324,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-06",
+    "home": "Cesena FC",
+    "away": "FC Südtirol"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 325,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-06",
+    "home": "Frosinone Calcio",
+    "away": "Calcio Padova"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 326,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-06",
+    "home": "Mantova 1911 SSD",
+    "away": "Virtus Entella"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 327,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-06",
+    "home": "Palermo FC",
+    "away": "US Avellino"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 328,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-06",
+    "home": "AC Reggiana 1919",
+    "away": "Delfino Pescara"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 329,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-06",
+    "home": "Sampdoria",
+    "away": "Empoli FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 330,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-06",
+    "home": "Venezia FC",
+    "away": "Juve Stabia"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 331,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-11",
+    "home": "US Avellino",
+    "away": "US Catanzaro"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 332,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-11",
+    "home": "Virtus Entella",
+    "away": "Venezia FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 333,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-11",
+    "home": "Frosinone Calcio",
+    "away": "Palermo FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 334,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-11",
+    "home": "Juve Stabia",
+    "away": "Cesena FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 335,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-11",
+    "home": "AC Monza",
+    "away": "SSC Bari"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 336,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-11",
+    "home": "Calcio Padova",
+    "away": "Empoli FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 337,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-11",
+    "home": "Delfino Pescara",
+    "away": "Sampdoria"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 338,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-11",
+    "home": "AC Reggiana 1919",
+    "away": "Carrarese Calcio"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 339,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-11",
+    "home": "Spezia Calcio",
+    "away": "Mantova 1911 SSD"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 340,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-11",
+    "home": "FC Südtirol",
+    "away": "Modena FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 341,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-18",
+    "home": "SSC Bari",
+    "away": "Venezia FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 342,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-18",
+    "home": "Carrarese Calcio",
+    "away": "Delfino Pescara"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 343,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-18",
+    "home": "Empoli FC",
+    "away": "Virtus Entella"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 344,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-18",
+    "home": "Juve Stabia",
+    "away": "US Catanzaro"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 345,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-18",
+    "home": "Mantova 1911 SSD",
+    "away": "US Avellino"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 346,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-18",
+    "home": "Modena FC",
+    "away": "Frosinone Calcio"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 347,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-18",
+    "home": "Calcio Padova",
+    "away": "AC Reggiana 1919"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 348,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-18",
+    "home": "Palermo FC",
+    "away": "Cesena FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 349,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-18",
+    "home": "Sampdoria",
+    "away": "AC Monza"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 350,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-18",
+    "home": "Spezia Calcio",
+    "away": "FC Südtirol"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 351,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-25",
+    "home": "US Avellino",
+    "away": "SSC Bari"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 352,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-25",
+    "home": "US Catanzaro",
+    "away": "Spezia Calcio"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 353,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-25",
+    "home": "Cesena FC",
+    "away": "Sampdoria"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 354,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-25",
+    "home": "Virtus Entella",
+    "away": "Calcio Padova"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 355,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-25",
+    "home": "Frosinone Calcio",
+    "away": "Carrarese Calcio"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 356,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-25",
+    "home": "AC Monza",
+    "away": "Modena FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 357,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-25",
+    "home": "Delfino Pescara",
+    "away": "Juve Stabia"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 358,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-25",
+    "home": "AC Reggiana 1919",
+    "away": "Palermo FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 359,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-25",
+    "home": "FC Südtirol",
+    "away": "Mantova 1911 SSD"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 360,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-25",
+    "home": "Venezia FC",
+    "away": "Empoli FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 361,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-01",
+    "home": "SSC Bari",
+    "away": "Virtus Entella"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 362,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-01",
+    "home": "Carrarese Calcio",
+    "away": "Cesena FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 363,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-01",
+    "home": "Empoli FC",
+    "away": "US Avellino"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 364,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-01",
+    "home": "Juve Stabia",
+    "away": "Frosinone Calcio"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 365,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-01",
+    "home": "Mantova 1911 SSD",
+    "away": "AC Monza"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 366,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-01",
+    "home": "Modena FC",
+    "away": "AC Reggiana 1919"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 367,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-01",
+    "home": "Calcio Padova",
+    "away": "Delfino Pescara"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 368,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-01",
+    "home": "Palermo FC",
+    "away": "US Catanzaro"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 369,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-01",
+    "home": "Sampdoria",
+    "away": "FC Südtirol"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 370,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-01",
+    "home": "Spezia Calcio",
+    "away": "Venezia FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 371,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-09",
+    "home": "US Avellino",
+    "away": "Modena FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 372,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-09",
+    "home": "US Catanzaro",
+    "away": "SSC Bari"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 373,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-09",
+    "home": "Cesena FC",
+    "away": "Calcio Padova"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 374,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-09",
+    "home": "Virtus Entella",
+    "away": "Carrarese Calcio"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 375,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-09",
+    "home": "Frosinone Calcio",
+    "away": "Mantova 1911 SSD"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 376,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-09",
+    "home": "AC Monza",
+    "away": "Empoli FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 377,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-09",
+    "home": "Delfino Pescara",
+    "away": "Spezia Calcio"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 378,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-09",
+    "home": "AC Reggiana 1919",
+    "away": "Sampdoria"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 379,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-09",
+    "home": "FC Südtirol",
+    "away": "Juve Stabia"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+    "row": 380,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-09",
+    "home": "Venezia FC",
+    "away": "Palermo FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 5,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-08-09",
+    "home": "Rodez AF",
+    "away": "AS Nancy Lorraine"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 11,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-08-15",
+    "home": "Clermont Foot 63",
+    "away": "ESTAC Troyes"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 32,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-08-29",
+    "home": "Stade Lavallois",
+    "away": "Clermont Foot 63"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 41,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-09-12",
+    "home": "Amiens SC",
+    "away": "SC Bastia"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 67,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-09-26",
+    "home": "Grenoble Foot 38",
+    "away": "SC Bastia"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 74,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-10-03",
+    "home": "FC Annecy",
+    "away": "Stade Lavallois"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 78,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-10-03",
+    "home": "SC Bastia",
+    "away": "USL Dunkerque"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 91,
+    "reason": "Status/venue flag needs manual review",
+    "date": "2025-10-24",
+    "home": "SC Bastia",
+    "away": "Stade Lavallois"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 96,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-10-24",
+    "home": "Stade de Reims",
+    "away": "ESTAC Troyes"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 105,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-10-28",
+    "home": "Grenoble Foot 38",
+    "away": "EA Guingamp"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 118,
+    "reason": "No completed regulation-time score",
+    "date": "2025-11-07",
+    "home": "AS Nancy Lorraine",
+    "away": "Stade Lavallois"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 119,
+    "reason": "No completed regulation-time score",
+    "date": "2025-11-07",
+    "home": "Clermont Foot 63",
+    "away": "Amiens SC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 120,
+    "reason": "No completed regulation-time score",
+    "date": "2025-11-07",
+    "home": "Grenoble Foot 38",
+    "away": "Rodez AF"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 121,
+    "reason": "No completed regulation-time score",
+    "date": "2025-11-07",
+    "home": "Montpellier HSC",
+    "away": "FC Annecy"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 122,
+    "reason": "No completed regulation-time score",
+    "date": "2025-11-07",
+    "home": "SC Bastia",
+    "away": "Stade de Reims"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 123,
+    "reason": "No completed regulation-time score",
+    "date": "2025-11-07",
+    "home": "USL Dunkerque",
+    "away": "US Boulogne"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 124,
+    "reason": "No completed regulation-time score",
+    "date": "2025-11-08",
+    "home": "EA Guingamp",
+    "away": "Pau FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 125,
+    "reason": "No completed regulation-time score",
+    "date": "2025-11-08",
+    "home": "Le Mans FC",
+    "away": "Red Star FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 126,
+    "reason": "No completed regulation-time score",
+    "date": "2025-11-08",
+    "home": "ESTAC Troyes",
+    "away": "AS Saint-Étienne"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 127,
+    "reason": "No completed regulation-time score",
+    "date": "2025-11-21",
+    "home": "US Boulogne",
+    "away": "Grenoble Foot 38"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 128,
+    "reason": "No completed regulation-time score",
+    "date": "2025-11-21",
+    "home": "FC Annecy",
+    "away": "SC Bastia"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 129,
+    "reason": "No completed regulation-time score",
+    "date": "2025-11-21",
+    "home": "Pau FC",
+    "away": "Le Mans FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 130,
+    "reason": "No completed regulation-time score",
+    "date": "2025-11-21",
+    "home": "Rodez AF",
+    "away": "USL Dunkerque"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 131,
+    "reason": "No completed regulation-time score",
+    "date": "2025-11-21",
+    "home": "Stade Lavallois",
+    "away": "ESTAC Troyes"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 132,
+    "reason": "No completed regulation-time score",
+    "date": "2025-11-22",
+    "home": "Red Star FC",
+    "away": "Clermont Foot 63"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 133,
+    "reason": "No completed regulation-time score",
+    "date": "2025-11-22",
+    "home": "Amiens SC",
+    "away": "EA Guingamp"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 134,
+    "reason": "No completed regulation-time score",
+    "date": "2025-11-22",
+    "home": "AS Saint-Étienne",
+    "away": "AS Nancy Lorraine"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 135,
+    "reason": "No completed regulation-time score",
+    "date": "2025-11-24",
+    "home": "Stade de Reims",
+    "away": "Montpellier HSC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 136,
+    "reason": "No completed regulation-time score",
+    "date": "2025-12-05",
+    "home": "Clermont Foot 63",
+    "away": "US Boulogne"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 137,
+    "reason": "No completed regulation-time score",
+    "date": "2025-12-05",
+    "home": "EA Guingamp",
+    "away": "FC Annecy"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 138,
+    "reason": "No completed regulation-time score",
+    "date": "2025-12-05",
+    "home": "Grenoble Foot 38",
+    "away": "AS Nancy Lorraine"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 139,
+    "reason": "No completed regulation-time score",
+    "date": "2025-12-05",
+    "home": "Le Mans FC",
+    "away": "Amiens SC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 140,
+    "reason": "No completed regulation-time score",
+    "date": "2025-12-05",
+    "home": "SC Bastia",
+    "away": "Red Star FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 141,
+    "reason": "No completed regulation-time score",
+    "date": "2025-12-06",
+    "home": "ESTAC Troyes",
+    "away": "Rodez AF"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 142,
+    "reason": "No completed regulation-time score",
+    "date": "2025-12-06",
+    "home": "Montpellier HSC",
+    "away": "Pau FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 143,
+    "reason": "No completed regulation-time score",
+    "date": "2025-12-06",
+    "home": "USL Dunkerque",
+    "away": "AS Saint-Étienne"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 144,
+    "reason": "No completed regulation-time score",
+    "date": "2025-12-08",
+    "home": "Stade de Reims",
+    "away": "Stade Lavallois"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 145,
+    "reason": "No completed regulation-time score",
+    "date": "2025-12-12",
+    "home": "AS Nancy Lorraine",
+    "away": "Clermont Foot 63"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 146,
+    "reason": "No completed regulation-time score",
+    "date": "2025-12-12",
+    "home": "FC Annecy",
+    "away": "Le Mans FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 147,
+    "reason": "No completed regulation-time score",
+    "date": "2025-12-12",
+    "home": "Pau FC",
+    "away": "Amiens SC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 148,
+    "reason": "No completed regulation-time score",
+    "date": "2025-12-12",
+    "home": "Rodez AF",
+    "away": "EA Guingamp"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 149,
+    "reason": "No completed regulation-time score",
+    "date": "2025-12-12",
+    "home": "Stade Lavallois",
+    "away": "USL Dunkerque"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 150,
+    "reason": "No completed regulation-time score",
+    "date": "2025-12-13",
+    "home": "Red Star FC",
+    "away": "Stade de Reims"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 151,
+    "reason": "No completed regulation-time score",
+    "date": "2025-12-13",
+    "home": "Grenoble Foot 38",
+    "away": "Montpellier HSC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 152,
+    "reason": "No completed regulation-time score",
+    "date": "2025-12-13",
+    "home": "AS Saint-Étienne",
+    "away": "SC Bastia"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 153,
+    "reason": "No completed regulation-time score",
+    "date": "2025-12-15",
+    "home": "US Boulogne",
+    "away": "ESTAC Troyes"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 154,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-02",
+    "home": "Clermont Foot 63",
+    "away": "Stade Lavallois"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 155,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-02",
+    "home": "EA Guingamp",
+    "away": "US Boulogne"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 156,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-02",
+    "home": "ESTAC Troyes",
+    "away": "Red Star FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 157,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-02",
+    "home": "Pau FC",
+    "away": "Rodez AF"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 158,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-02",
+    "home": "Montpellier HSC",
+    "away": "USL Dunkerque"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 159,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-02",
+    "home": "Le Mans FC",
+    "away": "AS Saint-Étienne"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 160,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-02",
+    "home": "Amiens SC",
+    "away": "AS Nancy Lorraine"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 161,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-02",
+    "home": "SC Bastia",
+    "away": "Grenoble Foot 38"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 162,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-02",
+    "home": "Stade de Reims",
+    "away": "FC Annecy"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 163,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-16",
+    "home": "US Boulogne",
+    "away": "Montpellier HSC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 164,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-16",
+    "home": "AS Nancy Lorraine",
+    "away": "EA Guingamp"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 165,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-16",
+    "home": "AS Saint-Étienne",
+    "away": "Clermont Foot 63"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 166,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-16",
+    "home": "ESTAC Troyes",
+    "away": "Stade de Reims"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 167,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-16",
+    "home": "FC Annecy",
+    "away": "Amiens SC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 168,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-16",
+    "home": "Grenoble Foot 38",
+    "away": "Red Star FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 169,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-16",
+    "home": "Rodez AF",
+    "away": "Le Mans FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 170,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-16",
+    "home": "Stade Lavallois",
+    "away": "SC Bastia"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 171,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-16",
+    "home": "USL Dunkerque",
+    "away": "Pau FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 172,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-23",
+    "home": "AS Nancy Lorraine",
+    "away": "Rodez AF"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 173,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-23",
+    "home": "EA Guingamp",
+    "away": "ESTAC Troyes"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 174,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-23",
+    "home": "FC Annecy",
+    "away": "Clermont Foot 63"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 175,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-23",
+    "home": "Pau FC",
+    "away": "Grenoble Foot 38"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 176,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-23",
+    "home": "Red Star FC",
+    "away": "US Boulogne"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 177,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-23",
+    "home": "Le Mans FC",
+    "away": "USL Dunkerque"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 178,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-23",
+    "home": "Amiens SC",
+    "away": "Stade Lavallois"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 179,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-23",
+    "home": "SC Bastia",
+    "away": "Montpellier HSC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 180,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-23",
+    "home": "Stade de Reims",
+    "away": "AS Saint-Étienne"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 181,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-30",
+    "home": "AS Saint-Étienne",
+    "away": "US Boulogne"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 182,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-30",
+    "home": "Clermont Foot 63",
+    "away": "Stade de Reims"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 183,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-30",
+    "home": "ESTAC Troyes",
+    "away": "Le Mans FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 184,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-30",
+    "home": "Grenoble Foot 38",
+    "away": "Amiens SC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 185,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-30",
+    "home": "Montpellier HSC",
+    "away": "EA Guingamp"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 186,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-30",
+    "home": "Rodez AF",
+    "away": "Red Star FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 187,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-30",
+    "home": "SC Bastia",
+    "away": "AS Nancy Lorraine"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 188,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-30",
+    "home": "Stade Lavallois",
+    "away": "Pau FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 189,
+    "reason": "No completed regulation-time score",
+    "date": "2026-01-30",
+    "home": "USL Dunkerque",
+    "away": "FC Annecy"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 190,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-06",
+    "home": "US Boulogne",
+    "away": "Rodez AF"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 191,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-06",
+    "home": "AS Nancy Lorraine",
+    "away": "ESTAC Troyes"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 192,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-06",
+    "home": "AS Saint-Étienne",
+    "away": "Montpellier HSC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 193,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-06",
+    "home": "FC Annecy",
+    "away": "Grenoble Foot 38"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 194,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-06",
+    "home": "Red Star FC",
+    "away": "Pau FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 195,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-06",
+    "home": "Le Mans FC",
+    "away": "Stade Lavallois"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 196,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-06",
+    "home": "Amiens SC",
+    "away": "Clermont Foot 63"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 197,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-06",
+    "home": "Stade de Reims",
+    "away": "SC Bastia"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 198,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-06",
+    "home": "USL Dunkerque",
+    "away": "EA Guingamp"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 199,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-13",
+    "home": "Clermont Foot 63",
+    "away": "Rodez AF"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 200,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-13",
+    "home": "EA Guingamp",
+    "away": "AS Saint-Étienne"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 201,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-13",
+    "home": "Pau FC",
+    "away": "US Boulogne"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 202,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-13",
+    "home": "Red Star FC",
+    "away": "AS Nancy Lorraine"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 203,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-13",
+    "home": "Grenoble Foot 38",
+    "away": "Stade de Reims"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 204,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-13",
+    "home": "Montpellier HSC",
+    "away": "Le Mans FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 205,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-13",
+    "home": "Amiens SC",
+    "away": "USL Dunkerque"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 206,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-13",
+    "home": "SC Bastia",
+    "away": "ESTAC Troyes"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 207,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-13",
+    "home": "Stade Lavallois",
+    "away": "FC Annecy"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 208,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-20",
+    "home": "US Boulogne",
+    "away": "Clermont Foot 63"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 209,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-20",
+    "home": "AS Nancy Lorraine",
+    "away": "Grenoble Foot 38"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 210,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-20",
+    "home": "AS Saint-Étienne",
+    "away": "Stade Lavallois"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 211,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-20",
+    "home": "ESTAC Troyes",
+    "away": "Pau FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 212,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-20",
+    "home": "FC Annecy",
+    "away": "Red Star FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 213,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-20",
+    "home": "Le Mans FC",
+    "away": "EA Guingamp"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 214,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-20",
+    "home": "Rodez AF",
+    "away": "Montpellier HSC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 215,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-20",
+    "home": "Stade de Reims",
+    "away": "Amiens SC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 216,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-20",
+    "home": "USL Dunkerque",
+    "away": "SC Bastia"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 217,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-27",
+    "home": "Clermont Foot 63",
+    "away": "USL Dunkerque"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 218,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-27",
+    "home": "EA Guingamp",
+    "away": "Rodez AF"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 219,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-27",
+    "home": "Pau FC",
+    "away": "AS Saint-Étienne"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 220,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-27",
+    "home": "Red Star FC",
+    "away": "Le Mans FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 221,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-27",
+    "home": "Grenoble Foot 38",
+    "away": "US Boulogne"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 222,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-27",
+    "home": "Montpellier HSC",
+    "away": "Stade de Reims"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 223,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-27",
+    "home": "Amiens SC",
+    "away": "ESTAC Troyes"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 224,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-27",
+    "home": "SC Bastia",
+    "away": "FC Annecy"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 225,
+    "reason": "No completed regulation-time score",
+    "date": "2026-02-27",
+    "home": "Stade Lavallois",
+    "away": "AS Nancy Lorraine"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 226,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-06",
+    "home": "US Boulogne",
+    "away": "Amiens SC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 227,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-06",
+    "home": "AS Nancy Lorraine",
+    "away": "Montpellier HSC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 228,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-06",
+    "home": "AS Saint-Étienne",
+    "away": "Red Star FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 229,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-06",
+    "home": "ESTAC Troyes",
+    "away": "Clermont Foot 63"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 230,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-06",
+    "home": "Pau FC",
+    "away": "SC Bastia"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 231,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-06",
+    "home": "Le Mans FC",
+    "away": "FC Annecy"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 232,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-06",
+    "home": "Rodez AF",
+    "away": "Grenoble Foot 38"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 233,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-06",
+    "home": "Stade Lavallois",
+    "away": "EA Guingamp"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 234,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-06",
+    "home": "USL Dunkerque",
+    "away": "Stade de Reims"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 235,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-13",
+    "home": "AS Nancy Lorraine",
+    "away": "Le Mans FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 236,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-13",
+    "home": "Clermont Foot 63",
+    "away": "Pau FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 237,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-13",
+    "home": "EA Guingamp",
+    "away": "Amiens SC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 238,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-13",
+    "home": "FC Annecy",
+    "away": "ESTAC Troyes"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 239,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-13",
+    "home": "Red Star FC",
+    "away": "USL Dunkerque"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 240,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-13",
+    "home": "Grenoble Foot 38",
+    "away": "AS Saint-Étienne"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 241,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-13",
+    "home": "Montpellier HSC",
+    "away": "Stade Lavallois"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 242,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-13",
+    "home": "SC Bastia",
+    "away": "US Boulogne"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 243,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-13",
+    "home": "Stade de Reims",
+    "away": "Rodez AF"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 244,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-20",
+    "home": "US Boulogne",
+    "away": "AS Nancy Lorraine"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 245,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-20",
+    "home": "AS Saint-Étienne",
+    "away": "FC Annecy"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 246,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-20",
+    "home": "Clermont Foot 63",
+    "away": "Red Star FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 247,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-20",
+    "home": "EA Guingamp",
+    "away": "Stade de Reims"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 248,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-20",
+    "home": "ESTAC Troyes",
+    "away": "USL Dunkerque"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 249,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-20",
+    "home": "Pau FC",
+    "away": "Montpellier HSC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 250,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-20",
+    "home": "Rodez AF",
+    "away": "SC Bastia"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 251,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-20",
+    "home": "Amiens SC",
+    "away": "Le Mans FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 252,
+    "reason": "No completed regulation-time score",
+    "date": "2026-03-20",
+    "home": "Stade Lavallois",
+    "away": "Grenoble Foot 38"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 253,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-03",
+    "home": "AS Nancy Lorraine",
+    "away": "AS Saint-Étienne"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 254,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-03",
+    "home": "FC Annecy",
+    "away": "EA Guingamp"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 255,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-03",
+    "home": "Red Star FC",
+    "away": "Stade Lavallois"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 256,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-03",
+    "home": "Grenoble Foot 38",
+    "away": "Clermont Foot 63"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 257,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-03",
+    "home": "Montpellier HSC",
+    "away": "ESTAC Troyes"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 258,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-03",
+    "home": "Le Mans FC",
+    "away": "Pau FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 259,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-03",
+    "home": "SC Bastia",
+    "away": "Amiens SC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 260,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-03",
+    "home": "Stade de Reims",
+    "away": "US Boulogne"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 261,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-03",
+    "home": "USL Dunkerque",
+    "away": "Rodez AF"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 262,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-10",
+    "home": "US Boulogne",
+    "away": "Le Mans FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 263,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-10",
+    "home": "AS Saint-Étienne",
+    "away": "USL Dunkerque"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 264,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-10",
+    "home": "Clermont Foot 63",
+    "away": "AS Nancy Lorraine"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 265,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-10",
+    "home": "EA Guingamp",
+    "away": "Grenoble Foot 38"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 266,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-10",
+    "home": "FC Annecy",
+    "away": "Montpellier HSC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 267,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-10",
+    "home": "Red Star FC",
+    "away": "SC Bastia"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 268,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-10",
+    "home": "Rodez AF",
+    "away": "ESTAC Troyes"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 269,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-10",
+    "home": "Amiens SC",
+    "away": "Pau FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 270,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-10",
+    "home": "Stade Lavallois",
+    "away": "Stade de Reims"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 271,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-17",
+    "home": "AS Nancy Lorraine",
+    "away": "FC Annecy"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 272,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-17",
+    "home": "ESTAC Troyes",
+    "away": "US Boulogne"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 273,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-17",
+    "home": "Pau FC",
+    "away": "EA Guingamp"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 274,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-17",
+    "home": "Montpellier HSC",
+    "away": "Grenoble Foot 38"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 275,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-17",
+    "home": "Le Mans FC",
+    "away": "Clermont Foot 63"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 276,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-17",
+    "home": "Rodez AF",
+    "away": "Amiens SC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 277,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-17",
+    "home": "SC Bastia",
+    "away": "AS Saint-Étienne"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 278,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-17",
+    "home": "Stade de Reims",
+    "away": "Red Star FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 279,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-17",
+    "home": "USL Dunkerque",
+    "away": "Stade Lavallois"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 280,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-24",
+    "home": "US Boulogne",
+    "away": "USL Dunkerque"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 281,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-24",
+    "home": "AS Saint-Étienne",
+    "away": "ESTAC Troyes"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 282,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-24",
+    "home": "Clermont Foot 63",
+    "away": "SC Bastia"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 283,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-24",
+    "home": "FC Annecy",
+    "away": "Pau FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 284,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-24",
+    "home": "Red Star FC",
+    "away": "EA Guingamp"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 285,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-24",
+    "home": "Grenoble Foot 38",
+    "away": "Le Mans FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 286,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-24",
+    "home": "Amiens SC",
+    "away": "Montpellier HSC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 287,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-24",
+    "home": "Stade Lavallois",
+    "away": "Rodez AF"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 288,
+    "reason": "No completed regulation-time score",
+    "date": "2026-04-24",
+    "home": "Stade de Reims",
+    "away": "AS Nancy Lorraine"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 289,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-01",
+    "home": "US Boulogne",
+    "away": "FC Annecy"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 290,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-01",
+    "home": "EA Guingamp",
+    "away": "SC Bastia"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 291,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-01",
+    "home": "ESTAC Troyes",
+    "away": "Stade Lavallois"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 292,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-01",
+    "home": "Pau FC",
+    "away": "AS Nancy Lorraine"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 293,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-01",
+    "home": "Montpellier HSC",
+    "away": "Clermont Foot 63"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 294,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-01",
+    "home": "Le Mans FC",
+    "away": "Stade de Reims"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 295,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-01",
+    "home": "Rodez AF",
+    "away": "AS Saint-Étienne"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 296,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-01",
+    "home": "Amiens SC",
+    "away": "Red Star FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 297,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-01",
+    "home": "USL Dunkerque",
+    "away": "Grenoble Foot 38"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 298,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-08",
+    "home": "AS Nancy Lorraine",
+    "away": "USL Dunkerque"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 299,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-08",
+    "home": "AS Saint-Étienne",
+    "away": "Amiens SC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 300,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-08",
+    "home": "Clermont Foot 63",
+    "away": "EA Guingamp"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 301,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-08",
+    "home": "FC Annecy",
+    "away": "Rodez AF"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 302,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-08",
+    "home": "Red Star FC",
+    "away": "Montpellier HSC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 303,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-08",
+    "home": "Grenoble Foot 38",
+    "away": "ESTAC Troyes"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 304,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-08",
+    "home": "SC Bastia",
+    "away": "Le Mans FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 305,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-08",
+    "home": "Stade Lavallois",
+    "away": "US Boulogne"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+    "row": 306,
+    "reason": "No completed regulation-time score",
+    "date": "2026-05-08",
+    "home": "Stade de Reims",
+    "away": "Pau FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 3,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-08-09",
+    "home": "Coventry City FC",
+    "away": "Hull City AFC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 17,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-08-16",
+    "home": "Bristol City FC",
+    "away": "Charlton Athletic FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 60,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-09-14",
+    "home": "Southampton FC",
+    "away": "Portsmouth FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 63,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-09-20",
+    "home": "Leicester City FC",
+    "away": "Coventry City FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 79,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-09-27",
+    "home": "Preston North End FC",
+    "away": "Bristol City FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 89,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-09-30",
+    "home": "Middlesbrough FC",
+    "away": "Stoke City FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 95,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-10-01",
+    "home": "Queens Park Rangers FC",
+    "away": "Oxford United FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 111,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-10-18",
+    "home": "Southampton FC",
+    "away": "Swansea City AFC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 147,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-11-01",
+    "home": "West Bromwich Albion FC",
+    "away": "Sheffield Wednesday FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 167,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-11-05",
+    "home": "Portsmouth FC",
+    "away": "Wrexham AFC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 174,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-11-08",
+    "home": "Sheffield United FC",
+    "away": "Queens Park Rangers FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 186,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-11-22",
+    "home": "Ipswich Town FC",
+    "away": "Wrexham AFC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 264,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-12-26",
+    "home": "Millwall FC",
+    "away": "Ipswich Town FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 267,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-12-26",
+    "home": "Middlesbrough FC",
+    "away": "Blackburn Rovers FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 272,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-12-26",
+    "home": "Stoke City FC",
+    "away": "Preston North End FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 282,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2025-12-29",
+    "home": "Sheffield Wednesday FC",
+    "away": "Blackburn Rovers FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 295,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2026-01-01",
+    "home": "Southampton FC",
+    "away": "Millwall FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 313,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2026-01-17",
+    "home": "Oxford United FC",
+    "away": "Bristol City FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 317,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2026-01-17",
+    "home": "Stoke City FC",
+    "away": "Queens Park Rangers FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 322,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2026-01-20",
+    "home": "Oxford United FC",
+    "away": "Queens Park Rangers FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 357,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2026-02-03",
+    "home": "Hull City AFC",
+    "away": "Watford FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 359,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2026-02-06",
+    "home": "Charlton Athletic FC",
+    "away": "Queens Park Rangers FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 364,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2026-02-07",
+    "home": "Coventry City FC",
+    "away": "Oxford United FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 367,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2026-02-07",
+    "home": "West Bromwich Albion FC",
+    "away": "Stoke City FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 373,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2026-02-10",
+    "home": "Birmingham City FC",
+    "away": "West Bromwich Albion FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 388,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2026-02-21",
+    "home": "Middlesbrough FC",
+    "away": "Oxford United FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 457,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2026-03-21",
+    "home": "Blackburn Rovers FC",
+    "away": "Middlesbrough FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 466,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2026-03-21",
+    "home": "Watford FC",
+    "away": "Leicester City FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 481,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2026-04-06",
+    "home": "Blackburn Rovers FC",
+    "away": "West Bromwich Albion FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 489,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2026-04-06",
+    "home": "Hull City AFC",
+    "away": "Coventry City FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 491,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2026-04-10",
+    "home": "West Bromwich Albion FC",
+    "away": "Millwall FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 492,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2026-04-11",
+    "home": "Coventry City FC",
+    "away": "Sheffield Wednesday FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 494,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2026-04-11",
+    "home": "Queens Park Rangers FC",
+    "away": "Bristol City FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 532,
+    "reason": "Placeholder/missing full-time score",
+    "date": "2026-04-25",
+    "home": "West Bromwich Albion FC",
+    "away": "Ipswich Town FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 553,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2026-05-08",
+    "home": "Hull City AFC",
+    "away": "Millwall FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 554,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2026-05-09",
+    "home": "Middlesbrough FC",
+    "away": "Southampton FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 555,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2026-05-11",
+    "home": "Millwall FC",
+    "away": "Hull City AFC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 556,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2026-05-12",
+    "home": "Southampton FC",
+    "away": "Middlesbrough FC"
+  },
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+    "row": 557,
+    "reason": "Non-regular or unclassified stage",
+    "date": "2026-05-23",
+    "home": "Hull City AFC",
+    "away": "Middlesbrough FC"
+  }
+]

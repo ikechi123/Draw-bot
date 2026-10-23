@@ -1,0 +1,9 @@
+* text=auto
+*.py text eol=lf
+*.sh text eol=lf
+*.md text eol=lf
+*.bat text eol=crlf
+# Acquired source bytes and checksums must survive Windows Git checkouts unchanged.
+data/raw/** -text -whitespace
+# Matplotlib's generated SVG path formatting is preserved.
+reports/*.svg -whitespace

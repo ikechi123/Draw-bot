@@ -1,0 +1,32 @@
+{
+  "source": "Football-Data.co.uk archived in user-owned Sportbot repository",
+  "provider_url": "https://www.football-data.co.uk/mmz4281/2324/E1.csv",
+  "retrieval_url": "https://raw.githubusercontent.com/ikechi123/sport-bot-new1/18e0ff6732f602828badba5a21ad9c1c4e0c0436/data/raw/supplemental/football_data/championship/2023-24/E1.csv",
+  "sportbot_commit": "18e0ff6732f602828badba5a21ad9c1c4e0c0436",
+  "sportbot_source_path": "data/raw/supplemental/football_data/championship/2023-24/E1.csv",
+  "retrieved_utc": "2026-10-23T15:17:36.050827+00:00",
+  "sha256": "b15667ef20b683db7d42a8d75f1008cee78f3b3d65b32ff1c1acc9211b2ba806",
+  "bytes": 250629,
+  "data_version": "18e0ff6732f602828badba5a21ad9c1c4e0c0436",
+  "competition": "England \u2014 Championship",
+  "division_code": "E1",
+  "season": "2023-24",
+  "completed_match_count": 552,
+  "minimum_date": "2023-08-04",
+  "maximum_date": "2024-05-04",
+  "unique_fixtures": 552,
+  "draw_count": 129,
+  "valid_b365_triplets": 552,
+  "valid_b365_closing_triplets": 552,
+  "historical_odds_collection_timestamps": null,
+  "source_download_time": null,
+  "original_file_hash_note": "Fetched bytes preserved from Git checkout at pinned commit. The older Sportbot upload manifest hashes CRLF files; Git source stores LF. Converting LF back to CRLF matches that original manifest, but DrawBot does not rewrite the acquired bytes.",
+  "exclusions": [],
+  "limitations": [
+    "Provider direct URL blocked by environment egress policy. Copied relevant user-supplied archived file at verified Git commit.",
+    "Regulation full-time FTHG/FTAG; original status and neutral-venue fields not available; regular-season archive only.",
+    "Time column has no explicit zone; retain date-only historical cutoff rather than fabricate UTC kickoff.",
+    "Opening-like and closing odds labels exist; exact availability times are unknown. Only closing-time research scenarios may use closing prices.",
+    "Sportbot archived these E1 files without incorporating them into its primary league model."
+  ]
+}

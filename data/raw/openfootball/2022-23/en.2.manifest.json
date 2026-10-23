@@ -1,0 +1,13 @@
+{
+  "source_name": "openfootball/football.json",
+  "source_url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2022-23/en.2.json",
+  "downloaded_at": "2026-10-23T15:19:13.754162+00:00",
+  "sha256": "baa3c014bd0789b086a0bdfe69e3f20bf7d9ce57adbb32336f1a8eb6a63231d8",
+  "data_version": "baa3c014bd0789b086a0bdfe69e3f20bf7d9ce57adbb32336f1a8eb6a63231d8",
+  "competition": "EN2",
+  "season": "2022-23",
+  "bytes": 183993,
+  "etag": "\"87252c94256e2385295d1700963baf85d8033aebba227881354c775dcf30053f\"",
+  "coverage": "Regular-season full-time results after conservative exclusions; no odds",
+  "license": "Upstream public domain/CC0 football data; see docs/SOURCES.md"
+}

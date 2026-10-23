@@ -1,0 +1,13 @@
+{
+  "source_name": "openfootball/football.json",
+  "source_url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2020-21/fr.2.json",
+  "downloaded_at": "2026-10-23T15:19:13.038590+00:00",
+  "sha256": "fa0845d9ca2f645f63d96e9f737d5721fb8890bca3e169dde470935184584da9",
+  "data_version": "fa0845d9ca2f645f63d96e9f737d5721fb8890bca3e169dde470935184584da9",
+  "competition": "FR2",
+  "season": "2020-21",
+  "bytes": 111771,
+  "etag": "\"d481acbfc1d06040330d8eb89987fbdf51e16537c209d7612e9bdd7c95045ee9\"",
+  "coverage": "Regular-season full-time results after conservative exclusions; no odds",
+  "license": "Upstream public domain/CC0 football data; see docs/SOURCES.md"
+}

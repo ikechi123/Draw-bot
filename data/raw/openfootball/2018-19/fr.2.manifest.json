@@ -1,0 +1,13 @@
+{
+  "source_name": "openfootball/football.json",
+  "source_url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2018-19/fr.2.json",
+  "downloaded_at": "2026-10-23T15:19:12.551518+00:00",
+  "sha256": "1d2ebfafca084d75b3da8606e0c8a162601cf0c5f7fb05c2dedc4ff446d8cf9b",
+  "data_version": "1d2ebfafca084d75b3da8606e0c8a162601cf0c5f7fb05c2dedc4ff446d8cf9b",
+  "competition": "FR2",
+  "season": "2018-19",
+  "bytes": 111611,
+  "etag": "\"c37eb3dd0f7eb916524b6f124757f741262094d0d21b5b44363f792bf68f10c0\"",
+  "coverage": "Regular-season full-time results after conservative exclusions; no odds",
+  "license": "Upstream public domain/CC0 football data; see docs/SOURCES.md"
+}

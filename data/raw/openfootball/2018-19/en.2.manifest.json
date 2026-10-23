@@ -1,0 +1,13 @@
+{
+  "source_name": "openfootball/football.json",
+  "source_url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2018-19/en.2.json",
+  "downloaded_at": "2026-10-23T15:19:12.474662+00:00",
+  "sha256": "7a7c2243c4a40ea428598930142f62eff7fa140f69f2cf6b0caf73cb190e7f5b",
+  "data_version": "7a7c2243c4a40ea428598930142f62eff7fa140f69f2cf6b0caf73cb190e7f5b",
+  "competition": "EN2",
+  "season": "2018-19",
+  "bytes": 166107,
+  "etag": "\"838c6ab0d89de4176c2c2ee3454ba5d21eae42a9b600753d168dfc1eed660824\"",
+  "coverage": "Regular-season full-time results after conservative exclusions; no odds",
+  "license": "Upstream public domain/CC0 football data; see docs/SOURCES.md"
+}

@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "drawbot"
+version = "0.1.0"
+description = "Reproducible football draw probability research and local tracking"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26,<3", "pandas>=2.2,<3", "scipy>=1.12,<2", "scikit-learn>=1.4,<2"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+plots = ["matplotlib>=3.9,<4"]
+
+[project.scripts]
+drawbot = "drawbot.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["drawbot*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

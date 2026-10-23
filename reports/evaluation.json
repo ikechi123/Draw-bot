@@ -1,0 +1,430 @@
+{
+  "protocol": "docs/EVALUATION_PROTOCOL.md v1",
+  "dataset_hash": "59e6ab16c71bf707c756f6c03f77d05df3db0807c669b96baf706d198677cceb",
+  "model_version": "drawbot-v1-59e6ab16c71b-baseline",
+  "generated_at": "2026-10-23T17:52:57.710695+00:00",
+  "selected_model": "baseline",
+  "selection_rule": "Lowest validation Brier/logloss candidate only if baseline Brier improvement >=0.001 and paired date-bootstrap 95% upper difference <0; otherwise baseline",
+  "partitions": {
+    "training_end_exclusive": "2020-07-01T00:00:00+00:00",
+    "validation_end_exclusive": "2022-07-01T00:00:00+00:00",
+    "test_start": "2024-07-01T00:00:00+00:00",
+    "test_end_exclusive": "2025-07-01T00:00:00+00:00",
+    "training_n": 1720,
+    "validation_n": 1812,
+    "test_n": 1168
+  },
+  "total_matches": 7595,
+  "cold_start_excluded": 955,
+  "cold_start_by_league": {
+    "EN2": 368,
+    "FR2": 284,
+    "IT2": 303
+  },
+  "validation": {
+    "baseline": {
+      "n": 1812,
+      "draws": 513,
+      "brier": 0.20218271037732963,
+      "log_loss": 0.5939702342738646,
+      "mean_probability": 0.28701200153033213,
+      "draw_rate": 0.28311258278145696
+    },
+    "poisson": {
+      "n": 1812,
+      "draws": 513,
+      "brier": 0.20326146301749123,
+      "log_loss": 0.5965823530875555,
+      "mean_probability": 0.2738585726699223,
+      "draw_rate": 0.28311258278145696
+    },
+    "dixon_coles": {
+      "n": 1812,
+      "draws": 513,
+      "brier": 0.20319301465599274,
+      "log_loss": 0.5963628758824424,
+      "mean_probability": 0.28650502987030385,
+      "draw_rate": 0.28311258278145696
+    },
+    "pooled_logistic": {
+      "n": 1812,
+      "draws": 513,
+      "brier": 0.20274333223475272,
+      "log_loss": 0.5951998901810005,
+      "mean_probability": 0.29192320495016094,
+      "draw_rate": 0.28311258278145696
+    },
+    "league_logistic": {
+      "n": 1812,
+      "draws": 513,
+      "brier": 0.20695763626775887,
+      "log_loss": 0.6080340356791755,
+      "mean_probability": 0.29084144741155915,
+      "draw_rate": 0.28311258278145696
+    }
+  },
+  "validation_vs_baseline": {
+    "poisson": {
+      "brier_difference_from_baseline": 0.0010787526401615554,
+      "paired_date_bootstrap_95": [
+        -3.47749296441761e-05,
+        0.0023038472962839795
+      ],
+      "date_blocks": 278
+    },
+    "dixon_coles": {
+      "brier_difference_from_baseline": 0.0010103042786630773,
+      "paired_date_bootstrap_95": [
+        6.368604646586412e-05,
+        0.0021211347632423294
+      ],
+      "date_blocks": 278
+    },
+    "pooled_logistic": {
+      "brier_difference_from_baseline": 0.0005606218574230389,
+      "paired_date_bootstrap_95": [
+        -0.001020665562777129,
+        0.0022713241910859317
+      ],
+      "date_blocks": 278
+    },
+    "league_logistic": {
+      "brier_difference_from_baseline": 0.0047749258904292435,
+      "paired_date_bootstrap_95": [
+        0.001547791837497386,
+        0.008386172663023581
+      ],
+      "date_blocks": 278
+    }
+  },
+  "validation_by_league": {
+    "EN2": {
+      "baseline": {
+        "n": 1025,
+        "draws": 257,
+        "brier": 0.18845875961060563,
+        "log_loss": 0.5646516809388301,
+        "mean_probability": 0.2745685645350874,
+        "draw_rate": 0.25073170731707317
+      },
+      "poisson": {
+        "n": 1025,
+        "draws": 257,
+        "brier": 0.18861926091424372,
+        "log_loss": 0.5649442286959584,
+        "mean_probability": 0.27286838091812116,
+        "draw_rate": 0.25073170731707317
+      },
+      "dixon_coles": {
+        "n": 1025,
+        "draws": 257,
+        "brier": 0.18934364454486152,
+        "log_loss": 0.5666925789880775,
+        "mean_probability": 0.28548457917162856,
+        "draw_rate": 0.25073170731707317
+      },
+      "pooled_logistic": {
+        "n": 1025,
+        "draws": 257,
+        "brier": 0.18817991963562342,
+        "log_loss": 0.5637295954443398,
+        "mean_probability": 0.2881612416487083,
+        "draw_rate": 0.25073170731707317
+      },
+      "league_logistic": {
+        "n": 1025,
+        "draws": 257,
+        "brier": 0.19076313878668927,
+        "log_loss": 0.5693909014113174,
+        "mean_probability": 0.3118837700590767,
+        "draw_rate": 0.25073170731707317
+      }
+    },
+    "FR2": {
+      "baseline": {
+        "n": 361,
+        "draws": 121,
+        "brier": 0.2241105810036208,
+        "log_loss": 0.6407705315963317,
+        "mean_probability": 0.2972056108176335,
+        "draw_rate": 0.33518005540166207
+      },
+      "poisson": {
+        "n": 361,
+        "draws": 121,
+        "brier": 0.2259381575613578,
+        "log_loss": 0.6451585222035562,
+        "mean_probability": 0.28514645925436954,
+        "draw_rate": 0.33518005540166207
+      },
+      "dixon_coles": {
+        "n": 361,
+        "draws": 121,
+        "brier": 0.22480653875568493,
+        "log_loss": 0.6423552415587697,
+        "mean_probability": 0.2981308172394317,
+        "draw_rate": 0.33518005540166207
+      },
+      "pooled_logistic": {
+        "n": 361,
+        "draws": 121,
+        "brier": 0.22593451932762462,
+        "log_loss": 0.6451449738968918,
+        "mean_probability": 0.29458923873421927,
+        "draw_rate": 0.33518005540166207
+      },
+      "league_logistic": {
+        "n": 361,
+        "draws": 121,
+        "brier": 0.21940390377649588,
+        "log_loss": 0.6297449707072588,
+        "mean_probability": 0.3073808132205591,
+        "draw_rate": 0.33518005540166207
+      }
+    },
+    "IT2": {
+      "baseline": {
+        "n": 426,
+        "draws": 135,
+        "brier": 0.21662188464916304,
+        "log_loss": 0.624854294919404,
+        "mean_probability": 0.3083139498106372,
+        "draw_rate": 0.31690140845070425
+      },
+      "poisson": {
+        "n": 426,
+        "draws": 135,
+        "brier": 0.21927547810080775,
+        "log_loss": 0.6315426358352333,
+        "mean_probability": 0.2666755198262854,
+        "draw_rate": 0.31690140845070425
+      },
+      "dixon_coles": {
+        "n": 426,
+        "draws": 135,
+        "brier": 0.2182003436792805,
+        "log_loss": 0.628777923552794,
+        "mean_probability": 0.27910844002496826,
+        "draw_rate": 0.31690140845070425
+      },
+      "pooled_logistic": {
+        "n": 426,
+        "draws": 135,
+        "brier": 0.21813178146851034,
+        "log_loss": 0.6285963147904856,
+        "mean_probability": 0.2987156326213907,
+        "draw_rate": 0.31690140845070425
+      },
+      "league_logistic": {
+        "n": 426,
+        "draws": 135,
+        "brier": 0.23537608074532304,
+        "log_loss": 0.6826151743632516,
+        "mean_probability": 0.22619569208114937,
+        "draw_rate": 0.31690140845070425
+      }
+    }
+  },
+  "final_test": {
+    "n": 1168,
+    "draws": 336,
+    "brier": 0.20485808410797657,
+    "log_loss": 0.5999498165560051,
+    "mean_probability": 0.2880213408614403,
+    "draw_rate": 0.2876712328767123
+  },
+  "final_test_candidates": {
+    "baseline": {
+      "n": 1168,
+      "draws": 336,
+      "brier": 0.20485808410797657,
+      "log_loss": 0.5999498165560051,
+      "mean_probability": 0.2880213408614403,
+      "draw_rate": 0.2876712328767123
+    },
+    "poisson": {
+      "n": 1168,
+      "draws": 336,
+      "brier": 0.20501225453872632,
+      "log_loss": 0.6002637786909764,
+      "mean_probability": 0.26329721333702905,
+      "draw_rate": 0.2876712328767123
+    },
+    "dixon_coles": {
+      "n": 1168,
+      "draws": 336,
+      "brier": 0.20456046370160763,
+      "log_loss": 0.5991129098412581,
+      "mean_probability": 0.27560306793929024,
+      "draw_rate": 0.2876712328767123
+    },
+    "pooled_logistic": {
+      "n": 1168,
+      "draws": 336,
+      "brier": 0.2056967204970062,
+      "log_loss": 0.6023729941780046,
+      "mean_probability": 0.27945426949640906,
+      "draw_rate": 0.2876712328767123
+    },
+    "league_logistic": {
+      "n": 1168,
+      "draws": 336,
+      "brier": 0.20860387312295908,
+      "log_loss": 0.6092489174693743,
+      "mean_probability": 0.2873942147336115,
+      "draw_rate": 0.2876712328767123
+    }
+  },
+  "final_test_by_league": {
+    "EN2": {
+      "n": 542,
+      "draws": 153,
+      "brier": 0.20302006714589996,
+      "log_loss": 0.596165998883865,
+      "mean_probability": 0.2647738477230428,
+      "draw_rate": 0.2822878228782288
+    },
+    "FR2": {
+      "n": 288,
+      "draws": 66,
+      "brier": 0.18174305578695346,
+      "log_loss": 0.5510242181929159,
+      "mean_probability": 0.29717408881411567,
+      "draw_rate": 0.22916666666666666
+    },
+    "IT2": {
+      "n": 338,
+      "draws": 117,
+      "brier": 0.22750108218460435,
+      "log_loss": 0.6477054423159744,
+      "mean_probability": 0.31750107420653173,
+      "draw_rate": 0.34615384615384615
+    }
+  },
+  "final_test_by_season": {
+    "2024-25": {
+      "n": 1168,
+      "draws": 336,
+      "brier": 0.20485808410797657,
+      "log_loss": 0.5999498165560051,
+      "mean_probability": 0.2880213408614403,
+      "draw_rate": 0.2876712328767123
+    }
+  },
+  "final_test_by_month": {
+    "2024-08": {
+      "n": 62,
+      "draws": 14,
+      "brier": 0.18141507564063986,
+      "log_loss": 0.5506242729235992,
+      "mean_probability": 0.2791728845874812,
+      "draw_rate": 0.22580645161290322
+    },
+    "2024-09": {
+      "n": 85,
+      "draws": 20,
+      "brier": 0.18264940155178264,
+      "log_loss": 0.552410750027874,
+      "mean_probability": 0.2885916322910734,
+      "draw_rate": 0.23529411764705882
+    },
+    "2024-10": {
+      "n": 135,
+      "draws": 52,
+      "brier": 0.24729173889783537,
+      "log_loss": 0.6911740651536441,
+      "mean_probability": 0.28705273553967203,
+      "draw_rate": 0.3851851851851852
+    },
+    "2024-11": {
+      "n": 132,
+      "draws": 47,
+      "brier": 0.23283026429465245,
+      "log_loss": 0.6595113678864302,
+      "mean_probability": 0.2861689180783603,
+      "draw_rate": 0.3560606060606061
+    },
+    "2024-12": {
+      "n": 144,
+      "draws": 37,
+      "brier": 0.19231016131088596,
+      "log_loss": 0.5731814363185858,
+      "mean_probability": 0.2900552612456158,
+      "draw_rate": 0.2569444444444444
+    },
+    "2025-01": {
+      "n": 138,
+      "draws": 41,
+      "brier": 0.20903204454719745,
+      "log_loss": 0.60897568927926,
+      "mean_probability": 0.28794021517768204,
+      "draw_rate": 0.2971014492753623
+    },
+    "2025-02": {
+      "n": 135,
+      "draws": 31,
+      "brier": 0.1793381655946121,
+      "log_loss": 0.5450979765986883,
+      "mean_probability": 0.2888601613353416,
+      "draw_rate": 0.22962962962962963
+    },
+    "2025-03": {
+      "n": 128,
+      "draws": 34,
+      "brier": 0.19487134706616271,
+      "log_loss": 0.5784094819459451,
+      "mean_probability": 0.2884552553742352,
+      "draw_rate": 0.265625
+    },
+    "2025-04": {
+      "n": 139,
+      "draws": 36,
+      "brier": 0.19071557437915115,
+      "log_loss": 0.5690402646662386,
+      "mean_probability": 0.28371672393829017,
+      "draw_rate": 0.2589928057553957
+    },
+    "2025-05": {
+      "n": 70,
+      "draws": 24,
+      "brier": 0.2311513397667039,
+      "log_loss": 0.6569394062586517,
+      "mean_probability": 0.3026396520473362,
+      "draw_rate": 0.34285714285714286
+    }
+  },
+  "uncertainty": {
+    "method": "UTC-date block bootstrap; 200 resamples; seed 1729; sampling uncertainty only",
+    "brier_95": [
+      0.19329271672381818,
+      0.2180428665119534
+    ],
+    "log_loss_95": [
+      0.5752754040435237,
+      0.6283113179184767
+    ]
+  },
+  "market_benchmark": {
+    "n": 0,
+    "reason": "No complete valid historical H/D/A odds; no profitability inference"
+  },
+  "selection_summary": {
+    "policy": "All eligible forecasts for probability evaluation; no historical BET selections",
+    "n": 1168,
+    "draws": 336,
+    "mean_probability": 0.2880213408614403,
+    "draw_rate": 0.2876712328767123,
+    "selection_frequency": 0.9442198868229588
+  },
+  "calibration_statement": "Empirical reliability only; probabilities are not advertised as calibrated without supporting evidence.",
+  "limitations": [
+    "Date-only sources with unknown kickoff timezone; conservative whole-day cutoff.",
+    "Missing league-seasons and cold-start teams restrict generalizability.",
+    "No independent prospective results; no validated BET recommendations.",
+    "No timestamped injuries, standings incentives, xG, lineups or tactical inputs.",
+    "No nonlinear feature search or partial pooling; fixed small candidate budget.",
+    "Bootstrap intervals do not account for all model/data uncertainty or cross-date serial dependence.",
+    "The 2022-24 gap is used for pre-test refitting and feature updates only, not model selection.",
+    "Sportbot previously inspected some later archives; held-out data is not a pristine prospective assessment."
+  ]
+}

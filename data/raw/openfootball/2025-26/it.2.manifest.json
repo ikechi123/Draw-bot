@@ -1,0 +1,13 @@
+{
+  "source_name": "openfootball/football.json",
+  "source_url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2025-26/it.2.json",
+  "downloaded_at": "2026-10-23T15:19:14.489583+00:00",
+  "sha256": "74e38be319c2c30b82abcd9aabd5468a79d36408e7f6f2b066eb8bf7938a06b5",
+  "data_version": "74e38be319c2c30b82abcd9aabd5468a79d36408e7f6f2b066eb8bf7938a06b5",
+  "competition": "IT2",
+  "season": "2025-26",
+  "bytes": 91100,
+  "etag": "\"e6e8ac741e47722ba19f27fa92f9b5f8c5c46e1f7720c14a60f040ca1f944178\"",
+  "coverage": "Regular-season full-time results after conservative exclusions; no odds",
+  "license": "Upstream public domain/CC0 football data; see docs/SOURCES.md"
+}

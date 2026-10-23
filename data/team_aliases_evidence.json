@@ -1,0 +1,267 @@
+{
+  "method": "Unique intersection of same-date same-role exact regulation-score candidates across all observed matches, followed by full fixture date/home/away/score verification. No fuzzy matching.",
+  "sources": [
+    "data/raw/sportbot/2020-21/E1.csv",
+    "data/raw/sportbot/2023-24/E1.csv",
+    "data/raw/openfootball/2020-21/en.2.json",
+    "data/raw/openfootball/2023-24/en.2.json"
+  ],
+  "observations": {
+    "Barnsley": [
+      {
+        "season": "2020-21",
+        "same_date_regulation_score_observations": 46
+      }
+    ],
+    "Birmingham": [
+      {
+        "season": "2020-21",
+        "same_date_regulation_score_observations": 46
+      },
+      {
+        "season": "2023-24",
+        "same_date_regulation_score_observations": 46
+      }
+    ],
+    "Blackburn": [
+      {
+        "season": "2020-21",
+        "same_date_regulation_score_observations": 46
+      },
+      {
+        "season": "2023-24",
+        "same_date_regulation_score_observations": 46
+      }
+    ],
+    "Bournemouth": [
+      {
+        "season": "2020-21",
+        "same_date_regulation_score_observations": 46
+      }
+    ],
+    "Brentford": [
+      {
+        "season": "2020-21",
+        "same_date_regulation_score_observations": 46
+      }
+    ],
+    "Bristol City": [
+      {
+        "season": "2020-21",
+        "same_date_regulation_score_observations": 46
+      },
+      {
+        "season": "2023-24",
+        "same_date_regulation_score_observations": 46
+      }
+    ],
+    "Cardiff": [
+      {
+        "season": "2020-21",
+        "same_date_regulation_score_observations": 46
+      },
+      {
+        "season": "2023-24",
+        "same_date_regulation_score_observations": 46
+      }
+    ],
+    "Coventry": [
+      {
+        "season": "2020-21",
+        "same_date_regulation_score_observations": 46
+      },
+      {
+        "season": "2023-24",
+        "same_date_regulation_score_observations": 46
+      }
+    ],
+    "Derby": [
+      {
+        "season": "2020-21",
+        "same_date_regulation_score_observations": 46
+      }
+    ],
+    "Huddersfield": [
+      {
+        "season": "2020-21",
+        "same_date_regulation_score_observations": 46
+      },
+      {
+        "season": "2023-24",
+        "same_date_regulation_score_observations": 46
+      }
+    ],
+    "Luton": [
+      {
+        "season": "2020-21",
+        "same_date_regulation_score_observations": 46
+      }
+    ],
+    "Middlesbrough": [
+      {
+        "season": "2020-21",
+        "same_date_regulation_score_observations": 46
+      },
+      {
+        "season": "2023-24",
+        "same_date_regulation_score_observations": 46
+      }
+    ],
+    "Millwall": [
+      {
+        "season": "2020-21",
+        "same_date_regulation_score_observations": 46
+      },
+      {
+        "season": "2023-24",
+        "same_date_regulation_score_observations": 46
+      }
+    ],
+    "Norwich": [
+      {
+        "season": "2020-21",
+        "same_date_regulation_score_observations": 46
+      },
+      {
+        "season": "2023-24",
+        "same_date_regulation_score_observations": 46
+      }
+    ],
+    "Nott'm Forest": [
+      {
+        "season": "2020-21",
+        "same_date_regulation_score_observations": 46
+      }
+    ],
+    "Preston": [
+      {
+        "season": "2020-21",
+        "same_date_regulation_score_observations": 46
+      },
+      {
+        "season": "2023-24",
+        "same_date_regulation_score_observations": 46
+      }
+    ],
+    "QPR": [
+      {
+        "season": "2020-21",
+        "same_date_regulation_score_observations": 46
+      },
+      {
+        "season": "2023-24",
+        "same_date_regulation_score_observations": 46
+      }
+    ],
+    "Reading": [
+      {
+        "season": "2020-21",
+        "same_date_regulation_score_observations": 46
+      }
+    ],
+    "Rotherham": [
+      {
+        "season": "2020-21",
+        "same_date_regulation_score_observations": 46
+      },
+      {
+        "season": "2023-24",
+        "same_date_regulation_score_observations": 46
+      }
+    ],
+    "Sheffield Weds": [
+      {
+        "season": "2020-21",
+        "same_date_regulation_score_observations": 46
+      },
+      {
+        "season": "2023-24",
+        "same_date_regulation_score_observations": 46
+      }
+    ],
+    "Stoke": [
+      {
+        "season": "2020-21",
+        "same_date_regulation_score_observations": 46
+      },
+      {
+        "season": "2023-24",
+        "same_date_regulation_score_observations": 46
+      }
+    ],
+    "Swansea": [
+      {
+        "season": "2020-21",
+        "same_date_regulation_score_observations": 46
+      },
+      {
+        "season": "2023-24",
+        "same_date_regulation_score_observations": 46
+      }
+    ],
+    "Watford": [
+      {
+        "season": "2020-21",
+        "same_date_regulation_score_observations": 46
+      },
+      {
+        "season": "2023-24",
+        "same_date_regulation_score_observations": 46
+      }
+    ],
+    "Wycombe": [
+      {
+        "season": "2020-21",
+        "same_date_regulation_score_observations": 46
+      }
+    ],
+    "Hull": [
+      {
+        "season": "2023-24",
+        "same_date_regulation_score_observations": 46
+      }
+    ],
+    "Ipswich": [
+      {
+        "season": "2023-24",
+        "same_date_regulation_score_observations": 46
+      }
+    ],
+    "Leeds": [
+      {
+        "season": "2023-24",
+        "same_date_regulation_score_observations": 46
+      }
+    ],
+    "Leicester": [
+      {
+        "season": "2023-24",
+        "same_date_regulation_score_observations": 46
+      }
+    ],
+    "Plymouth": [
+      {
+        "season": "2023-24",
+        "same_date_regulation_score_observations": 46
+      }
+    ],
+    "Southampton": [
+      {
+        "season": "2023-24",
+        "same_date_regulation_score_observations": 46
+      }
+    ],
+    "Sunderland": [
+      {
+        "season": "2023-24",
+        "same_date_regulation_score_observations": 46
+      }
+    ],
+    "West Brom": [
+      {
+        "season": "2023-24",
+        "same_date_regulation_score_observations": 46
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "source_name": "openfootball/football.json",
+  "source_url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2025-26/fr.2.json",
+  "downloaded_at": "2026-10-23T15:19:14.503635+00:00",
+  "sha256": "bf9a5d2a3caee58d71dd0f9b399829c9e7878aa4cb65ae5563b484269fbf5cb0",
+  "data_version": "bf9a5d2a3caee58d71dd0f9b399829c9e7878aa4cb65ae5563b484269fbf5cb0",
+  "competition": "FR2",
+  "season": "2025-26",
+  "bytes": 57609,
+  "etag": "\"e070d340f9ef35e602ab574a189a5a7b59744515032c50e3fe8b6ab39f5f5d0b\"",
+  "coverage": "Regular-season full-time results after conservative exclusions; no odds",
+  "license": "Upstream public domain/CC0 football data; see docs/SOURCES.md"
+}

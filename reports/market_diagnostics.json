@@ -1,0 +1,246 @@
+{
+  "format": 1,
+  "source_predictions_sha256": "7371f62cc5e311e70359593bd5aeefcc4ebea267a936021bca45cec00e1b7f51",
+  "purpose": "Bookmaker diagnostics only; no model selection, calibration or final-test tuning",
+  "duplicate_fixture_rows_removed": 0,
+  "odds_timing": "Recorded closing fields have unknown collection timestamps. They are never treated as early or live prices.",
+  "uncertainty_limitations": "Date-block intervals omit model, source, price-availability and cross-date dependence uncertainty.",
+  "periods": {
+    "validation": {
+      "forecasts": 1812,
+      "valid_complete_1x2_prices": 496,
+      "missing_or_non_numeric_triplets": 1316,
+      "invalid_finite_or_decimal_triplets": 0,
+      "execution_eligible_count": 0,
+      "executable_profit_loss": null,
+      "executable_yield": null,
+      "execution_reason": "Historical forecasts have no verified quote/prediction availability timeline; all execution claims are withheld.",
+      "model_on_identical_priced_matches": {
+        "n": 496,
+        "draws": 125,
+        "brier": 0.18920118805151398,
+        "log_loss": 0.5663080887881137,
+        "mean_probability": 0.27832307223998737,
+        "draw_rate": 0.25201612903225806
+      },
+      "margin_adjusted_market_on_identical_matches": {
+        "n": 496,
+        "draws": 125,
+        "brier": 0.18907719381235483,
+        "log_loss": 0.5657318918987357,
+        "mean_probability": 0.281567609548525,
+        "draw_rate": 0.25201612903225806
+      },
+      "mean_overround": 0.05484233307729987,
+      "paper_closing_scenario": {
+        "priced_matches": 496,
+        "selected_matches": 104,
+        "selection_rule": "estimated probability * closing draw odds - 1 > 0; threshold fixed at zero",
+        "selection_frequency": 0.20967741935483872,
+        "void_count": 0,
+        "draws": 28,
+        "draw_hit_rate": 0.2692307692307692,
+        "mean_probability": 0.27859343468819125,
+        "mean_draw_odds": 3.990576923076923,
+        "flat_stake_profit_loss": 3.299999999999999,
+        "yield": 0.03173076923076922,
+        "maximum_date_batch_drawdown": 22.2,
+        "longest_losing_streak": null,
+        "longest_losing_streak_bounds": [
+          20,
+          22
+        ],
+        "yield_date_block_95": [
+          -0.22885850694444448,
+          0.348774013722127
+        ],
+        "uncertainty_method": "Whole UTC-date bootstrap; 200 resamples; seed 1729; sampling variation only",
+        "timing_warning": "No within-day ordering is assumed. Drawdown settles whole dates; losing-streak bounds cover possible within-date orders.",
+        "classification": "Counterfactual recorded-closing-price arithmetic; not an executable backtest or actual betting result",
+        "by_league": {
+          "EN2": {
+            "priced_matches": 496,
+            "selected_matches": 104,
+            "selection_rule": "estimated probability * closing draw odds - 1 > 0; threshold fixed at zero",
+            "selection_frequency": 0.20967741935483872,
+            "void_count": 0,
+            "draws": 28,
+            "draw_hit_rate": 0.2692307692307692,
+            "mean_probability": 0.27859343468819125,
+            "mean_draw_odds": 3.990576923076923,
+            "flat_stake_profit_loss": 3.299999999999999,
+            "yield": 0.03173076923076922,
+            "maximum_date_batch_drawdown": 22.2,
+            "longest_losing_streak": null,
+            "longest_losing_streak_bounds": [
+              20,
+              22
+            ],
+            "yield_date_block_95": [
+              -0.22885850694444448,
+              0.348774013722127
+            ],
+            "uncertainty_method": "Whole UTC-date bootstrap; 200 resamples; seed 1729; sampling variation only",
+            "timing_warning": "No within-day ordering is assumed. Drawdown settles whole dates; losing-streak bounds cover possible within-date orders."
+          }
+        },
+        "by_season": {
+          "2020-21": {
+            "priced_matches": 496,
+            "selected_matches": 104,
+            "selection_rule": "estimated probability * closing draw odds - 1 > 0; threshold fixed at zero",
+            "selection_frequency": 0.20967741935483872,
+            "void_count": 0,
+            "draws": 28,
+            "draw_hit_rate": 0.2692307692307692,
+            "mean_probability": 0.27859343468819125,
+            "mean_draw_odds": 3.990576923076923,
+            "flat_stake_profit_loss": 3.299999999999999,
+            "yield": 0.03173076923076922,
+            "maximum_date_batch_drawdown": 22.2,
+            "longest_losing_streak": null,
+            "longest_losing_streak_bounds": [
+              20,
+              22
+            ],
+            "yield_date_block_95": [
+              -0.22885850694444448,
+              0.348774013722127
+            ],
+            "uncertainty_method": "Whole UTC-date bootstrap; 200 resamples; seed 1729; sampling variation only",
+            "timing_warning": "No within-day ordering is assumed. Drawdown settles whole dates; losing-streak bounds cover possible within-date orders."
+          }
+        },
+        "by_odds_range": {
+          "[1,2.5)": {
+            "priced_matches": 0,
+            "selected_matches": 0,
+            "selection_rule": "estimated probability * closing draw odds - 1 > 0; threshold fixed at zero",
+            "selection_frequency": null,
+            "void_count": 0,
+            "draws": 0,
+            "draw_hit_rate": null,
+            "mean_probability": null,
+            "mean_draw_odds": null,
+            "flat_stake_profit_loss": null,
+            "yield": null,
+            "maximum_date_batch_drawdown": null,
+            "longest_losing_streak": null,
+            "longest_losing_streak_bounds": null,
+            "yield_date_block_95": null,
+            "uncertainty_method": "Whole UTC-date bootstrap; 200 resamples; seed 1729; sampling variation only",
+            "timing_warning": "No within-day ordering is assumed. Drawdown settles whole dates; losing-streak bounds cover possible within-date orders."
+          },
+          "[2.5,3)": {
+            "priced_matches": 14,
+            "selected_matches": 0,
+            "selection_rule": "estimated probability * closing draw odds - 1 > 0; threshold fixed at zero",
+            "selection_frequency": 0.0,
+            "void_count": 0,
+            "draws": 0,
+            "draw_hit_rate": null,
+            "mean_probability": null,
+            "mean_draw_odds": null,
+            "flat_stake_profit_loss": null,
+            "yield": null,
+            "maximum_date_batch_drawdown": null,
+            "longest_losing_streak": null,
+            "longest_losing_streak_bounds": null,
+            "yield_date_block_95": null,
+            "uncertainty_method": "Whole UTC-date bootstrap; 200 resamples; seed 1729; sampling variation only",
+            "timing_warning": "No within-day ordering is assumed. Drawdown settles whole dates; losing-streak bounds cover possible within-date orders."
+          },
+          "[3,3.5)": {
+            "priced_matches": 332,
+            "selected_matches": 0,
+            "selection_rule": "estimated probability * closing draw odds - 1 > 0; threshold fixed at zero",
+            "selection_frequency": 0.0,
+            "void_count": 0,
+            "draws": 0,
+            "draw_hit_rate": null,
+            "mean_probability": null,
+            "mean_draw_odds": null,
+            "flat_stake_profit_loss": null,
+            "yield": null,
+            "maximum_date_batch_drawdown": null,
+            "longest_losing_streak": null,
+            "longest_losing_streak_bounds": null,
+            "yield_date_block_95": null,
+            "uncertainty_method": "Whole UTC-date bootstrap; 200 resamples; seed 1729; sampling variation only",
+            "timing_warning": "No within-day ordering is assumed. Drawdown settles whole dates; losing-streak bounds cover possible within-date orders."
+          },
+          "[3.5,4)": {
+            "priced_matches": 111,
+            "selected_matches": 65,
+            "selection_rule": "estimated probability * closing draw odds - 1 > 0; threshold fixed at zero",
+            "selection_frequency": 0.5855855855855856,
+            "void_count": 0,
+            "draws": 20,
+            "draw_hit_rate": 0.3076923076923077,
+            "mean_probability": 0.2797577426151929,
+            "mean_draw_odds": 3.7161538461538464,
+            "flat_stake_profit_loss": 9.199999999999996,
+            "yield": 0.14153846153846147,
+            "maximum_date_batch_drawdown": 10.0,
+            "longest_losing_streak": null,
+            "longest_losing_streak_bounds": [
+              10,
+              11
+            ],
+            "yield_date_block_95": [
+              -0.20632131147540986,
+              0.5384739866908653
+            ],
+            "uncertainty_method": "Whole UTC-date bootstrap; 200 resamples; seed 1729; sampling variation only",
+            "timing_warning": "No within-day ordering is assumed. Drawdown settles whole dates; losing-streak bounds cover possible within-date orders."
+          },
+          "[4,inf)": {
+            "priced_matches": 39,
+            "selected_matches": 39,
+            "selection_rule": "estimated probability * closing draw odds - 1 > 0; threshold fixed at zero",
+            "selection_frequency": 1.0,
+            "void_count": 0,
+            "draws": 8,
+            "draw_hit_rate": 0.20512820512820512,
+            "mean_probability": 0.27665292147652204,
+            "mean_draw_odds": 4.447948717948718,
+            "flat_stake_profit_loss": -5.8999999999999995,
+            "yield": -0.15128205128205127,
+            "maximum_date_batch_drawdown": 15.3,
+            "longest_losing_streak": null,
+            "longest_losing_streak_bounds": [
+              14,
+              14
+            ],
+            "yield_date_block_95": [
+              -0.5453958333333334,
+              0.45280514705882363
+            ],
+            "uncertainty_method": "Whole UTC-date bootstrap; 200 resamples; seed 1729; sampling variation only",
+            "timing_warning": "No within-day ordering is assumed. Drawdown settles whole dates; losing-streak bounds cover possible within-date orders."
+          }
+        },
+        "exclusions": {
+          "complete_valid_prices_not_explicitly_closing": 0,
+          "nonpositive_expected_return": 392,
+          "missing_or_invalid_complete_prices": 1316
+        }
+      },
+      "unknown_quote_timestamp_count": 496
+    },
+    "final_test": {
+      "forecasts": 1168,
+      "valid_complete_1x2_prices": 0,
+      "missing_or_non_numeric_triplets": 1168,
+      "invalid_finite_or_decimal_triplets": 0,
+      "execution_eligible_count": 0,
+      "executable_profit_loss": null,
+      "executable_yield": null,
+      "execution_reason": "Historical forecasts have no verified quote/prediction availability timeline; all execution claims are withheld.",
+      "model_on_identical_priced_matches": null,
+      "margin_adjusted_market_on_identical_matches": null,
+      "mean_overround": null,
+      "paper_closing_scenario": null
+    }
+  }
+}
