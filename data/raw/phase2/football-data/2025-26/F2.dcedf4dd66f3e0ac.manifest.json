@@ -1,0 +1,35 @@
+{
+  "source_name": "Football-Data.co.uk",
+  "source_url": "https://www.football-data.co.uk/mmz4281/2526/F2.csv",
+  "downloaded_at": "2026-10-24T14:10:54.789584+00:00",
+  "sha256": "dcedf4dd66f3e0ac8efb8ccd2e5489882068e5630c041702b15c1d0fe70c6017",
+  "data_version": "dcedf4dd66f3e0ac8efb8ccd2e5489882068e5630c041702b15c1d0fe70c6017",
+  "league": "FR2",
+  "competition": "France — Ligue 2",
+  "season": "2025-26",
+  "bytes": 156238,
+  "etag": "\"2624e-651926429747e\"",
+  "last_modified": "Mon, 11 May 2026 22:37:27 GMT",
+  "completed_matches": 305,
+  "first_date": "2025-08-09T00:00:00+00:00",
+  "last_date": "2026-05-09T00:00:00+00:00",
+  "matches_with_full_1x2": 305,
+  "historical_odds_timestamp": null,
+  "kickoff_timezone_verified": false,
+  "data_terms": "Freely downloadable for personal research; provider retains its data terms. No paid services used.",
+  "limitations": [
+    "Date-only historical features; provider clock time is not relabelled UTC.",
+    "Unknown awarded/abandoned/neutral flags may remain in source.",
+    "Exact historical quote collection times unavailable; prices are not early-time executable evidence."
+  ],
+  "exclusions": [
+    {
+      "source_file": "https://www.football-data.co.uk/mmz4281/2526/F2.csv",
+      "row": 137,
+      "date": "05/12/2025",
+      "home": "Bastia",
+      "away": "Red Star",
+      "reason": "No completed full-time result"
+    }
+  ]
+}

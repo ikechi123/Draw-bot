@@ -1,0 +1,20 @@
+{
+  "source_name": "openfootball/italy",
+  "source_commit": "48954d163c312aa705efacb64f771267031fe6eb",
+  "source_url": "https://raw.githubusercontent.com/openfootball/italy/48954d163c312aa705efacb64f771267031fe6eb/2024-25/3-seriec_a.txt",
+  "retrieved_at": "2026-10-24T14:11:06.184521+00:00",
+  "retrieval_method": "Pinned Git checkout; original blob bytes preserved",
+  "sha256": "247801abbd880d16228959ab09c8330f4ab3dcf0645fdfe6dd058b5e3edd50d4",
+  "bytes": 29066,
+  "artifact_kind": "original_source_bytes",
+  "competition": "IT3A",
+  "group": "A",
+  "season": "2024-25",
+  "license": "CC0-1.0",
+  "coverage": "Numbered regular matchdays only; unscored rows are NOT completed results",
+  "limitations": [
+    "No source kickoff timezone",
+    "Unknown unmarked awarded/neutral flags",
+    "Only one stale season found"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source_name": "Football-Data.co.uk",
+  "source_url": "https://www.football-data.co.uk/mmz4281/2526/E1.csv",
+  "downloaded_at": "2026-10-24T14:10:56.630371+00:00",
+  "sha256": "98954c319950f19158624b17a154ef1c56eb7b8d169ef317f28f06d11d0b9a74",
+  "data_version": "98954c319950f19158624b17a154ef1c56eb7b8d169ef317f28f06d11d0b9a74",
+  "league": "EN2",
+  "competition": "England — Championship",
+  "season": "2025-26",
+  "bytes": 294390,
+  "etag": "\"47df6-650f1d2081001\"",
+  "last_modified": "Sun, 03 May 2026 23:03:21 GMT",
+  "completed_matches": 552,
+  "first_date": "2025-08-08T00:00:00+00:00",
+  "last_date": "2026-05-02T00:00:00+00:00",
+  "matches_with_full_1x2": 552,
+  "historical_odds_timestamp": null,
+  "kickoff_timezone_verified": false,
+  "data_terms": "Freely downloadable for personal research; provider retains its data terms. No paid services used.",
+  "limitations": [
+    "Date-only historical features; provider clock time is not relabelled UTC.",
+    "Unknown awarded/abandoned/neutral flags may remain in source.",
+    "Exact historical quote collection times unavailable; prices are not early-time executable evidence."
+  ],
+  "exclusions": []
+}

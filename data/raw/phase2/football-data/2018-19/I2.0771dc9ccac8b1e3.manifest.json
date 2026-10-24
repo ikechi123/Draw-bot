@@ -1,0 +1,27 @@
+{
+  "source_name": "Football-Data.co.uk",
+  "source_url": "https://www.football-data.co.uk/mmz4281/1819/I2.csv",
+  "downloaded_at": "2026-10-24T14:13:20.204387+00:00",
+  "sha256": "0771dc9ccac8b1e36e6430aeba4e6bddb960eae14b6e196191998ab2fdaa3a82",
+  "data_version": "0771dc9ccac8b1e36e6430aeba4e6bddb960eae14b6e196191998ab2fdaa3a82",
+  "league": "IT2",
+  "competition": "Italy — Serie B",
+  "season": "2018-19",
+  "bytes": 82327,
+  "encoding": "cp1252",
+  "etag": "\"14197-5a8a07f3070b6\"",
+  "last_modified": "Sun, 21 Jun 2020 23:29:25 GMT",
+  "completed_matches": 342,
+  "first_date": "2018-08-24T00:00:00+00:00",
+  "last_date": "2019-05-11T00:00:00+00:00",
+  "matches_with_full_1x2": 342,
+  "historical_odds_timestamp": null,
+  "kickoff_timezone_verified": false,
+  "data_terms": "Freely downloadable for personal research; provider retains its data terms. No paid services used.",
+  "limitations": [
+    "Date-only historical features; provider clock time is not relabelled UTC.",
+    "Unknown awarded/abandoned/neutral flags may remain in source.",
+    "Exact historical quote collection times unavailable; prices are not early-time executable evidence."
+  ],
+  "exclusions": []
+}

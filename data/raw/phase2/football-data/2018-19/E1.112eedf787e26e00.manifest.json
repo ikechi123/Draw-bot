@@ -1,0 +1,26 @@
+{
+  "source_name": "Football-Data.co.uk",
+  "source_url": "https://www.football-data.co.uk/mmz4281/1819/E1.csv",
+  "downloaded_at": "2026-10-24T14:10:55.105597+00:00",
+  "sha256": "112eedf787e26e00aac1442ef86e7fee5d4a43f86552ff2dac31ceb95a849487",
+  "data_version": "112eedf787e26e00aac1442ef86e7fee5d4a43f86552ff2dac31ceb95a849487",
+  "league": "EN2",
+  "competition": "England — Championship",
+  "season": "2018-19",
+  "bytes": 140915,
+  "etag": "\"22673-5a8a07f3cf3f5\"",
+  "last_modified": "Sun, 21 Jun 2020 23:29:26 GMT",
+  "completed_matches": 552,
+  "first_date": "2018-08-03T00:00:00+00:00",
+  "last_date": "2019-05-05T00:00:00+00:00",
+  "matches_with_full_1x2": 551,
+  "historical_odds_timestamp": null,
+  "kickoff_timezone_verified": false,
+  "data_terms": "Freely downloadable for personal research; provider retains its data terms. No paid services used.",
+  "limitations": [
+    "Date-only historical features; provider clock time is not relabelled UTC.",
+    "Unknown awarded/abandoned/neutral flags may remain in source.",
+    "Exact historical quote collection times unavailable; prices are not early-time executable evidence."
+  ],
+  "exclusions": []
+}

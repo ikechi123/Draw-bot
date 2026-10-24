@@ -1,0 +1,26 @@
+{
+  "source_name": "Football-Data.co.uk",
+  "source_url": "https://www.football-data.co.uk/mmz4281/2425/I2.csv",
+  "downloaded_at": "2026-10-24T14:10:53.378992+00:00",
+  "sha256": "ec5aa4ff25da520a1c03a4f6cf7bc87d318acd25b22270fa9e0080d95ac81b7d",
+  "data_version": "ec5aa4ff25da520a1c03a4f6cf7bc87d318acd25b22270fa9e0080d95ac81b7d",
+  "league": "IT2",
+  "competition": "Italy — Serie B",
+  "season": "2024-25",
+  "bytes": 192674,
+  "etag": "\"2f0a2-63533017da7ca\"",
+  "last_modified": "Thu, 15 May 2025 21:04:04 GMT",
+  "completed_matches": 380,
+  "first_date": "2024-08-16T00:00:00+00:00",
+  "last_date": "2025-05-13T00:00:00+00:00",
+  "matches_with_full_1x2": 380,
+  "historical_odds_timestamp": null,
+  "kickoff_timezone_verified": false,
+  "data_terms": "Freely downloadable for personal research; provider retains its data terms. No paid services used.",
+  "limitations": [
+    "Date-only historical features; provider clock time is not relabelled UTC.",
+    "Unknown awarded/abandoned/neutral flags may remain in source.",
+    "Exact historical quote collection times unavailable; prices are not early-time executable evidence."
+  ],
+  "exclusions": []
+}

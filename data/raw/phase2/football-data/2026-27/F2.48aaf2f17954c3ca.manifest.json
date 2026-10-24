@@ -1,0 +1,26 @@
+{
+  "source_name": "Football-Data.co.uk",
+  "source_url": "https://www.football-data.co.uk/mmz4281/2627/F2.csv",
+  "downloaded_at": "2026-10-24T14:10:54.772153+00:00",
+  "sha256": "48aaf2f17954c3ca4d40a2034266abf8d7d4cd1e1c8c8b47e2a7463edb38ea60",
+  "data_version": "48aaf2f17954c3ca4d40a2034266abf8d7d4cd1e1c8c8b47e2a7463edb38ea60",
+  "league": "FR2",
+  "competition": "France — Ligue 2",
+  "season": "2026-27",
+  "bytes": 38812,
+  "etag": "\"979c-65e41f1596670\"",
+  "last_modified": "Tue, 20 Oct 2026 09:06:15 GMT",
+  "completed_matches": 81,
+  "first_date": "2026-08-08T00:00:00+00:00",
+  "last_date": "2026-10-19T00:00:00+00:00",
+  "matches_with_full_1x2": 81,
+  "historical_odds_timestamp": null,
+  "kickoff_timezone_verified": false,
+  "data_terms": "Freely downloadable for personal research; provider retains its data terms. No paid services used.",
+  "limitations": [
+    "Date-only historical features; provider clock time is not relabelled UTC.",
+    "Unknown awarded/abandoned/neutral flags may remain in source.",
+    "Exact historical quote collection times unavailable; prices are not early-time executable evidence."
+  ],
+  "exclusions": []
+}

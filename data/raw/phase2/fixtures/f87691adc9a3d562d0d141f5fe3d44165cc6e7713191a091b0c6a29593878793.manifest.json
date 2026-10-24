@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.football-data.co.uk/fixtures.csv",
+  "downloaded_at": "2026-10-24T14:18:45.423489+00:00",
+  "sha256": "f87691adc9a3d562d0d141f5fe3d44165cc6e7713191a091b0c6a29593878793",
+  "bytes": 54847,
+  "data_version": "f87691adc9a3d562d0d141f5fe3d44165cc6e7713191a091b0c6a29593878793",
+  "competitions": [
+    "IT2",
+    "FR2",
+    "EN2"
+  ],
+  "scope": "Original shared provider CSV; normalized view includes target competitions only",
+  "odds_timestamp": null,
+  "source_timezone_documented": false
+}

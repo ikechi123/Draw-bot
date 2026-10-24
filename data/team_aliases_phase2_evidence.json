@@ -1,0 +1,4092 @@
+{
+  "method": "Unique >=3 appearance intersection by source date, home/away role and exact full-time score; then >=3 full mapped-fixture score confirmations. No fuzzy matching.",
+  "minimum_confirmations": 3,
+  "aliases": [
+    {
+      "league": "EN2",
+      "native_name": "Aston Villa",
+      "canonical": "Aston Villa",
+      "complete_exact_fixture_confirmations": 46,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Aston Villa",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/E1.112eedf787e26e00.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/en.2.json",
+          "source_sha256": "112eedf787e26e00aac1442ef86e7fee5d4a43f86552ff2dac31ceb95a849487"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Barnsley",
+      "canonical": "Barnsley FC",
+      "complete_exact_fixture_confirmations": 132,
+      "observations": [
+        {
+          "season": "2019-20",
+          "canonical": "Barnsley FC",
+          "same_date_role_score_observations": 40,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/E1.f31450c623c0b74b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/en.2.json",
+          "source_sha256": "f31450c623c0b74b89692584a85924cc652d33ec89757acf4b2dda5e26261d57"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Barnsley FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/E1.cf93295e310c60e5.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/en.2.json",
+          "source_sha256": "cf93295e310c60e5b97ae7466d772f8ec6a908ad401e38fceb7e8617369d5073"
+        },
+        {
+          "season": "2021-22",
+          "canonical": "Barnsley FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2021-22/E1.a181451be4801b9f.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2021-22/en.2.json",
+          "source_sha256": "a181451be4801b9f838daf5f6aaf21e9f09d36042be9e6c15388e71001e772ea"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Birmingham",
+      "canonical": "Birmingham City FC",
+      "complete_exact_fixture_confirmations": 314,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Birmingham City",
+          "same_date_role_score_observations": 45,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/E1.112eedf787e26e00.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/en.2.json",
+          "source_sha256": "112eedf787e26e00aac1442ef86e7fee5d4a43f86552ff2dac31ceb95a849487"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "Birmingham City",
+          "same_date_role_score_observations": 39,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/E1.f31450c623c0b74b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/en.2.json",
+          "source_sha256": "f31450c623c0b74b89692584a85924cc652d33ec89757acf4b2dda5e26261d57"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Birmingham City FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/E1.cf93295e310c60e5.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/en.2.json",
+          "source_sha256": "cf93295e310c60e5b97ae7466d772f8ec6a908ad401e38fceb7e8617369d5073"
+        },
+        {
+          "season": "2021-22",
+          "canonical": "Birmingham City FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2021-22/E1.a181451be4801b9f.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2021-22/en.2.json",
+          "source_sha256": "a181451be4801b9f838daf5f6aaf21e9f09d36042be9e6c15388e71001e772ea"
+        },
+        {
+          "season": "2022-23",
+          "canonical": "Birmingham City FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2022-23/E1.cd38ab0586ea8cb4.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2022-23/en.2.json",
+          "source_sha256": "cd38ab0586ea8cb4d573c363ff70749117f116da5b2741e5b0ea37da05860b1b"
+        },
+        {
+          "season": "2023-24",
+          "canonical": "Birmingham City FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2023-24/E1.5737f6cc95c95092.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2023-24/en.2.json",
+          "source_sha256": "5737f6cc95c95092b28317f41d3123e2fb09345434efc1c84bbdf15830849ab3"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Birmingham City FC",
+          "same_date_role_score_observations": 45,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/E1.98954c319950f191.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+          "source_sha256": "98954c319950f19158624b17a154ef1c56eb7b8d169ef317f28f06d11d0b9a74"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Blackburn",
+      "canonical": "Blackburn Rovers FC",
+      "complete_exact_fixture_confirmations": 358,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Blackburn Rovers",
+          "same_date_role_score_observations": 45,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/E1.112eedf787e26e00.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/en.2.json",
+          "source_sha256": "112eedf787e26e00aac1442ef86e7fee5d4a43f86552ff2dac31ceb95a849487"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "Blackburn Rovers",
+          "same_date_role_score_observations": 40,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/E1.f31450c623c0b74b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/en.2.json",
+          "source_sha256": "f31450c623c0b74b89692584a85924cc652d33ec89757acf4b2dda5e26261d57"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Blackburn Rovers FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/E1.cf93295e310c60e5.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/en.2.json",
+          "source_sha256": "cf93295e310c60e5b97ae7466d772f8ec6a908ad401e38fceb7e8617369d5073"
+        },
+        {
+          "season": "2021-22",
+          "canonical": "Blackburn Rovers FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2021-22/E1.a181451be4801b9f.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2021-22/en.2.json",
+          "source_sha256": "a181451be4801b9f838daf5f6aaf21e9f09d36042be9e6c15388e71001e772ea"
+        },
+        {
+          "season": "2022-23",
+          "canonical": "Blackburn Rovers FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2022-23/E1.cd38ab0586ea8cb4.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2022-23/en.2.json",
+          "source_sha256": "cd38ab0586ea8cb4d573c363ff70749117f116da5b2741e5b0ea37da05860b1b"
+        },
+        {
+          "season": "2023-24",
+          "canonical": "Blackburn Rovers FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2023-24/E1.5737f6cc95c95092.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2023-24/en.2.json",
+          "source_sha256": "5737f6cc95c95092b28317f41d3123e2fb09345434efc1c84bbdf15830849ab3"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Blackburn Rovers FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/E1.f34c340446c91637.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/en.2.json",
+          "source_sha256": "f34c340446c916374be66bdc2fb25b87ee7f2662712ca009653d03ac705535f9"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Blackburn Rovers FC",
+          "same_date_role_score_observations": 42,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/E1.98954c319950f191.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+          "source_sha256": "98954c319950f19158624b17a154ef1c56eb7b8d169ef317f28f06d11d0b9a74"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Blackpool",
+      "canonical": "Blackpool FC",
+      "complete_exact_fixture_confirmations": 92,
+      "observations": [
+        {
+          "season": "2021-22",
+          "canonical": "Blackpool FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2021-22/E1.a181451be4801b9f.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2021-22/en.2.json",
+          "source_sha256": "a181451be4801b9f838daf5f6aaf21e9f09d36042be9e6c15388e71001e772ea"
+        },
+        {
+          "season": "2022-23",
+          "canonical": "Blackpool FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2022-23/E1.cd38ab0586ea8cb4.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2022-23/en.2.json",
+          "source_sha256": "cd38ab0586ea8cb4d573c363ff70749117f116da5b2741e5b0ea37da05860b1b"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Bolton",
+      "canonical": "Bolton Wanderers",
+      "complete_exact_fixture_confirmations": 45,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Bolton Wanderers",
+          "same_date_role_score_observations": 45,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/E1.112eedf787e26e00.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/en.2.json",
+          "source_sha256": "112eedf787e26e00aac1442ef86e7fee5d4a43f86552ff2dac31ceb95a849487"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Bournemouth",
+      "canonical": "AFC Bournemouth",
+      "complete_exact_fixture_confirmations": 92,
+      "observations": [
+        {
+          "season": "2020-21",
+          "canonical": "AFC Bournemouth",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/E1.cf93295e310c60e5.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/en.2.json",
+          "source_sha256": "cf93295e310c60e5b97ae7466d772f8ec6a908ad401e38fceb7e8617369d5073"
+        },
+        {
+          "season": "2021-22",
+          "canonical": "AFC Bournemouth",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2021-22/E1.a181451be4801b9f.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2021-22/en.2.json",
+          "source_sha256": "a181451be4801b9f838daf5f6aaf21e9f09d36042be9e6c15388e71001e772ea"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Brentford",
+      "canonical": "Brentford FC",
+      "complete_exact_fixture_confirmations": 131,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Brentford FC",
+          "same_date_role_score_observations": 45,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/E1.112eedf787e26e00.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/en.2.json",
+          "source_sha256": "112eedf787e26e00aac1442ef86e7fee5d4a43f86552ff2dac31ceb95a849487"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "Brentford FC",
+          "same_date_role_score_observations": 40,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/E1.f31450c623c0b74b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/en.2.json",
+          "source_sha256": "f31450c623c0b74b89692584a85924cc652d33ec89757acf4b2dda5e26261d57"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Brentford FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/E1.cf93295e310c60e5.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/en.2.json",
+          "source_sha256": "cf93295e310c60e5b97ae7466d772f8ec6a908ad401e38fceb7e8617369d5073"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Bristol City",
+      "canonical": "Bristol City FC",
+      "complete_exact_fixture_confirmations": 357,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Bristol City",
+          "same_date_role_score_observations": 45,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/E1.112eedf787e26e00.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/en.2.json",
+          "source_sha256": "112eedf787e26e00aac1442ef86e7fee5d4a43f86552ff2dac31ceb95a849487"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "Bristol City",
+          "same_date_role_score_observations": 39,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/E1.f31450c623c0b74b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/en.2.json",
+          "source_sha256": "f31450c623c0b74b89692584a85924cc652d33ec89757acf4b2dda5e26261d57"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Bristol City FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/E1.cf93295e310c60e5.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/en.2.json",
+          "source_sha256": "cf93295e310c60e5b97ae7466d772f8ec6a908ad401e38fceb7e8617369d5073"
+        },
+        {
+          "season": "2021-22",
+          "canonical": "Bristol City FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2021-22/E1.a181451be4801b9f.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2021-22/en.2.json",
+          "source_sha256": "a181451be4801b9f838daf5f6aaf21e9f09d36042be9e6c15388e71001e772ea"
+        },
+        {
+          "season": "2022-23",
+          "canonical": "Bristol City FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2022-23/E1.cd38ab0586ea8cb4.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2022-23/en.2.json",
+          "source_sha256": "cd38ab0586ea8cb4d573c363ff70749117f116da5b2741e5b0ea37da05860b1b"
+        },
+        {
+          "season": "2023-24",
+          "canonical": "Bristol City FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2023-24/E1.5737f6cc95c95092.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2023-24/en.2.json",
+          "source_sha256": "5737f6cc95c95092b28317f41d3123e2fb09345434efc1c84bbdf15830849ab3"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Bristol City FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/E1.f34c340446c91637.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/en.2.json",
+          "source_sha256": "f34c340446c916374be66bdc2fb25b87ee7f2662712ca009653d03ac705535f9"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Bristol City FC",
+          "same_date_role_score_observations": 42,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/E1.98954c319950f191.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+          "source_sha256": "98954c319950f19158624b17a154ef1c56eb7b8d169ef317f28f06d11d0b9a74"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Burnley",
+      "canonical": "Burnley FC",
+      "complete_exact_fixture_confirmations": 92,
+      "observations": [
+        {
+          "season": "2022-23",
+          "canonical": "Burnley FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2022-23/E1.cd38ab0586ea8cb4.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2022-23/en.2.json",
+          "source_sha256": "cd38ab0586ea8cb4d573c363ff70749117f116da5b2741e5b0ea37da05860b1b"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Burnley FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/E1.f34c340446c91637.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/en.2.json",
+          "source_sha256": "f34c340446c916374be66bdc2fb25b87ee7f2662712ca009653d03ac705535f9"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Cardiff",
+      "canonical": "Cardiff City FC",
+      "complete_exact_fixture_confirmations": 270,
+      "observations": [
+        {
+          "season": "2019-20",
+          "canonical": "Cardiff City",
+          "same_date_role_score_observations": 40,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/E1.f31450c623c0b74b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/en.2.json",
+          "source_sha256": "f31450c623c0b74b89692584a85924cc652d33ec89757acf4b2dda5e26261d57"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Cardiff City FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/E1.cf93295e310c60e5.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/en.2.json",
+          "source_sha256": "cf93295e310c60e5b97ae7466d772f8ec6a908ad401e38fceb7e8617369d5073"
+        },
+        {
+          "season": "2021-22",
+          "canonical": "Cardiff City FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2021-22/E1.a181451be4801b9f.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2021-22/en.2.json",
+          "source_sha256": "a181451be4801b9f838daf5f6aaf21e9f09d36042be9e6c15388e71001e772ea"
+        },
+        {
+          "season": "2022-23",
+          "canonical": "Cardiff City FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2022-23/E1.cd38ab0586ea8cb4.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2022-23/en.2.json",
+          "source_sha256": "cd38ab0586ea8cb4d573c363ff70749117f116da5b2741e5b0ea37da05860b1b"
+        },
+        {
+          "season": "2023-24",
+          "canonical": "Cardiff City FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2023-24/E1.5737f6cc95c95092.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2023-24/en.2.json",
+          "source_sha256": "5737f6cc95c95092b28317f41d3123e2fb09345434efc1c84bbdf15830849ab3"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Cardiff City FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/E1.f34c340446c91637.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/en.2.json",
+          "source_sha256": "f34c340446c916374be66bdc2fb25b87ee7f2662712ca009653d03ac705535f9"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Charlton",
+      "canonical": "Charlton Athletic FC",
+      "complete_exact_fixture_confirmations": 84,
+      "observations": [
+        {
+          "season": "2019-20",
+          "canonical": "Charlton Athletic",
+          "same_date_role_score_observations": 40,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/E1.f31450c623c0b74b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/en.2.json",
+          "source_sha256": "f31450c623c0b74b89692584a85924cc652d33ec89757acf4b2dda5e26261d57"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Charlton Athletic FC",
+          "same_date_role_score_observations": 44,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/E1.98954c319950f191.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+          "source_sha256": "98954c319950f19158624b17a154ef1c56eb7b8d169ef317f28f06d11d0b9a74"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Coventry",
+      "canonical": "Coventry City FC",
+      "complete_exact_fixture_confirmations": 271,
+      "observations": [
+        {
+          "season": "2020-21",
+          "canonical": "Coventry City FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/E1.cf93295e310c60e5.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/en.2.json",
+          "source_sha256": "cf93295e310c60e5b97ae7466d772f8ec6a908ad401e38fceb7e8617369d5073"
+        },
+        {
+          "season": "2021-22",
+          "canonical": "Coventry City FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2021-22/E1.a181451be4801b9f.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2021-22/en.2.json",
+          "source_sha256": "a181451be4801b9f838daf5f6aaf21e9f09d36042be9e6c15388e71001e772ea"
+        },
+        {
+          "season": "2022-23",
+          "canonical": "Coventry City FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2022-23/E1.cd38ab0586ea8cb4.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2022-23/en.2.json",
+          "source_sha256": "cd38ab0586ea8cb4d573c363ff70749117f116da5b2741e5b0ea37da05860b1b"
+        },
+        {
+          "season": "2023-24",
+          "canonical": "Coventry City FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2023-24/E1.5737f6cc95c95092.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2023-24/en.2.json",
+          "source_sha256": "5737f6cc95c95092b28317f41d3123e2fb09345434efc1c84bbdf15830849ab3"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Coventry City FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/E1.f34c340446c91637.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/en.2.json",
+          "source_sha256": "f34c340446c916374be66bdc2fb25b87ee7f2662712ca009653d03ac705535f9"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Coventry City FC",
+          "same_date_role_score_observations": 41,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/E1.98954c319950f191.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+          "source_sha256": "98954c319950f19158624b17a154ef1c56eb7b8d169ef317f28f06d11d0b9a74"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Derby",
+      "canonical": "Derby County FC",
+      "complete_exact_fixture_confirmations": 269,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Derby County",
+          "same_date_role_score_observations": 45,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/E1.112eedf787e26e00.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/en.2.json",
+          "source_sha256": "112eedf787e26e00aac1442ef86e7fee5d4a43f86552ff2dac31ceb95a849487"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "Derby County",
+          "same_date_role_score_observations": 39,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/E1.f31450c623c0b74b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/en.2.json",
+          "source_sha256": "f31450c623c0b74b89692584a85924cc652d33ec89757acf4b2dda5e26261d57"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Derby County FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/E1.cf93295e310c60e5.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/en.2.json",
+          "source_sha256": "cf93295e310c60e5b97ae7466d772f8ec6a908ad401e38fceb7e8617369d5073"
+        },
+        {
+          "season": "2021-22",
+          "canonical": "Derby County FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2021-22/E1.a181451be4801b9f.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2021-22/en.2.json",
+          "source_sha256": "a181451be4801b9f838daf5f6aaf21e9f09d36042be9e6c15388e71001e772ea"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Derby County FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/E1.f34c340446c91637.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/en.2.json",
+          "source_sha256": "f34c340446c916374be66bdc2fb25b87ee7f2662712ca009653d03ac705535f9"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Derby County FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/E1.98954c319950f191.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+          "source_sha256": "98954c319950f19158624b17a154ef1c56eb7b8d169ef317f28f06d11d0b9a74"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Fulham",
+      "canonical": "Fulham FC",
+      "complete_exact_fixture_confirmations": 86,
+      "observations": [
+        {
+          "season": "2019-20",
+          "canonical": "Fulham FC",
+          "same_date_role_score_observations": 40,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/E1.f31450c623c0b74b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/en.2.json",
+          "source_sha256": "f31450c623c0b74b89692584a85924cc652d33ec89757acf4b2dda5e26261d57"
+        },
+        {
+          "season": "2021-22",
+          "canonical": "Fulham FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2021-22/E1.a181451be4801b9f.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2021-22/en.2.json",
+          "source_sha256": "a181451be4801b9f838daf5f6aaf21e9f09d36042be9e6c15388e71001e772ea"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Huddersfield",
+      "canonical": "Huddersfield Town AFC",
+      "complete_exact_fixture_confirmations": 223,
+      "observations": [
+        {
+          "season": "2019-20",
+          "canonical": "Huddersfield Town",
+          "same_date_role_score_observations": 39,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/E1.f31450c623c0b74b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/en.2.json",
+          "source_sha256": "f31450c623c0b74b89692584a85924cc652d33ec89757acf4b2dda5e26261d57"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Huddersfield Town AFC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/E1.cf93295e310c60e5.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/en.2.json",
+          "source_sha256": "cf93295e310c60e5b97ae7466d772f8ec6a908ad401e38fceb7e8617369d5073"
+        },
+        {
+          "season": "2021-22",
+          "canonical": "Huddersfield Town AFC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2021-22/E1.a181451be4801b9f.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2021-22/en.2.json",
+          "source_sha256": "a181451be4801b9f838daf5f6aaf21e9f09d36042be9e6c15388e71001e772ea"
+        },
+        {
+          "season": "2022-23",
+          "canonical": "Huddersfield Town AFC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2022-23/E1.cd38ab0586ea8cb4.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2022-23/en.2.json",
+          "source_sha256": "cd38ab0586ea8cb4d573c363ff70749117f116da5b2741e5b0ea37da05860b1b"
+        },
+        {
+          "season": "2023-24",
+          "canonical": "Huddersfield Town AFC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2023-24/E1.5737f6cc95c95092.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2023-24/en.2.json",
+          "source_sha256": "5737f6cc95c95092b28317f41d3123e2fb09345434efc1c84bbdf15830849ab3"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Hull",
+      "canonical": "Hull City AFC",
+      "complete_exact_fixture_confirmations": 312,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Hull City",
+          "same_date_role_score_observations": 45,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/E1.112eedf787e26e00.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/en.2.json",
+          "source_sha256": "112eedf787e26e00aac1442ef86e7fee5d4a43f86552ff2dac31ceb95a849487"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "Hull City",
+          "same_date_role_score_observations": 39,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/E1.f31450c623c0b74b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/en.2.json",
+          "source_sha256": "f31450c623c0b74b89692584a85924cc652d33ec89757acf4b2dda5e26261d57"
+        },
+        {
+          "season": "2021-22",
+          "canonical": "Hull City AFC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2021-22/E1.a181451be4801b9f.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2021-22/en.2.json",
+          "source_sha256": "a181451be4801b9f838daf5f6aaf21e9f09d36042be9e6c15388e71001e772ea"
+        },
+        {
+          "season": "2022-23",
+          "canonical": "Hull City AFC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2022-23/E1.cd38ab0586ea8cb4.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2022-23/en.2.json",
+          "source_sha256": "cd38ab0586ea8cb4d573c363ff70749117f116da5b2741e5b0ea37da05860b1b"
+        },
+        {
+          "season": "2023-24",
+          "canonical": "Hull City AFC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2023-24/E1.5737f6cc95c95092.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2023-24/en.2.json",
+          "source_sha256": "5737f6cc95c95092b28317f41d3123e2fb09345434efc1c84bbdf15830849ab3"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Hull City AFC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/E1.f34c340446c91637.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/en.2.json",
+          "source_sha256": "f34c340446c916374be66bdc2fb25b87ee7f2662712ca009653d03ac705535f9"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Hull City AFC",
+          "same_date_role_score_observations": 43,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/E1.98954c319950f191.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+          "source_sha256": "98954c319950f19158624b17a154ef1c56eb7b8d169ef317f28f06d11d0b9a74"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Ipswich",
+      "canonical": "Ipswich Town FC",
+      "complete_exact_fixture_confirmations": 135,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Ipswich Town",
+          "same_date_role_score_observations": 45,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/E1.112eedf787e26e00.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/en.2.json",
+          "source_sha256": "112eedf787e26e00aac1442ef86e7fee5d4a43f86552ff2dac31ceb95a849487"
+        },
+        {
+          "season": "2023-24",
+          "canonical": "Ipswich Town FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2023-24/E1.5737f6cc95c95092.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2023-24/en.2.json",
+          "source_sha256": "5737f6cc95c95092b28317f41d3123e2fb09345434efc1c84bbdf15830849ab3"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Ipswich Town FC",
+          "same_date_role_score_observations": 43,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/E1.98954c319950f191.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+          "source_sha256": "98954c319950f19158624b17a154ef1c56eb7b8d169ef317f28f06d11d0b9a74"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Leeds",
+      "canonical": "Leeds United FC",
+      "complete_exact_fixture_confirmations": 178,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Leeds United",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/E1.112eedf787e26e00.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/en.2.json",
+          "source_sha256": "112eedf787e26e00aac1442ef86e7fee5d4a43f86552ff2dac31ceb95a849487"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "Leeds United",
+          "same_date_role_score_observations": 40,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/E1.f31450c623c0b74b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/en.2.json",
+          "source_sha256": "f31450c623c0b74b89692584a85924cc652d33ec89757acf4b2dda5e26261d57"
+        },
+        {
+          "season": "2023-24",
+          "canonical": "Leeds United FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2023-24/E1.5737f6cc95c95092.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2023-24/en.2.json",
+          "source_sha256": "5737f6cc95c95092b28317f41d3123e2fb09345434efc1c84bbdf15830849ab3"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Leeds United FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/E1.f34c340446c91637.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/en.2.json",
+          "source_sha256": "f34c340446c916374be66bdc2fb25b87ee7f2662712ca009653d03ac705535f9"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Leicester",
+      "canonical": "Leicester City FC",
+      "complete_exact_fixture_confirmations": 90,
+      "observations": [
+        {
+          "season": "2023-24",
+          "canonical": "Leicester City FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2023-24/E1.5737f6cc95c95092.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2023-24/en.2.json",
+          "source_sha256": "5737f6cc95c95092b28317f41d3123e2fb09345434efc1c84bbdf15830849ab3"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Leicester City FC",
+          "same_date_role_score_observations": 44,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/E1.98954c319950f191.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+          "source_sha256": "98954c319950f19158624b17a154ef1c56eb7b8d169ef317f28f06d11d0b9a74"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Luton",
+      "canonical": "Luton Town FC",
+      "complete_exact_fixture_confirmations": 224,
+      "observations": [
+        {
+          "season": "2019-20",
+          "canonical": "Luton Town",
+          "same_date_role_score_observations": 40,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/E1.f31450c623c0b74b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/en.2.json",
+          "source_sha256": "f31450c623c0b74b89692584a85924cc652d33ec89757acf4b2dda5e26261d57"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Luton Town FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/E1.cf93295e310c60e5.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/en.2.json",
+          "source_sha256": "cf93295e310c60e5b97ae7466d772f8ec6a908ad401e38fceb7e8617369d5073"
+        },
+        {
+          "season": "2021-22",
+          "canonical": "Luton Town FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2021-22/E1.a181451be4801b9f.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2021-22/en.2.json",
+          "source_sha256": "a181451be4801b9f838daf5f6aaf21e9f09d36042be9e6c15388e71001e772ea"
+        },
+        {
+          "season": "2022-23",
+          "canonical": "Luton Town FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2022-23/E1.cd38ab0586ea8cb4.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2022-23/en.2.json",
+          "source_sha256": "cd38ab0586ea8cb4d573c363ff70749117f116da5b2741e5b0ea37da05860b1b"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Luton Town FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/E1.f34c340446c91637.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/en.2.json",
+          "source_sha256": "f34c340446c916374be66bdc2fb25b87ee7f2662712ca009653d03ac705535f9"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Middlesbrough",
+      "canonical": "Middlesbrough FC",
+      "complete_exact_fixture_confirmations": 357,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Middlesbrough FC",
+          "same_date_role_score_observations": 45,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/E1.112eedf787e26e00.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/en.2.json",
+          "source_sha256": "112eedf787e26e00aac1442ef86e7fee5d4a43f86552ff2dac31ceb95a849487"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "Middlesbrough FC",
+          "same_date_role_score_observations": 39,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/E1.f31450c623c0b74b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/en.2.json",
+          "source_sha256": "f31450c623c0b74b89692584a85924cc652d33ec89757acf4b2dda5e26261d57"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Middlesbrough FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/E1.cf93295e310c60e5.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/en.2.json",
+          "source_sha256": "cf93295e310c60e5b97ae7466d772f8ec6a908ad401e38fceb7e8617369d5073"
+        },
+        {
+          "season": "2021-22",
+          "canonical": "Middlesbrough FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2021-22/E1.a181451be4801b9f.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2021-22/en.2.json",
+          "source_sha256": "a181451be4801b9f838daf5f6aaf21e9f09d36042be9e6c15388e71001e772ea"
+        },
+        {
+          "season": "2022-23",
+          "canonical": "Middlesbrough FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2022-23/E1.cd38ab0586ea8cb4.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2022-23/en.2.json",
+          "source_sha256": "cd38ab0586ea8cb4d573c363ff70749117f116da5b2741e5b0ea37da05860b1b"
+        },
+        {
+          "season": "2023-24",
+          "canonical": "Middlesbrough FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2023-24/E1.5737f6cc95c95092.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2023-24/en.2.json",
+          "source_sha256": "5737f6cc95c95092b28317f41d3123e2fb09345434efc1c84bbdf15830849ab3"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Middlesbrough FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/E1.f34c340446c91637.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/en.2.json",
+          "source_sha256": "f34c340446c916374be66bdc2fb25b87ee7f2662712ca009653d03ac705535f9"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Middlesbrough FC",
+          "same_date_role_score_observations": 42,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/E1.98954c319950f191.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+          "source_sha256": "98954c319950f19158624b17a154ef1c56eb7b8d169ef317f28f06d11d0b9a74"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Millwall",
+      "canonical": "Millwall FC",
+      "complete_exact_fixture_confirmations": 359,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Millwall FC",
+          "same_date_role_score_observations": 45,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/E1.112eedf787e26e00.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/en.2.json",
+          "source_sha256": "112eedf787e26e00aac1442ef86e7fee5d4a43f86552ff2dac31ceb95a849487"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "Millwall FC",
+          "same_date_role_score_observations": 40,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/E1.f31450c623c0b74b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/en.2.json",
+          "source_sha256": "f31450c623c0b74b89692584a85924cc652d33ec89757acf4b2dda5e26261d57"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Millwall FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/E1.cf93295e310c60e5.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/en.2.json",
+          "source_sha256": "cf93295e310c60e5b97ae7466d772f8ec6a908ad401e38fceb7e8617369d5073"
+        },
+        {
+          "season": "2021-22",
+          "canonical": "Millwall FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2021-22/E1.a181451be4801b9f.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2021-22/en.2.json",
+          "source_sha256": "a181451be4801b9f838daf5f6aaf21e9f09d36042be9e6c15388e71001e772ea"
+        },
+        {
+          "season": "2022-23",
+          "canonical": "Millwall FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2022-23/E1.cd38ab0586ea8cb4.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2022-23/en.2.json",
+          "source_sha256": "cd38ab0586ea8cb4d573c363ff70749117f116da5b2741e5b0ea37da05860b1b"
+        },
+        {
+          "season": "2023-24",
+          "canonical": "Millwall FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2023-24/E1.5737f6cc95c95092.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2023-24/en.2.json",
+          "source_sha256": "5737f6cc95c95092b28317f41d3123e2fb09345434efc1c84bbdf15830849ab3"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Millwall FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/E1.f34c340446c91637.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/en.2.json",
+          "source_sha256": "f34c340446c916374be66bdc2fb25b87ee7f2662712ca009653d03ac705535f9"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Millwall FC",
+          "same_date_role_score_observations": 43,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/E1.98954c319950f191.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+          "source_sha256": "98954c319950f19158624b17a154ef1c56eb7b8d169ef317f28f06d11d0b9a74"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Norwich",
+      "canonical": "Norwich City FC",
+      "complete_exact_fixture_confirmations": 276,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Norwich City",
+          "same_date_role_score_observations": 45,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/E1.112eedf787e26e00.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/en.2.json",
+          "source_sha256": "112eedf787e26e00aac1442ef86e7fee5d4a43f86552ff2dac31ceb95a849487"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Norwich City FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/E1.cf93295e310c60e5.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/en.2.json",
+          "source_sha256": "cf93295e310c60e5b97ae7466d772f8ec6a908ad401e38fceb7e8617369d5073"
+        },
+        {
+          "season": "2022-23",
+          "canonical": "Norwich City FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2022-23/E1.cd38ab0586ea8cb4.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2022-23/en.2.json",
+          "source_sha256": "cd38ab0586ea8cb4d573c363ff70749117f116da5b2741e5b0ea37da05860b1b"
+        },
+        {
+          "season": "2023-24",
+          "canonical": "Norwich City FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2023-24/E1.5737f6cc95c95092.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2023-24/en.2.json",
+          "source_sha256": "5737f6cc95c95092b28317f41d3123e2fb09345434efc1c84bbdf15830849ab3"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Norwich City FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/E1.f34c340446c91637.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/en.2.json",
+          "source_sha256": "f34c340446c916374be66bdc2fb25b87ee7f2662712ca009653d03ac705535f9"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Norwich City FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/E1.98954c319950f191.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+          "source_sha256": "98954c319950f19158624b17a154ef1c56eb7b8d169ef317f28f06d11d0b9a74"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Nott'm Forest",
+      "canonical": "Nottingham Forest FC",
+      "complete_exact_fixture_confirmations": 177,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Nottingham Forest",
+          "same_date_role_score_observations": 45,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/E1.112eedf787e26e00.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/en.2.json",
+          "source_sha256": "112eedf787e26e00aac1442ef86e7fee5d4a43f86552ff2dac31ceb95a849487"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "Nottingham Forest",
+          "same_date_role_score_observations": 39,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/E1.f31450c623c0b74b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/en.2.json",
+          "source_sha256": "f31450c623c0b74b89692584a85924cc652d33ec89757acf4b2dda5e26261d57"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Nottingham Forest FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/E1.cf93295e310c60e5.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/en.2.json",
+          "source_sha256": "cf93295e310c60e5b97ae7466d772f8ec6a908ad401e38fceb7e8617369d5073"
+        },
+        {
+          "season": "2021-22",
+          "canonical": "Nottingham Forest FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2021-22/E1.a181451be4801b9f.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2021-22/en.2.json",
+          "source_sha256": "a181451be4801b9f838daf5f6aaf21e9f09d36042be9e6c15388e71001e772ea"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Oxford",
+      "canonical": "Oxford United FC",
+      "complete_exact_fixture_confirmations": 87,
+      "observations": [
+        {
+          "season": "2024-25",
+          "canonical": "Oxford United FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/E1.f34c340446c91637.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/en.2.json",
+          "source_sha256": "f34c340446c916374be66bdc2fb25b87ee7f2662712ca009653d03ac705535f9"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Oxford United FC",
+          "same_date_role_score_observations": 41,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/E1.98954c319950f191.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+          "source_sha256": "98954c319950f19158624b17a154ef1c56eb7b8d169ef317f28f06d11d0b9a74"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Peterboro",
+      "canonical": "Peterborough United FC",
+      "complete_exact_fixture_confirmations": 46,
+      "observations": [
+        {
+          "season": "2021-22",
+          "canonical": "Peterborough United FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2021-22/E1.a181451be4801b9f.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2021-22/en.2.json",
+          "source_sha256": "a181451be4801b9f838daf5f6aaf21e9f09d36042be9e6c15388e71001e772ea"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Plymouth",
+      "canonical": "Plymouth Argyle FC",
+      "complete_exact_fixture_confirmations": 92,
+      "observations": [
+        {
+          "season": "2023-24",
+          "canonical": "Plymouth Argyle FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2023-24/E1.5737f6cc95c95092.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2023-24/en.2.json",
+          "source_sha256": "5737f6cc95c95092b28317f41d3123e2fb09345434efc1c84bbdf15830849ab3"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Plymouth Argyle FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/E1.f34c340446c91637.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/en.2.json",
+          "source_sha256": "f34c340446c916374be66bdc2fb25b87ee7f2662712ca009653d03ac705535f9"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Portsmouth",
+      "canonical": "Portsmouth FC",
+      "complete_exact_fixture_confirmations": 90,
+      "observations": [
+        {
+          "season": "2024-25",
+          "canonical": "Portsmouth FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/E1.f34c340446c91637.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/en.2.json",
+          "source_sha256": "f34c340446c916374be66bdc2fb25b87ee7f2662712ca009653d03ac705535f9"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Portsmouth FC",
+          "same_date_role_score_observations": 44,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/E1.98954c319950f191.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+          "source_sha256": "98954c319950f19158624b17a154ef1c56eb7b8d169ef317f28f06d11d0b9a74"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Preston",
+      "canonical": "Preston North End FC",
+      "complete_exact_fixture_confirmations": 359,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Preston North End",
+          "same_date_role_score_observations": 45,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/E1.112eedf787e26e00.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/en.2.json",
+          "source_sha256": "112eedf787e26e00aac1442ef86e7fee5d4a43f86552ff2dac31ceb95a849487"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "Preston North End",
+          "same_date_role_score_observations": 39,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/E1.f31450c623c0b74b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/en.2.json",
+          "source_sha256": "f31450c623c0b74b89692584a85924cc652d33ec89757acf4b2dda5e26261d57"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Preston North End FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/E1.cf93295e310c60e5.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/en.2.json",
+          "source_sha256": "cf93295e310c60e5b97ae7466d772f8ec6a908ad401e38fceb7e8617369d5073"
+        },
+        {
+          "season": "2021-22",
+          "canonical": "Preston North End FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2021-22/E1.a181451be4801b9f.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2021-22/en.2.json",
+          "source_sha256": "a181451be4801b9f838daf5f6aaf21e9f09d36042be9e6c15388e71001e772ea"
+        },
+        {
+          "season": "2022-23",
+          "canonical": "Preston North End FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2022-23/E1.cd38ab0586ea8cb4.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2022-23/en.2.json",
+          "source_sha256": "cd38ab0586ea8cb4d573c363ff70749117f116da5b2741e5b0ea37da05860b1b"
+        },
+        {
+          "season": "2023-24",
+          "canonical": "Preston North End FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2023-24/E1.5737f6cc95c95092.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2023-24/en.2.json",
+          "source_sha256": "5737f6cc95c95092b28317f41d3123e2fb09345434efc1c84bbdf15830849ab3"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Preston North End FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/E1.f34c340446c91637.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/en.2.json",
+          "source_sha256": "f34c340446c916374be66bdc2fb25b87ee7f2662712ca009653d03ac705535f9"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Preston North End FC",
+          "same_date_role_score_observations": 44,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/E1.98954c319950f191.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+          "source_sha256": "98954c319950f19158624b17a154ef1c56eb7b8d169ef317f28f06d11d0b9a74"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "QPR",
+      "canonical": "Queens Park Rangers FC",
+      "complete_exact_fixture_confirmations": 356,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Queens Park Rangers",
+          "same_date_role_score_observations": 45,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/E1.112eedf787e26e00.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/en.2.json",
+          "source_sha256": "112eedf787e26e00aac1442ef86e7fee5d4a43f86552ff2dac31ceb95a849487"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "Queens Park Rangers",
+          "same_date_role_score_observations": 40,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/E1.f31450c623c0b74b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/en.2.json",
+          "source_sha256": "f31450c623c0b74b89692584a85924cc652d33ec89757acf4b2dda5e26261d57"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Queens Park Rangers FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/E1.cf93295e310c60e5.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/en.2.json",
+          "source_sha256": "cf93295e310c60e5b97ae7466d772f8ec6a908ad401e38fceb7e8617369d5073"
+        },
+        {
+          "season": "2021-22",
+          "canonical": "Queens Park Rangers FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2021-22/E1.a181451be4801b9f.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2021-22/en.2.json",
+          "source_sha256": "a181451be4801b9f838daf5f6aaf21e9f09d36042be9e6c15388e71001e772ea"
+        },
+        {
+          "season": "2022-23",
+          "canonical": "Queens Park Rangers FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2022-23/E1.cd38ab0586ea8cb4.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2022-23/en.2.json",
+          "source_sha256": "cd38ab0586ea8cb4d573c363ff70749117f116da5b2741e5b0ea37da05860b1b"
+        },
+        {
+          "season": "2023-24",
+          "canonical": "Queens Park Rangers FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2023-24/E1.5737f6cc95c95092.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2023-24/en.2.json",
+          "source_sha256": "5737f6cc95c95092b28317f41d3123e2fb09345434efc1c84bbdf15830849ab3"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Queens Park Rangers FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/E1.f34c340446c91637.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/en.2.json",
+          "source_sha256": "f34c340446c916374be66bdc2fb25b87ee7f2662712ca009653d03ac705535f9"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Queens Park Rangers FC",
+          "same_date_role_score_observations": 40,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/E1.98954c319950f191.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+          "source_sha256": "98954c319950f19158624b17a154ef1c56eb7b8d169ef317f28f06d11d0b9a74"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Reading",
+      "canonical": "Reading FC",
+      "complete_exact_fixture_confirmations": 224,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Reading FC",
+          "same_date_role_score_observations": 45,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/E1.112eedf787e26e00.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/en.2.json",
+          "source_sha256": "112eedf787e26e00aac1442ef86e7fee5d4a43f86552ff2dac31ceb95a849487"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "Reading FC",
+          "same_date_role_score_observations": 40,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/E1.f31450c623c0b74b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/en.2.json",
+          "source_sha256": "f31450c623c0b74b89692584a85924cc652d33ec89757acf4b2dda5e26261d57"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Reading FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/E1.cf93295e310c60e5.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/en.2.json",
+          "source_sha256": "cf93295e310c60e5b97ae7466d772f8ec6a908ad401e38fceb7e8617369d5073"
+        },
+        {
+          "season": "2021-22",
+          "canonical": "Reading FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2021-22/E1.a181451be4801b9f.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2021-22/en.2.json",
+          "source_sha256": "a181451be4801b9f838daf5f6aaf21e9f09d36042be9e6c15388e71001e772ea"
+        },
+        {
+          "season": "2022-23",
+          "canonical": "Reading FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2022-23/E1.cd38ab0586ea8cb4.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2022-23/en.2.json",
+          "source_sha256": "cd38ab0586ea8cb4d573c363ff70749117f116da5b2741e5b0ea37da05860b1b"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Rotherham",
+      "canonical": "Rotherham United FC",
+      "complete_exact_fixture_confirmations": 184,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Rotherham United",
+          "same_date_role_score_observations": 45,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/E1.112eedf787e26e00.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/en.2.json",
+          "source_sha256": "112eedf787e26e00aac1442ef86e7fee5d4a43f86552ff2dac31ceb95a849487"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Rotherham United FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/E1.cf93295e310c60e5.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/en.2.json",
+          "source_sha256": "cf93295e310c60e5b97ae7466d772f8ec6a908ad401e38fceb7e8617369d5073"
+        },
+        {
+          "season": "2022-23",
+          "canonical": "Rotherham United FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2022-23/E1.cd38ab0586ea8cb4.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2022-23/en.2.json",
+          "source_sha256": "cd38ab0586ea8cb4d573c363ff70749117f116da5b2741e5b0ea37da05860b1b"
+        },
+        {
+          "season": "2023-24",
+          "canonical": "Rotherham United FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2023-24/E1.5737f6cc95c95092.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2023-24/en.2.json",
+          "source_sha256": "5737f6cc95c95092b28317f41d3123e2fb09345434efc1c84bbdf15830849ab3"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Sheffield United",
+      "canonical": "Sheffield United FC",
+      "complete_exact_fixture_confirmations": 229,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Sheffield United",
+          "same_date_role_score_observations": 45,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/E1.112eedf787e26e00.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/en.2.json",
+          "source_sha256": "112eedf787e26e00aac1442ef86e7fee5d4a43f86552ff2dac31ceb95a849487"
+        },
+        {
+          "season": "2021-22",
+          "canonical": "Sheffield United FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2021-22/E1.a181451be4801b9f.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2021-22/en.2.json",
+          "source_sha256": "a181451be4801b9f838daf5f6aaf21e9f09d36042be9e6c15388e71001e772ea"
+        },
+        {
+          "season": "2022-23",
+          "canonical": "Sheffield United FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2022-23/E1.cd38ab0586ea8cb4.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2022-23/en.2.json",
+          "source_sha256": "cd38ab0586ea8cb4d573c363ff70749117f116da5b2741e5b0ea37da05860b1b"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Sheffield United FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/E1.f34c340446c91637.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/en.2.json",
+          "source_sha256": "f34c340446c916374be66bdc2fb25b87ee7f2662712ca009653d03ac705535f9"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Sheffield United FC",
+          "same_date_role_score_observations": 45,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/E1.98954c319950f191.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+          "source_sha256": "98954c319950f19158624b17a154ef1c56eb7b8d169ef317f28f06d11d0b9a74"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Sheffield Weds",
+      "canonical": "Sheffield Wednesday FC",
+      "complete_exact_fixture_confirmations": 266,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Sheffield Wednesday",
+          "same_date_role_score_observations": 45,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/E1.112eedf787e26e00.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/en.2.json",
+          "source_sha256": "112eedf787e26e00aac1442ef86e7fee5d4a43f86552ff2dac31ceb95a849487"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "Sheffield Wednesday",
+          "same_date_role_score_observations": 39,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/E1.f31450c623c0b74b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/en.2.json",
+          "source_sha256": "f31450c623c0b74b89692584a85924cc652d33ec89757acf4b2dda5e26261d57"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Sheffield Wednesday FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/E1.cf93295e310c60e5.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/en.2.json",
+          "source_sha256": "cf93295e310c60e5b97ae7466d772f8ec6a908ad401e38fceb7e8617369d5073"
+        },
+        {
+          "season": "2023-24",
+          "canonical": "Sheffield Wednesday FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2023-24/E1.5737f6cc95c95092.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2023-24/en.2.json",
+          "source_sha256": "5737f6cc95c95092b28317f41d3123e2fb09345434efc1c84bbdf15830849ab3"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Sheffield Wednesday FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/E1.f34c340446c91637.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/en.2.json",
+          "source_sha256": "f34c340446c916374be66bdc2fb25b87ee7f2662712ca009653d03ac705535f9"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Sheffield Wednesday FC",
+          "same_date_role_score_observations": 43,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/E1.98954c319950f191.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+          "source_sha256": "98954c319950f19158624b17a154ef1c56eb7b8d169ef317f28f06d11d0b9a74"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Southampton",
+      "canonical": "Southampton FC",
+      "complete_exact_fixture_confirmations": 89,
+      "observations": [
+        {
+          "season": "2023-24",
+          "canonical": "Southampton FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2023-24/E1.5737f6cc95c95092.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2023-24/en.2.json",
+          "source_sha256": "5737f6cc95c95092b28317f41d3123e2fb09345434efc1c84bbdf15830849ab3"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Southampton FC",
+          "same_date_role_score_observations": 43,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/E1.98954c319950f191.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+          "source_sha256": "98954c319950f19158624b17a154ef1c56eb7b8d169ef317f28f06d11d0b9a74"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Stoke",
+      "canonical": "Stoke City FC",
+      "complete_exact_fixture_confirmations": 358,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Stoke City",
+          "same_date_role_score_observations": 45,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/E1.112eedf787e26e00.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/en.2.json",
+          "source_sha256": "112eedf787e26e00aac1442ef86e7fee5d4a43f86552ff2dac31ceb95a849487"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "Stoke City",
+          "same_date_role_score_observations": 40,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/E1.f31450c623c0b74b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/en.2.json",
+          "source_sha256": "f31450c623c0b74b89692584a85924cc652d33ec89757acf4b2dda5e26261d57"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Stoke City FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/E1.cf93295e310c60e5.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/en.2.json",
+          "source_sha256": "cf93295e310c60e5b97ae7466d772f8ec6a908ad401e38fceb7e8617369d5073"
+        },
+        {
+          "season": "2021-22",
+          "canonical": "Stoke City FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2021-22/E1.a181451be4801b9f.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2021-22/en.2.json",
+          "source_sha256": "a181451be4801b9f838daf5f6aaf21e9f09d36042be9e6c15388e71001e772ea"
+        },
+        {
+          "season": "2022-23",
+          "canonical": "Stoke City FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2022-23/E1.cd38ab0586ea8cb4.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2022-23/en.2.json",
+          "source_sha256": "cd38ab0586ea8cb4d573c363ff70749117f116da5b2741e5b0ea37da05860b1b"
+        },
+        {
+          "season": "2023-24",
+          "canonical": "Stoke City FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2023-24/E1.5737f6cc95c95092.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2023-24/en.2.json",
+          "source_sha256": "5737f6cc95c95092b28317f41d3123e2fb09345434efc1c84bbdf15830849ab3"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Stoke City FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/E1.f34c340446c91637.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/en.2.json",
+          "source_sha256": "f34c340446c916374be66bdc2fb25b87ee7f2662712ca009653d03ac705535f9"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Stoke City FC",
+          "same_date_role_score_observations": 42,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/E1.98954c319950f191.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+          "source_sha256": "98954c319950f19158624b17a154ef1c56eb7b8d169ef317f28f06d11d0b9a74"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Sunderland",
+      "canonical": "Sunderland AFC",
+      "complete_exact_fixture_confirmations": 138,
+      "observations": [
+        {
+          "season": "2022-23",
+          "canonical": "Sunderland AFC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2022-23/E1.cd38ab0586ea8cb4.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2022-23/en.2.json",
+          "source_sha256": "cd38ab0586ea8cb4d573c363ff70749117f116da5b2741e5b0ea37da05860b1b"
+        },
+        {
+          "season": "2023-24",
+          "canonical": "Sunderland AFC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2023-24/E1.5737f6cc95c95092.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2023-24/en.2.json",
+          "source_sha256": "5737f6cc95c95092b28317f41d3123e2fb09345434efc1c84bbdf15830849ab3"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Sunderland AFC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/E1.f34c340446c91637.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/en.2.json",
+          "source_sha256": "f34c340446c916374be66bdc2fb25b87ee7f2662712ca009653d03ac705535f9"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Swansea",
+      "canonical": "Swansea City AFC",
+      "complete_exact_fixture_confirmations": 361,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Swansea City",
+          "same_date_role_score_observations": 45,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/E1.112eedf787e26e00.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/en.2.json",
+          "source_sha256": "112eedf787e26e00aac1442ef86e7fee5d4a43f86552ff2dac31ceb95a849487"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "Swansea City",
+          "same_date_role_score_observations": 40,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/E1.f31450c623c0b74b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/en.2.json",
+          "source_sha256": "f31450c623c0b74b89692584a85924cc652d33ec89757acf4b2dda5e26261d57"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Swansea City AFC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/E1.cf93295e310c60e5.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/en.2.json",
+          "source_sha256": "cf93295e310c60e5b97ae7466d772f8ec6a908ad401e38fceb7e8617369d5073"
+        },
+        {
+          "season": "2021-22",
+          "canonical": "Swansea City AFC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2021-22/E1.a181451be4801b9f.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2021-22/en.2.json",
+          "source_sha256": "a181451be4801b9f838daf5f6aaf21e9f09d36042be9e6c15388e71001e772ea"
+        },
+        {
+          "season": "2022-23",
+          "canonical": "Swansea City AFC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2022-23/E1.cd38ab0586ea8cb4.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2022-23/en.2.json",
+          "source_sha256": "cd38ab0586ea8cb4d573c363ff70749117f116da5b2741e5b0ea37da05860b1b"
+        },
+        {
+          "season": "2023-24",
+          "canonical": "Swansea City AFC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2023-24/E1.5737f6cc95c95092.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2023-24/en.2.json",
+          "source_sha256": "5737f6cc95c95092b28317f41d3123e2fb09345434efc1c84bbdf15830849ab3"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Swansea City AFC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/E1.f34c340446c91637.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/en.2.json",
+          "source_sha256": "f34c340446c916374be66bdc2fb25b87ee7f2662712ca009653d03ac705535f9"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Swansea City AFC",
+          "same_date_role_score_observations": 45,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/E1.98954c319950f191.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+          "source_sha256": "98954c319950f19158624b17a154ef1c56eb7b8d169ef317f28f06d11d0b9a74"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Watford",
+      "canonical": "Watford FC",
+      "complete_exact_fixture_confirmations": 228,
+      "observations": [
+        {
+          "season": "2020-21",
+          "canonical": "Watford FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/E1.cf93295e310c60e5.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/en.2.json",
+          "source_sha256": "cf93295e310c60e5b97ae7466d772f8ec6a908ad401e38fceb7e8617369d5073"
+        },
+        {
+          "season": "2022-23",
+          "canonical": "Watford FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2022-23/E1.cd38ab0586ea8cb4.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2022-23/en.2.json",
+          "source_sha256": "cd38ab0586ea8cb4d573c363ff70749117f116da5b2741e5b0ea37da05860b1b"
+        },
+        {
+          "season": "2023-24",
+          "canonical": "Watford FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2023-24/E1.5737f6cc95c95092.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2023-24/en.2.json",
+          "source_sha256": "5737f6cc95c95092b28317f41d3123e2fb09345434efc1c84bbdf15830849ab3"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Watford FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/E1.f34c340446c91637.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/en.2.json",
+          "source_sha256": "f34c340446c916374be66bdc2fb25b87ee7f2662712ca009653d03ac705535f9"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Watford FC",
+          "same_date_role_score_observations": 44,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/E1.98954c319950f191.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+          "source_sha256": "98954c319950f19158624b17a154ef1c56eb7b8d169ef317f28f06d11d0b9a74"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "West Brom",
+      "canonical": "West Bromwich Albion FC",
+      "complete_exact_fixture_confirmations": 309,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "West Bromwich Albion",
+          "same_date_role_score_observations": 45,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/E1.112eedf787e26e00.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/en.2.json",
+          "source_sha256": "112eedf787e26e00aac1442ef86e7fee5d4a43f86552ff2dac31ceb95a849487"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "West Bromwich Albion",
+          "same_date_role_score_observations": 39,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/E1.f31450c623c0b74b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/en.2.json",
+          "source_sha256": "f31450c623c0b74b89692584a85924cc652d33ec89757acf4b2dda5e26261d57"
+        },
+        {
+          "season": "2021-22",
+          "canonical": "West Bromwich Albion FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2021-22/E1.a181451be4801b9f.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2021-22/en.2.json",
+          "source_sha256": "a181451be4801b9f838daf5f6aaf21e9f09d36042be9e6c15388e71001e772ea"
+        },
+        {
+          "season": "2022-23",
+          "canonical": "West Bromwich Albion FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2022-23/E1.cd38ab0586ea8cb4.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2022-23/en.2.json",
+          "source_sha256": "cd38ab0586ea8cb4d573c363ff70749117f116da5b2741e5b0ea37da05860b1b"
+        },
+        {
+          "season": "2023-24",
+          "canonical": "West Bromwich Albion FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2023-24/E1.5737f6cc95c95092.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2023-24/en.2.json",
+          "source_sha256": "5737f6cc95c95092b28317f41d3123e2fb09345434efc1c84bbdf15830849ab3"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "West Bromwich Albion FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/E1.f34c340446c91637.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/en.2.json",
+          "source_sha256": "f34c340446c916374be66bdc2fb25b87ee7f2662712ca009653d03ac705535f9"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "West Bromwich Albion FC",
+          "same_date_role_score_observations": 40,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/E1.98954c319950f191.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+          "source_sha256": "98954c319950f19158624b17a154ef1c56eb7b8d169ef317f28f06d11d0b9a74"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Wigan",
+      "canonical": "Wigan Athletic FC",
+      "complete_exact_fixture_confirmations": 132,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Wigan Athletic",
+          "same_date_role_score_observations": 45,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/E1.112eedf787e26e00.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/en.2.json",
+          "source_sha256": "112eedf787e26e00aac1442ef86e7fee5d4a43f86552ff2dac31ceb95a849487"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "Wigan Athletic",
+          "same_date_role_score_observations": 40,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/E1.f31450c623c0b74b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/en.2.json",
+          "source_sha256": "f31450c623c0b74b89692584a85924cc652d33ec89757acf4b2dda5e26261d57"
+        },
+        {
+          "season": "2022-23",
+          "canonical": "Wigan Athletic FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2022-23/E1.cd38ab0586ea8cb4.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2022-23/en.2.json",
+          "source_sha256": "cd38ab0586ea8cb4d573c363ff70749117f116da5b2741e5b0ea37da05860b1b"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Wrexham",
+      "canonical": "Wrexham AFC",
+      "complete_exact_fixture_confirmations": 44,
+      "observations": [
+        {
+          "season": "2025-26",
+          "canonical": "Wrexham AFC",
+          "same_date_role_score_observations": 44,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/E1.98954c319950f191.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/en.2.json",
+          "source_sha256": "98954c319950f19158624b17a154ef1c56eb7b8d169ef317f28f06d11d0b9a74"
+        }
+      ]
+    },
+    {
+      "league": "EN2",
+      "native_name": "Wycombe",
+      "canonical": "Wycombe Wanderers FC",
+      "complete_exact_fixture_confirmations": 46,
+      "observations": [
+        {
+          "season": "2020-21",
+          "canonical": "Wycombe Wanderers FC",
+          "same_date_role_score_observations": 46,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/E1.cf93295e310c60e5.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/en.2.json",
+          "source_sha256": "cf93295e310c60e5b97ae7466d772f8ec6a908ad401e38fceb7e8617369d5073"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Ajaccio",
+      "canonical": "AC Ajaccio",
+      "complete_exact_fixture_confirmations": 137,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "AC Ajaccio",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/F2.83d90c5520088aae.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/fr.2.json",
+          "source_sha256": "83d90c5520088aae55eee86948acd8fb52dc33e5142c464c5364a7a4ae05b7ab"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "AC Ajaccio",
+          "same_date_role_score_observations": 28,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/F2.4bd1d80273c3d488.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+          "source_sha256": "4bd1d80273c3d488281c390cf82ac7fc9a315a6e9b67e970d6bd5003ac9d60c1"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "AC Ajaccio",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/F2.41de477b2939c204.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/fr.2.json",
+          "source_sha256": "41de477b2939c204d24c7475365dcbddb6602321584a801916f3b09807994f00"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "AC Ajaccio",
+          "same_date_role_score_observations": 34,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/F2.0cb8c06cb611e63c.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/fr.2.json",
+          "source_sha256": "0cb8c06cb611e63cd3f393c2a61e4e224efc8bac3d7f6f5532e498e0cb5a3f37"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Ajaccio GFCO",
+      "canonical": "Gazélec FC Ajaccio",
+      "complete_exact_fixture_confirmations": 38,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Gazélec FC Ajaccio",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/F2.83d90c5520088aae.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/fr.2.json",
+          "source_sha256": "83d90c5520088aae55eee86948acd8fb52dc33e5142c464c5364a7a4ae05b7ab"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Amiens",
+      "canonical": "Amiens SC",
+      "complete_exact_fixture_confirmations": 84,
+      "observations": [
+        {
+          "season": "2020-21",
+          "canonical": "Amiens SC",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/F2.41de477b2939c204.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/fr.2.json",
+          "source_sha256": "41de477b2939c204d24c7475365dcbddb6602321584a801916f3b09807994f00"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Amiens SC",
+          "same_date_role_score_observations": 34,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/F2.0cb8c06cb611e63c.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/fr.2.json",
+          "source_sha256": "0cb8c06cb611e63cd3f393c2a61e4e224efc8bac3d7f6f5532e498e0cb5a3f37"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Amiens SC",
+          "same_date_role_score_observations": 12,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/F2.dcedf4dd66f3e0ac.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+          "source_sha256": "dcedf4dd66f3e0ac8efb8ccd2e5489882068e5630c041702b15c1d0fe70c6017"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Annecy",
+      "canonical": "FC Annecy",
+      "complete_exact_fixture_confirmations": 46,
+      "observations": [
+        {
+          "season": "2024-25",
+          "canonical": "FC Annecy",
+          "same_date_role_score_observations": 34,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/F2.0cb8c06cb611e63c.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/fr.2.json",
+          "source_sha256": "0cb8c06cb611e63cd3f393c2a61e4e224efc8bac3d7f6f5532e498e0cb5a3f37"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "FC Annecy",
+          "same_date_role_score_observations": 12,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/F2.dcedf4dd66f3e0ac.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+          "source_sha256": "dcedf4dd66f3e0ac8efb8ccd2e5489882068e5630c041702b15c1d0fe70c6017"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Auxerre",
+      "canonical": "AJ Auxerre",
+      "complete_exact_fixture_confirmations": 104,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "AJ Auxerre",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/F2.83d90c5520088aae.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/fr.2.json",
+          "source_sha256": "83d90c5520088aae55eee86948acd8fb52dc33e5142c464c5364a7a4ae05b7ab"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "AJ Auxerre",
+          "same_date_role_score_observations": 28,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/F2.4bd1d80273c3d488.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+          "source_sha256": "4bd1d80273c3d488281c390cf82ac7fc9a315a6e9b67e970d6bd5003ac9d60c1"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "AJ Auxerre",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/F2.41de477b2939c204.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/fr.2.json",
+          "source_sha256": "41de477b2939c204d24c7475365dcbddb6602321584a801916f3b09807994f00"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Bastia",
+      "canonical": "SC Bastia",
+      "complete_exact_fixture_confirmations": 43,
+      "observations": [
+        {
+          "season": "2024-25",
+          "canonical": "SC Bastia",
+          "same_date_role_score_observations": 34,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/F2.0cb8c06cb611e63c.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/fr.2.json",
+          "source_sha256": "0cb8c06cb611e63cd3f393c2a61e4e224efc8bac3d7f6f5532e498e0cb5a3f37"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "SC Bastia",
+          "same_date_role_score_observations": 9,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/F2.dcedf4dd66f3e0ac.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+          "source_sha256": "dcedf4dd66f3e0ac8efb8ccd2e5489882068e5630c041702b15c1d0fe70c6017"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Beziers",
+      "canonical": "AS Béziers",
+      "complete_exact_fixture_confirmations": 37,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "AS Béziers",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/F2.83d90c5520088aae.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/fr.2.json",
+          "source_sha256": "83d90c5520088aae55eee86948acd8fb52dc33e5142c464c5364a7a4ae05b7ab"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Boulogne",
+      "canonical": "US Boulogne",
+      "complete_exact_fixture_confirmations": 13,
+      "observations": [
+        {
+          "season": "2025-26",
+          "canonical": "US Boulogne",
+          "same_date_role_score_observations": 12,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/F2.dcedf4dd66f3e0ac.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+          "source_sha256": "dcedf4dd66f3e0ac8efb8ccd2e5489882068e5630c041702b15c1d0fe70c6017"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Brest",
+      "canonical": "Stade Brestois 29",
+      "complete_exact_fixture_confirmations": 38,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Stade Brestois 29",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/F2.83d90c5520088aae.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/fr.2.json",
+          "source_sha256": "83d90c5520088aae55eee86948acd8fb52dc33e5142c464c5364a7a4ae05b7ab"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Caen",
+      "canonical": "SM Caen",
+      "complete_exact_fixture_confirmations": 100,
+      "observations": [
+        {
+          "season": "2019-20",
+          "canonical": "SM Caen",
+          "same_date_role_score_observations": 28,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/F2.4bd1d80273c3d488.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+          "source_sha256": "4bd1d80273c3d488281c390cf82ac7fc9a315a6e9b67e970d6bd5003ac9d60c1"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "SM Caen",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/F2.41de477b2939c204.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/fr.2.json",
+          "source_sha256": "41de477b2939c204d24c7475365dcbddb6602321584a801916f3b09807994f00"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "SM Caen",
+          "same_date_role_score_observations": 34,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/F2.0cb8c06cb611e63c.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/fr.2.json",
+          "source_sha256": "0cb8c06cb611e63cd3f393c2a61e4e224efc8bac3d7f6f5532e498e0cb5a3f37"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Chambly",
+      "canonical": "FC Chambly",
+      "complete_exact_fixture_confirmations": 66,
+      "observations": [
+        {
+          "season": "2019-20",
+          "canonical": "FC Chambly",
+          "same_date_role_score_observations": 28,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/F2.4bd1d80273c3d488.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+          "source_sha256": "4bd1d80273c3d488281c390cf82ac7fc9a315a6e9b67e970d6bd5003ac9d60c1"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "FC Chambly",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/F2.41de477b2939c204.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/fr.2.json",
+          "source_sha256": "41de477b2939c204d24c7475365dcbddb6602321584a801916f3b09807994f00"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Chateauroux",
+      "canonical": "LB Châteauroux",
+      "complete_exact_fixture_confirmations": 104,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "LB Châteauroux",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/F2.83d90c5520088aae.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/fr.2.json",
+          "source_sha256": "83d90c5520088aae55eee86948acd8fb52dc33e5142c464c5364a7a4ae05b7ab"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "LB Châteauroux",
+          "same_date_role_score_observations": 28,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/F2.4bd1d80273c3d488.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+          "source_sha256": "4bd1d80273c3d488281c390cf82ac7fc9a315a6e9b67e970d6bd5003ac9d60c1"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "LB Châteauroux",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/F2.41de477b2939c204.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/fr.2.json",
+          "source_sha256": "41de477b2939c204d24c7475365dcbddb6602321584a801916f3b09807994f00"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Clermont",
+      "canonical": "Clermont Foot 63",
+      "complete_exact_fixture_confirmations": 149,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Clermont Foot 63",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/F2.83d90c5520088aae.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/fr.2.json",
+          "source_sha256": "83d90c5520088aae55eee86948acd8fb52dc33e5142c464c5364a7a4ae05b7ab"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "Clermont Foot 63",
+          "same_date_role_score_observations": 28,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/F2.4bd1d80273c3d488.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+          "source_sha256": "4bd1d80273c3d488281c390cf82ac7fc9a315a6e9b67e970d6bd5003ac9d60c1"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Clermont Foot 63",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/F2.41de477b2939c204.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/fr.2.json",
+          "source_sha256": "41de477b2939c204d24c7475365dcbddb6602321584a801916f3b09807994f00"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Clermont Foot 63",
+          "same_date_role_score_observations": 34,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/F2.0cb8c06cb611e63c.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/fr.2.json",
+          "source_sha256": "0cb8c06cb611e63cd3f393c2a61e4e224efc8bac3d7f6f5532e498e0cb5a3f37"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Clermont Foot 63",
+          "same_date_role_score_observations": 10,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/F2.dcedf4dd66f3e0ac.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+          "source_sha256": "dcedf4dd66f3e0ac8efb8ccd2e5489882068e5630c041702b15c1d0fe70c6017"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Dunkerque",
+      "canonical": "USL Dunkerque",
+      "complete_exact_fixture_confirmations": 84,
+      "observations": [
+        {
+          "season": "2020-21",
+          "canonical": "USL Dunkerque",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/F2.41de477b2939c204.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/fr.2.json",
+          "source_sha256": "41de477b2939c204d24c7475365dcbddb6602321584a801916f3b09807994f00"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "USL Dunkerque",
+          "same_date_role_score_observations": 34,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/F2.0cb8c06cb611e63c.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/fr.2.json",
+          "source_sha256": "0cb8c06cb611e63cd3f393c2a61e4e224efc8bac3d7f6f5532e498e0cb5a3f37"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "USL Dunkerque",
+          "same_date_role_score_observations": 11,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/F2.dcedf4dd66f3e0ac.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+          "source_sha256": "dcedf4dd66f3e0ac8efb8ccd2e5489882068e5630c041702b15c1d0fe70c6017"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Grenoble",
+      "canonical": "Grenoble Foot 38",
+      "complete_exact_fixture_confirmations": 149,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Grenoble Foot 38",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/F2.83d90c5520088aae.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/fr.2.json",
+          "source_sha256": "83d90c5520088aae55eee86948acd8fb52dc33e5142c464c5364a7a4ae05b7ab"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "Grenoble Foot 38",
+          "same_date_role_score_observations": 28,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/F2.4bd1d80273c3d488.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+          "source_sha256": "4bd1d80273c3d488281c390cf82ac7fc9a315a6e9b67e970d6bd5003ac9d60c1"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Grenoble Foot 38",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/F2.41de477b2939c204.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/fr.2.json",
+          "source_sha256": "41de477b2939c204d24c7475365dcbddb6602321584a801916f3b09807994f00"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Grenoble Foot 38",
+          "same_date_role_score_observations": 34,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/F2.0cb8c06cb611e63c.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/fr.2.json",
+          "source_sha256": "0cb8c06cb611e63cd3f393c2a61e4e224efc8bac3d7f6f5532e498e0cb5a3f37"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Grenoble Foot 38",
+          "same_date_role_score_observations": 10,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/F2.dcedf4dd66f3e0ac.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+          "source_sha256": "dcedf4dd66f3e0ac8efb8ccd2e5489882068e5630c041702b15c1d0fe70c6017"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Guingamp",
+      "canonical": "EA Guingamp",
+      "complete_exact_fixture_confirmations": 112,
+      "observations": [
+        {
+          "season": "2019-20",
+          "canonical": "EA Guingamp",
+          "same_date_role_score_observations": 28,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/F2.4bd1d80273c3d488.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+          "source_sha256": "4bd1d80273c3d488281c390cf82ac7fc9a315a6e9b67e970d6bd5003ac9d60c1"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "EA Guingamp",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/F2.41de477b2939c204.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/fr.2.json",
+          "source_sha256": "41de477b2939c204d24c7475365dcbddb6602321584a801916f3b09807994f00"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "EA Guingamp",
+          "same_date_role_score_observations": 34,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/F2.0cb8c06cb611e63c.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/fr.2.json",
+          "source_sha256": "0cb8c06cb611e63cd3f393c2a61e4e224efc8bac3d7f6f5532e498e0cb5a3f37"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "EA Guingamp",
+          "same_date_role_score_observations": 11,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/F2.dcedf4dd66f3e0ac.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+          "source_sha256": "dcedf4dd66f3e0ac8efb8ccd2e5489882068e5630c041702b15c1d0fe70c6017"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Laval",
+      "canonical": "Stade Lavallois",
+      "complete_exact_fixture_confirmations": 44,
+      "observations": [
+        {
+          "season": "2024-25",
+          "canonical": "Stade Lavallois",
+          "same_date_role_score_observations": 34,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/F2.0cb8c06cb611e63c.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/fr.2.json",
+          "source_sha256": "0cb8c06cb611e63cd3f393c2a61e4e224efc8bac3d7f6f5532e498e0cb5a3f37"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Stade Lavallois",
+          "same_date_role_score_observations": 10,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/F2.dcedf4dd66f3e0ac.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+          "source_sha256": "dcedf4dd66f3e0ac8efb8ccd2e5489882068e5630c041702b15c1d0fe70c6017"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Le Havre",
+      "canonical": "Havre AC",
+      "complete_exact_fixture_confirmations": 104,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Havre AC",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/F2.83d90c5520088aae.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/fr.2.json",
+          "source_sha256": "83d90c5520088aae55eee86948acd8fb52dc33e5142c464c5364a7a4ae05b7ab"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "Havre AC",
+          "same_date_role_score_observations": 28,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/F2.4bd1d80273c3d488.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+          "source_sha256": "4bd1d80273c3d488281c390cf82ac7fc9a315a6e9b67e970d6bd5003ac9d60c1"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Havre AC",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/F2.41de477b2939c204.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/fr.2.json",
+          "source_sha256": "41de477b2939c204d24c7475365dcbddb6602321584a801916f3b09807994f00"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Le Mans",
+      "canonical": "Le Mans FC",
+      "complete_exact_fixture_confirmations": 41,
+      "observations": [
+        {
+          "season": "2019-20",
+          "canonical": "Le Mans FC",
+          "same_date_role_score_observations": 28,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/F2.4bd1d80273c3d488.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+          "source_sha256": "4bd1d80273c3d488281c390cf82ac7fc9a315a6e9b67e970d6bd5003ac9d60c1"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Le Mans FC",
+          "same_date_role_score_observations": 12,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/F2.dcedf4dd66f3e0ac.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+          "source_sha256": "dcedf4dd66f3e0ac8efb8ccd2e5489882068e5630c041702b15c1d0fe70c6017"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Lens",
+      "canonical": "RC Lens",
+      "complete_exact_fixture_confirmations": 66,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "RC Lens",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/F2.83d90c5520088aae.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/fr.2.json",
+          "source_sha256": "83d90c5520088aae55eee86948acd8fb52dc33e5142c464c5364a7a4ae05b7ab"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "RC Lens",
+          "same_date_role_score_observations": 28,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/F2.4bd1d80273c3d488.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+          "source_sha256": "4bd1d80273c3d488281c390cf82ac7fc9a315a6e9b67e970d6bd5003ac9d60c1"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Lorient",
+      "canonical": "FC Lorient",
+      "complete_exact_fixture_confirmations": 100,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "FC Lorient",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/F2.83d90c5520088aae.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/fr.2.json",
+          "source_sha256": "83d90c5520088aae55eee86948acd8fb52dc33e5142c464c5364a7a4ae05b7ab"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "FC Lorient",
+          "same_date_role_score_observations": 28,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/F2.4bd1d80273c3d488.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+          "source_sha256": "4bd1d80273c3d488281c390cf82ac7fc9a315a6e9b67e970d6bd5003ac9d60c1"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "FC Lorient",
+          "same_date_role_score_observations": 34,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/F2.0cb8c06cb611e63c.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/fr.2.json",
+          "source_sha256": "0cb8c06cb611e63cd3f393c2a61e4e224efc8bac3d7f6f5532e498e0cb5a3f37"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Martigues",
+      "canonical": "FC Martigues",
+      "complete_exact_fixture_confirmations": 34,
+      "observations": [
+        {
+          "season": "2024-25",
+          "canonical": "FC Martigues",
+          "same_date_role_score_observations": 34,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/F2.0cb8c06cb611e63c.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/fr.2.json",
+          "source_sha256": "0cb8c06cb611e63cd3f393c2a61e4e224efc8bac3d7f6f5532e498e0cb5a3f37"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Metz",
+      "canonical": "FC Metz",
+      "complete_exact_fixture_confirmations": 72,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "FC Metz",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/F2.83d90c5520088aae.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/fr.2.json",
+          "source_sha256": "83d90c5520088aae55eee86948acd8fb52dc33e5142c464c5364a7a4ae05b7ab"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "FC Metz",
+          "same_date_role_score_observations": 34,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/F2.0cb8c06cb611e63c.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/fr.2.json",
+          "source_sha256": "0cb8c06cb611e63cd3f393c2a61e4e224efc8bac3d7f6f5532e498e0cb5a3f37"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Montpellier",
+      "canonical": "Montpellier HSC",
+      "complete_exact_fixture_confirmations": 13,
+      "observations": [
+        {
+          "season": "2025-26",
+          "canonical": "Montpellier HSC",
+          "same_date_role_score_observations": 13,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/F2.dcedf4dd66f3e0ac.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+          "source_sha256": "dcedf4dd66f3e0ac8efb8ccd2e5489882068e5630c041702b15c1d0fe70c6017"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Nancy",
+      "canonical": "AS Nancy Lorraine",
+      "complete_exact_fixture_confirmations": 116,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "AS Nancy Lorraine",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/F2.83d90c5520088aae.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/fr.2.json",
+          "source_sha256": "83d90c5520088aae55eee86948acd8fb52dc33e5142c464c5364a7a4ae05b7ab"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "AS Nancy Lorraine",
+          "same_date_role_score_observations": 28,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/F2.4bd1d80273c3d488.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+          "source_sha256": "4bd1d80273c3d488281c390cf82ac7fc9a315a6e9b67e970d6bd5003ac9d60c1"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "AS Nancy Lorraine",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/F2.41de477b2939c204.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/fr.2.json",
+          "source_sha256": "41de477b2939c204d24c7475365dcbddb6602321584a801916f3b09807994f00"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "AS Nancy Lorraine",
+          "same_date_role_score_observations": 12,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/F2.dcedf4dd66f3e0ac.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+          "source_sha256": "dcedf4dd66f3e0ac8efb8ccd2e5489882068e5630c041702b15c1d0fe70c6017"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Niort",
+      "canonical": "Chamois Niortais",
+      "complete_exact_fixture_confirmations": 103,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Chamois Niortais",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/F2.83d90c5520088aae.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/fr.2.json",
+          "source_sha256": "83d90c5520088aae55eee86948acd8fb52dc33e5142c464c5364a7a4ae05b7ab"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "Chamois Niortais",
+          "same_date_role_score_observations": 28,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/F2.4bd1d80273c3d488.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+          "source_sha256": "4bd1d80273c3d488281c390cf82ac7fc9a315a6e9b67e970d6bd5003ac9d60c1"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Chamois Niortais",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/F2.41de477b2939c204.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/fr.2.json",
+          "source_sha256": "41de477b2939c204d24c7475365dcbddb6602321584a801916f3b09807994f00"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Orleans",
+      "canonical": "US Orléans",
+      "complete_exact_fixture_confirmations": 66,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "US Orléans",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/F2.83d90c5520088aae.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/fr.2.json",
+          "source_sha256": "83d90c5520088aae55eee86948acd8fb52dc33e5142c464c5364a7a4ae05b7ab"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "US Orléans",
+          "same_date_role_score_observations": 28,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/F2.4bd1d80273c3d488.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+          "source_sha256": "4bd1d80273c3d488281c390cf82ac7fc9a315a6e9b67e970d6bd5003ac9d60c1"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Paris FC",
+      "canonical": "Paris FC",
+      "complete_exact_fixture_confirmations": 138,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Paris FC",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/F2.83d90c5520088aae.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/fr.2.json",
+          "source_sha256": "83d90c5520088aae55eee86948acd8fb52dc33e5142c464c5364a7a4ae05b7ab"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "Paris FC",
+          "same_date_role_score_observations": 28,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/F2.4bd1d80273c3d488.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+          "source_sha256": "4bd1d80273c3d488281c390cf82ac7fc9a315a6e9b67e970d6bd5003ac9d60c1"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Paris FC",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/F2.41de477b2939c204.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/fr.2.json",
+          "source_sha256": "41de477b2939c204d24c7475365dcbddb6602321584a801916f3b09807994f00"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Paris FC",
+          "same_date_role_score_observations": 34,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/F2.0cb8c06cb611e63c.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/fr.2.json",
+          "source_sha256": "0cb8c06cb611e63cd3f393c2a61e4e224efc8bac3d7f6f5532e498e0cb5a3f37"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Pau FC",
+      "canonical": "Pau FC",
+      "complete_exact_fixture_confirmations": 85,
+      "observations": [
+        {
+          "season": "2020-21",
+          "canonical": "Pau FC",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/F2.41de477b2939c204.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/fr.2.json",
+          "source_sha256": "41de477b2939c204d24c7475365dcbddb6602321584a801916f3b09807994f00"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Pau FC",
+          "same_date_role_score_observations": 34,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/F2.0cb8c06cb611e63c.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/fr.2.json",
+          "source_sha256": "0cb8c06cb611e63cd3f393c2a61e4e224efc8bac3d7f6f5532e498e0cb5a3f37"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Pau FC",
+          "same_date_role_score_observations": 12,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/F2.dcedf4dd66f3e0ac.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+          "source_sha256": "dcedf4dd66f3e0ac8efb8ccd2e5489882068e5630c041702b15c1d0fe70c6017"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Red Star",
+      "canonical": "Red Star FC",
+      "complete_exact_fixture_confirmations": 85,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Red Star FC",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/F2.83d90c5520088aae.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/fr.2.json",
+          "source_sha256": "83d90c5520088aae55eee86948acd8fb52dc33e5142c464c5364a7a4ae05b7ab"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Red Star FC",
+          "same_date_role_score_observations": 34,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/F2.0cb8c06cb611e63c.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/fr.2.json",
+          "source_sha256": "0cb8c06cb611e63cd3f393c2a61e4e224efc8bac3d7f6f5532e498e0cb5a3f37"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Red Star FC",
+          "same_date_role_score_observations": 12,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/F2.dcedf4dd66f3e0ac.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+          "source_sha256": "dcedf4dd66f3e0ac8efb8ccd2e5489882068e5630c041702b15c1d0fe70c6017"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Reims",
+      "canonical": "Stade de Reims",
+      "complete_exact_fixture_confirmations": 12,
+      "observations": [
+        {
+          "season": "2025-26",
+          "canonical": "Stade de Reims",
+          "same_date_role_score_observations": 12,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/F2.dcedf4dd66f3e0ac.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+          "source_sha256": "dcedf4dd66f3e0ac8efb8ccd2e5489882068e5630c041702b15c1d0fe70c6017"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Rodez",
+      "canonical": "Rodez AF",
+      "complete_exact_fixture_confirmations": 112,
+      "observations": [
+        {
+          "season": "2019-20",
+          "canonical": "Rodez AF",
+          "same_date_role_score_observations": 28,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/F2.4bd1d80273c3d488.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+          "source_sha256": "4bd1d80273c3d488281c390cf82ac7fc9a315a6e9b67e970d6bd5003ac9d60c1"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Rodez AF",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/F2.41de477b2939c204.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/fr.2.json",
+          "source_sha256": "41de477b2939c204d24c7475365dcbddb6602321584a801916f3b09807994f00"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Rodez AF",
+          "same_date_role_score_observations": 34,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/F2.0cb8c06cb611e63c.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/fr.2.json",
+          "source_sha256": "0cb8c06cb611e63cd3f393c2a61e4e224efc8bac3d7f6f5532e498e0cb5a3f37"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Rodez AF",
+          "same_date_role_score_observations": 12,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/F2.dcedf4dd66f3e0ac.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+          "source_sha256": "dcedf4dd66f3e0ac8efb8ccd2e5489882068e5630c041702b15c1d0fe70c6017"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Sochaux",
+      "canonical": "FC Sochaux",
+      "complete_exact_fixture_confirmations": 104,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "FC Sochaux",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/F2.83d90c5520088aae.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/fr.2.json",
+          "source_sha256": "83d90c5520088aae55eee86948acd8fb52dc33e5142c464c5364a7a4ae05b7ab"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "FC Sochaux",
+          "same_date_role_score_observations": 28,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/F2.4bd1d80273c3d488.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+          "source_sha256": "4bd1d80273c3d488281c390cf82ac7fc9a315a6e9b67e970d6bd5003ac9d60c1"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "FC Sochaux",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/F2.41de477b2939c204.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/fr.2.json",
+          "source_sha256": "41de477b2939c204d24c7475365dcbddb6602321584a801916f3b09807994f00"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "St Etienne",
+      "canonical": "AS Saint-Étienne",
+      "complete_exact_fixture_confirmations": 13,
+      "observations": [
+        {
+          "season": "2025-26",
+          "canonical": "AS Saint-Étienne",
+          "same_date_role_score_observations": 13,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/F2.dcedf4dd66f3e0ac.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+          "source_sha256": "dcedf4dd66f3e0ac8efb8ccd2e5489882068e5630c041702b15c1d0fe70c6017"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Toulouse",
+      "canonical": "Toulouse FC",
+      "complete_exact_fixture_confirmations": 38,
+      "observations": [
+        {
+          "season": "2020-21",
+          "canonical": "Toulouse FC",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/F2.41de477b2939c204.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/fr.2.json",
+          "source_sha256": "41de477b2939c204d24c7475365dcbddb6602321584a801916f3b09807994f00"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Troyes",
+      "canonical": "ESTAC Troyes",
+      "complete_exact_fixture_confirmations": 149,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "ESTAC Troyes",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/F2.83d90c5520088aae.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/fr.2.json",
+          "source_sha256": "83d90c5520088aae55eee86948acd8fb52dc33e5142c464c5364a7a4ae05b7ab"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "ESTAC Troyes",
+          "same_date_role_score_observations": 28,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/F2.4bd1d80273c3d488.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+          "source_sha256": "4bd1d80273c3d488281c390cf82ac7fc9a315a6e9b67e970d6bd5003ac9d60c1"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "ESTAC Troyes",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/F2.41de477b2939c204.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/fr.2.json",
+          "source_sha256": "41de477b2939c204d24c7475365dcbddb6602321584a801916f3b09807994f00"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "ESTAC Troyes",
+          "same_date_role_score_observations": 34,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/F2.0cb8c06cb611e63c.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/fr.2.json",
+          "source_sha256": "0cb8c06cb611e63cd3f393c2a61e4e224efc8bac3d7f6f5532e498e0cb5a3f37"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "ESTAC Troyes",
+          "same_date_role_score_observations": 11,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/F2.dcedf4dd66f3e0ac.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/fr.2.json",
+          "source_sha256": "dcedf4dd66f3e0ac8efb8ccd2e5489882068e5630c041702b15c1d0fe70c6017"
+        }
+      ]
+    },
+    {
+      "league": "FR2",
+      "native_name": "Valenciennes",
+      "canonical": "Valenciennes FC",
+      "complete_exact_fixture_confirmations": 103,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Valenciennes FC",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/F2.83d90c5520088aae.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/fr.2.json",
+          "source_sha256": "83d90c5520088aae55eee86948acd8fb52dc33e5142c464c5364a7a4ae05b7ab"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "Valenciennes FC",
+          "same_date_role_score_observations": 28,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/F2.4bd1d80273c3d488.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/fr.2.json",
+          "source_sha256": "4bd1d80273c3d488281c390cf82ac7fc9a315a6e9b67e970d6bd5003ac9d60c1"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Valenciennes FC",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/F2.41de477b2939c204.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/fr.2.json",
+          "source_sha256": "41de477b2939c204d24c7475365dcbddb6602321584a801916f3b09807994f00"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Ascoli",
+      "canonical": "Ascoli Calcio",
+      "complete_exact_fixture_confirmations": 112,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Ascoli Calcio",
+          "same_date_role_score_observations": 36,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/I2.0771dc9ccac8b1e3.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/it.2.json",
+          "source_sha256": "0771dc9ccac8b1e36e6430aeba4e6bddb960eae14b6e196191998ab2fdaa3a82"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "Ascoli Calcio",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/I2.6c953bdefef757bb.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/it.2.json",
+          "source_sha256": "6c953bdefef757bb702c80683d859aa8dc0a2926424f8052a5acd519294983a2"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Ascoli Calcio",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/I2.818657ec29ace24b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/it.2.json",
+          "source_sha256": "818657ec29ace24bdb83e86714d329cb330527f0ca8694086967b1c8e957aa20"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Avellino",
+      "canonical": "US Avellino",
+      "complete_exact_fixture_confirmations": 23,
+      "observations": [
+        {
+          "season": "2025-26",
+          "canonical": "US Avellino",
+          "same_date_role_score_observations": 23,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/I2.ed4bcece92bb8b09.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+          "source_sha256": "ed4bcece92bb8b09aa94768bc77d3529fa29339ec70fa7867a9fbc3ca0954731"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Bari",
+      "canonical": "SSC Bari",
+      "complete_exact_fixture_confirmations": 60,
+      "observations": [
+        {
+          "season": "2024-25",
+          "canonical": "SSC Bari",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/I2.ec5aa4ff25da520a.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/it.2.json",
+          "source_sha256": "ec5aa4ff25da520a1c03a4f6cf7bc87d318acd25b22270fa9e0080d95ac81b7d"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "SSC Bari",
+          "same_date_role_score_observations": 22,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/I2.ed4bcece92bb8b09.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+          "source_sha256": "ed4bcece92bb8b09aa94768bc77d3529fa29339ec70fa7867a9fbc3ca0954731"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Benevento",
+      "canonical": "Benevento Calcio",
+      "complete_exact_fixture_confirmations": 73,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Benevento Calcio",
+          "same_date_role_score_observations": 35,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/I2.0771dc9ccac8b1e3.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/it.2.json",
+          "source_sha256": "0771dc9ccac8b1e36e6430aeba4e6bddb960eae14b6e196191998ab2fdaa3a82"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "Benevento Calcio",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/I2.6c953bdefef757bb.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/it.2.json",
+          "source_sha256": "6c953bdefef757bb702c80683d859aa8dc0a2926424f8052a5acd519294983a2"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Brescia",
+      "canonical": "Brescia Calcio",
+      "complete_exact_fixture_confirmations": 112,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Brescia Calcio",
+          "same_date_role_score_observations": 35,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/I2.0771dc9ccac8b1e3.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/it.2.json",
+          "source_sha256": "0771dc9ccac8b1e36e6430aeba4e6bddb960eae14b6e196191998ab2fdaa3a82"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Brescia Calcio",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/I2.818657ec29ace24b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/it.2.json",
+          "source_sha256": "818657ec29ace24bdb83e86714d329cb330527f0ca8694086967b1c8e957aa20"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Brescia Calcio",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/I2.ec5aa4ff25da520a.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/it.2.json",
+          "source_sha256": "ec5aa4ff25da520a1c03a4f6cf7bc87d318acd25b22270fa9e0080d95ac81b7d"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Carpi",
+      "canonical": "Carpi FC",
+      "complete_exact_fixture_confirmations": 36,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Carpi FC",
+          "same_date_role_score_observations": 35,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/I2.0771dc9ccac8b1e3.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/it.2.json",
+          "source_sha256": "0771dc9ccac8b1e36e6430aeba4e6bddb960eae14b6e196191998ab2fdaa3a82"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Carrarese",
+      "canonical": "Carrarese Calcio",
+      "complete_exact_fixture_confirmations": 59,
+      "observations": [
+        {
+          "season": "2024-25",
+          "canonical": "Carrarese Calcio",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/I2.ec5aa4ff25da520a.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/it.2.json",
+          "source_sha256": "ec5aa4ff25da520a1c03a4f6cf7bc87d318acd25b22270fa9e0080d95ac81b7d"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Carrarese Calcio",
+          "same_date_role_score_observations": 21,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/I2.ed4bcece92bb8b09.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+          "source_sha256": "ed4bcece92bb8b09aa94768bc77d3529fa29339ec70fa7867a9fbc3ca0954731"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Catanzaro",
+      "canonical": "US Catanzaro",
+      "complete_exact_fixture_confirmations": 62,
+      "observations": [
+        {
+          "season": "2024-25",
+          "canonical": "US Catanzaro",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/I2.ec5aa4ff25da520a.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/it.2.json",
+          "source_sha256": "ec5aa4ff25da520a1c03a4f6cf7bc87d318acd25b22270fa9e0080d95ac81b7d"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "US Catanzaro",
+          "same_date_role_score_observations": 24,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/I2.ed4bcece92bb8b09.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+          "source_sha256": "ed4bcece92bb8b09aa94768bc77d3529fa29339ec70fa7867a9fbc3ca0954731"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Cesena",
+      "canonical": "Cesena FC",
+      "complete_exact_fixture_confirmations": 67,
+      "observations": [
+        {
+          "season": "2024-25",
+          "canonical": "Cesena FC",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/I2.ec5aa4ff25da520a.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/it.2.json",
+          "source_sha256": "ec5aa4ff25da520a1c03a4f6cf7bc87d318acd25b22270fa9e0080d95ac81b7d"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Cesena FC",
+          "same_date_role_score_observations": 29,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/I2.ed4bcece92bb8b09.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+          "source_sha256": "ed4bcece92bb8b09aa94768bc77d3529fa29339ec70fa7867a9fbc3ca0954731"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Chievo",
+      "canonical": "Chievo Verona",
+      "complete_exact_fixture_confirmations": 76,
+      "observations": [
+        {
+          "season": "2019-20",
+          "canonical": "Chievo Verona",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/I2.6c953bdefef757bb.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/it.2.json",
+          "source_sha256": "6c953bdefef757bb702c80683d859aa8dc0a2926424f8052a5acd519294983a2"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Chievo Verona",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/I2.818657ec29ace24b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/it.2.json",
+          "source_sha256": "818657ec29ace24bdb83e86714d329cb330527f0ca8694086967b1c8e957aa20"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Cittadella",
+      "canonical": "AS Cittadella",
+      "complete_exact_fixture_confirmations": 149,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "AS Cittadella",
+          "same_date_role_score_observations": 35,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/I2.0771dc9ccac8b1e3.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/it.2.json",
+          "source_sha256": "0771dc9ccac8b1e36e6430aeba4e6bddb960eae14b6e196191998ab2fdaa3a82"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "AS Cittadella",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/I2.6c953bdefef757bb.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/it.2.json",
+          "source_sha256": "6c953bdefef757bb702c80683d859aa8dc0a2926424f8052a5acd519294983a2"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "AS Cittadella",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/I2.818657ec29ace24b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/it.2.json",
+          "source_sha256": "818657ec29ace24bdb83e86714d329cb330527f0ca8694086967b1c8e957aa20"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "AS Cittadella",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/I2.ec5aa4ff25da520a.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/it.2.json",
+          "source_sha256": "ec5aa4ff25da520a1c03a4f6cf7bc87d318acd25b22270fa9e0080d95ac81b7d"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Cosenza",
+      "canonical": "Cosenza Calcio",
+      "complete_exact_fixture_confirmations": 148,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Cosenza Calcio",
+          "same_date_role_score_observations": 34,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/I2.0771dc9ccac8b1e3.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/it.2.json",
+          "source_sha256": "0771dc9ccac8b1e36e6430aeba4e6bddb960eae14b6e196191998ab2fdaa3a82"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "Cosenza Calcio",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/I2.6c953bdefef757bb.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/it.2.json",
+          "source_sha256": "6c953bdefef757bb702c80683d859aa8dc0a2926424f8052a5acd519294983a2"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Cosenza Calcio",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/I2.818657ec29ace24b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/it.2.json",
+          "source_sha256": "818657ec29ace24bdb83e86714d329cb330527f0ca8694086967b1c8e957aa20"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Cosenza Calcio",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/I2.ec5aa4ff25da520a.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/it.2.json",
+          "source_sha256": "ec5aa4ff25da520a1c03a4f6cf7bc87d318acd25b22270fa9e0080d95ac81b7d"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Cremonese",
+      "canonical": "US Cremonese",
+      "complete_exact_fixture_confirmations": 150,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "US Cremonese",
+          "same_date_role_score_observations": 36,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/I2.0771dc9ccac8b1e3.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/it.2.json",
+          "source_sha256": "0771dc9ccac8b1e36e6430aeba4e6bddb960eae14b6e196191998ab2fdaa3a82"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "US Cremonese",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/I2.6c953bdefef757bb.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/it.2.json",
+          "source_sha256": "6c953bdefef757bb702c80683d859aa8dc0a2926424f8052a5acd519294983a2"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "US Cremonese",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/I2.818657ec29ace24b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/it.2.json",
+          "source_sha256": "818657ec29ace24bdb83e86714d329cb330527f0ca8694086967b1c8e957aa20"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "US Cremonese",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/I2.ec5aa4ff25da520a.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/it.2.json",
+          "source_sha256": "ec5aa4ff25da520a1c03a4f6cf7bc87d318acd25b22270fa9e0080d95ac81b7d"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Crotone",
+      "canonical": "FC Crotone",
+      "complete_exact_fixture_confirmations": 74,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "FC Crotone",
+          "same_date_role_score_observations": 36,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/I2.0771dc9ccac8b1e3.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/it.2.json",
+          "source_sha256": "0771dc9ccac8b1e36e6430aeba4e6bddb960eae14b6e196191998ab2fdaa3a82"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "FC Crotone",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/I2.6c953bdefef757bb.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/it.2.json",
+          "source_sha256": "6c953bdefef757bb702c80683d859aa8dc0a2926424f8052a5acd519294983a2"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Empoli",
+      "canonical": "Empoli FC",
+      "complete_exact_fixture_confirmations": 99,
+      "observations": [
+        {
+          "season": "2019-20",
+          "canonical": "Empoli FC",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/I2.6c953bdefef757bb.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/it.2.json",
+          "source_sha256": "6c953bdefef757bb702c80683d859aa8dc0a2926424f8052a5acd519294983a2"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Empoli FC",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/I2.818657ec29ace24b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/it.2.json",
+          "source_sha256": "818657ec29ace24bdb83e86714d329cb330527f0ca8694086967b1c8e957aa20"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Empoli FC",
+          "same_date_role_score_observations": 24,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/I2.ed4bcece92bb8b09.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+          "source_sha256": "ed4bcece92bb8b09aa94768bc77d3529fa29339ec70fa7867a9fbc3ca0954731"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Foggia",
+      "canonical": "Foggia Calcio",
+      "complete_exact_fixture_confirmations": 36,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Foggia Calcio",
+          "same_date_role_score_observations": 36,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/I2.0771dc9ccac8b1e3.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/it.2.json",
+          "source_sha256": "0771dc9ccac8b1e36e6430aeba4e6bddb960eae14b6e196191998ab2fdaa3a82"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Frosinone",
+      "canonical": "Frosinone Calcio",
+      "complete_exact_fixture_confirmations": 137,
+      "observations": [
+        {
+          "season": "2019-20",
+          "canonical": "Frosinone Calcio",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/I2.6c953bdefef757bb.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/it.2.json",
+          "source_sha256": "6c953bdefef757bb702c80683d859aa8dc0a2926424f8052a5acd519294983a2"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Frosinone Calcio",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/I2.818657ec29ace24b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/it.2.json",
+          "source_sha256": "818657ec29ace24bdb83e86714d329cb330527f0ca8694086967b1c8e957aa20"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Frosinone Calcio",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/I2.ec5aa4ff25da520a.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/it.2.json",
+          "source_sha256": "ec5aa4ff25da520a1c03a4f6cf7bc87d318acd25b22270fa9e0080d95ac81b7d"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Frosinone Calcio",
+          "same_date_role_score_observations": 23,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/I2.ed4bcece92bb8b09.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+          "source_sha256": "ed4bcece92bb8b09aa94768bc77d3529fa29339ec70fa7867a9fbc3ca0954731"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Juve Stabia",
+      "canonical": "Juve Stabia",
+      "complete_exact_fixture_confirmations": 97,
+      "observations": [
+        {
+          "season": "2019-20",
+          "canonical": "Juve Stabia",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/I2.6c953bdefef757bb.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/it.2.json",
+          "source_sha256": "6c953bdefef757bb702c80683d859aa8dc0a2926424f8052a5acd519294983a2"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Juve Stabia",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/I2.ec5aa4ff25da520a.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/it.2.json",
+          "source_sha256": "ec5aa4ff25da520a1c03a4f6cf7bc87d318acd25b22270fa9e0080d95ac81b7d"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Juve Stabia",
+          "same_date_role_score_observations": 21,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/I2.ed4bcece92bb8b09.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+          "source_sha256": "ed4bcece92bb8b09aa94768bc77d3529fa29339ec70fa7867a9fbc3ca0954731"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Lecce",
+      "canonical": "US Lecce",
+      "complete_exact_fixture_confirmations": 74,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "US Lecce",
+          "same_date_role_score_observations": 36,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/I2.0771dc9ccac8b1e3.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/it.2.json",
+          "source_sha256": "0771dc9ccac8b1e36e6430aeba4e6bddb960eae14b6e196191998ab2fdaa3a82"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "US Lecce",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/I2.818657ec29ace24b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/it.2.json",
+          "source_sha256": "818657ec29ace24bdb83e86714d329cb330527f0ca8694086967b1c8e957aa20"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Livorno",
+      "canonical": "AS Livorno",
+      "complete_exact_fixture_confirmations": 74,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "AS Livorno",
+          "same_date_role_score_observations": 36,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/I2.0771dc9ccac8b1e3.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/it.2.json",
+          "source_sha256": "0771dc9ccac8b1e36e6430aeba4e6bddb960eae14b6e196191998ab2fdaa3a82"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "AS Livorno",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/I2.6c953bdefef757bb.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/it.2.json",
+          "source_sha256": "6c953bdefef757bb702c80683d859aa8dc0a2926424f8052a5acd519294983a2"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Mantova",
+      "canonical": "Mantova 1911 SSD",
+      "complete_exact_fixture_confirmations": 63,
+      "observations": [
+        {
+          "season": "2024-25",
+          "canonical": "Mantova 1911 SSD",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/I2.ec5aa4ff25da520a.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/it.2.json",
+          "source_sha256": "ec5aa4ff25da520a1c03a4f6cf7bc87d318acd25b22270fa9e0080d95ac81b7d"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Mantova 1911 SSD",
+          "same_date_role_score_observations": 25,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/I2.ed4bcece92bb8b09.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+          "source_sha256": "ed4bcece92bb8b09aa94768bc77d3529fa29339ec70fa7867a9fbc3ca0954731"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Modena",
+      "canonical": "Modena FC",
+      "complete_exact_fixture_confirmations": 59,
+      "observations": [
+        {
+          "season": "2024-25",
+          "canonical": "Modena FC",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/I2.ec5aa4ff25da520a.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/it.2.json",
+          "source_sha256": "ec5aa4ff25da520a1c03a4f6cf7bc87d318acd25b22270fa9e0080d95ac81b7d"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Modena FC",
+          "same_date_role_score_observations": 21,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/I2.ed4bcece92bb8b09.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+          "source_sha256": "ed4bcece92bb8b09aa94768bc77d3529fa29339ec70fa7867a9fbc3ca0954731"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Monza",
+      "canonical": "AC Monza",
+      "complete_exact_fixture_confirmations": 63,
+      "observations": [
+        {
+          "season": "2020-21",
+          "canonical": "AC Monza",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/I2.818657ec29ace24b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/it.2.json",
+          "source_sha256": "818657ec29ace24bdb83e86714d329cb330527f0ca8694086967b1c8e957aa20"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "AC Monza",
+          "same_date_role_score_observations": 25,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/I2.ed4bcece92bb8b09.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+          "source_sha256": "ed4bcece92bb8b09aa94768bc77d3529fa29339ec70fa7867a9fbc3ca0954731"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Padova",
+      "canonical": "Calcio Padova",
+      "complete_exact_fixture_confirmations": 63,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Calcio Padova",
+          "same_date_role_score_observations": 35,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/I2.0771dc9ccac8b1e3.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/it.2.json",
+          "source_sha256": "0771dc9ccac8b1e36e6430aeba4e6bddb960eae14b6e196191998ab2fdaa3a82"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Calcio Padova",
+          "same_date_role_score_observations": 27,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/I2.ed4bcece92bb8b09.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+          "source_sha256": "ed4bcece92bb8b09aa94768bc77d3529fa29339ec70fa7867a9fbc3ca0954731"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Palermo",
+      "canonical": "Palermo FC",
+      "complete_exact_fixture_confirmations": 96,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "US Palermo",
+          "same_date_role_score_observations": 36,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/I2.0771dc9ccac8b1e3.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/it.2.json",
+          "source_sha256": "0771dc9ccac8b1e36e6430aeba4e6bddb960eae14b6e196191998ab2fdaa3a82"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Palermo FC",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/I2.ec5aa4ff25da520a.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/it.2.json",
+          "source_sha256": "ec5aa4ff25da520a1c03a4f6cf7bc87d318acd25b22270fa9e0080d95ac81b7d"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Palermo FC",
+          "same_date_role_score_observations": 22,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/I2.ed4bcece92bb8b09.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+          "source_sha256": "ed4bcece92bb8b09aa94768bc77d3529fa29339ec70fa7867a9fbc3ca0954731"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Perugia",
+      "canonical": "AC Perugia Calcio",
+      "complete_exact_fixture_confirmations": 74,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "AC Perugia Calcio",
+          "same_date_role_score_observations": 36,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/I2.0771dc9ccac8b1e3.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/it.2.json",
+          "source_sha256": "0771dc9ccac8b1e36e6430aeba4e6bddb960eae14b6e196191998ab2fdaa3a82"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "AC Perugia Calcio",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/I2.6c953bdefef757bb.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/it.2.json",
+          "source_sha256": "6c953bdefef757bb702c80683d859aa8dc0a2926424f8052a5acd519294983a2"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Pescara",
+      "canonical": "Delfino Pescara",
+      "complete_exact_fixture_confirmations": 135,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Delfino Pescara",
+          "same_date_role_score_observations": 36,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/I2.0771dc9ccac8b1e3.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/it.2.json",
+          "source_sha256": "0771dc9ccac8b1e36e6430aeba4e6bddb960eae14b6e196191998ab2fdaa3a82"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "Delfino Pescara",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/I2.6c953bdefef757bb.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/it.2.json",
+          "source_sha256": "6c953bdefef757bb702c80683d859aa8dc0a2926424f8052a5acd519294983a2"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Delfino Pescara",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/I2.818657ec29ace24b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/it.2.json",
+          "source_sha256": "818657ec29ace24bdb83e86714d329cb330527f0ca8694086967b1c8e957aa20"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Delfino Pescara",
+          "same_date_role_score_observations": 23,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/I2.ed4bcece92bb8b09.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+          "source_sha256": "ed4bcece92bb8b09aa94768bc77d3529fa29339ec70fa7867a9fbc3ca0954731"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Pisa",
+      "canonical": "Pisa SC",
+      "complete_exact_fixture_confirmations": 113,
+      "observations": [
+        {
+          "season": "2019-20",
+          "canonical": "AC Pisa",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/I2.6c953bdefef757bb.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/it.2.json",
+          "source_sha256": "6c953bdefef757bb702c80683d859aa8dc0a2926424f8052a5acd519294983a2"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "AC Pisa",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/I2.818657ec29ace24b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/it.2.json",
+          "source_sha256": "818657ec29ace24bdb83e86714d329cb330527f0ca8694086967b1c8e957aa20"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Pisa SC",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/I2.ec5aa4ff25da520a.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/it.2.json",
+          "source_sha256": "ec5aa4ff25da520a1c03a4f6cf7bc87d318acd25b22270fa9e0080d95ac81b7d"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Pordenone",
+      "canonical": "Pordenone Calcio",
+      "complete_exact_fixture_confirmations": 76,
+      "observations": [
+        {
+          "season": "2019-20",
+          "canonical": "Pordenone Calcio",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/I2.6c953bdefef757bb.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/it.2.json",
+          "source_sha256": "6c953bdefef757bb702c80683d859aa8dc0a2926424f8052a5acd519294983a2"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Pordenone Calcio",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/I2.818657ec29ace24b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/it.2.json",
+          "source_sha256": "818657ec29ace24bdb83e86714d329cb330527f0ca8694086967b1c8e957aa20"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Reggiana",
+      "canonical": "AC Reggiana 1919",
+      "complete_exact_fixture_confirmations": 99,
+      "observations": [
+        {
+          "season": "2020-21",
+          "canonical": "AC Reggiana 1919",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/I2.818657ec29ace24b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/it.2.json",
+          "source_sha256": "818657ec29ace24bdb83e86714d329cb330527f0ca8694086967b1c8e957aa20"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "AC Reggiana 1919",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/I2.ec5aa4ff25da520a.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/it.2.json",
+          "source_sha256": "ec5aa4ff25da520a1c03a4f6cf7bc87d318acd25b22270fa9e0080d95ac81b7d"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "AC Reggiana 1919",
+          "same_date_role_score_observations": 24,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/I2.ed4bcece92bb8b09.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+          "source_sha256": "ed4bcece92bb8b09aa94768bc77d3529fa29339ec70fa7867a9fbc3ca0954731"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Reggina",
+      "canonical": "Reggina 1914",
+      "complete_exact_fixture_confirmations": 38,
+      "observations": [
+        {
+          "season": "2020-21",
+          "canonical": "Reggina 1914",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/I2.818657ec29ace24b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/it.2.json",
+          "source_sha256": "818657ec29ace24bdb83e86714d329cb330527f0ca8694086967b1c8e957aa20"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Salernitana",
+      "canonical": "US Salernitana 1919",
+      "complete_exact_fixture_confirmations": 149,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "US Salernitana 1919",
+          "same_date_role_score_observations": 36,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/I2.0771dc9ccac8b1e3.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/it.2.json",
+          "source_sha256": "0771dc9ccac8b1e36e6430aeba4e6bddb960eae14b6e196191998ab2fdaa3a82"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "US Salernitana 1919",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/I2.6c953bdefef757bb.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/it.2.json",
+          "source_sha256": "6c953bdefef757bb702c80683d859aa8dc0a2926424f8052a5acd519294983a2"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "US Salernitana 1919",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/I2.818657ec29ace24b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/it.2.json",
+          "source_sha256": "818657ec29ace24bdb83e86714d329cb330527f0ca8694086967b1c8e957aa20"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "US Salernitana 1919",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/I2.ec5aa4ff25da520a.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/it.2.json",
+          "source_sha256": "ec5aa4ff25da520a1c03a4f6cf7bc87d318acd25b22270fa9e0080d95ac81b7d"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Sampdoria",
+      "canonical": "Sampdoria",
+      "complete_exact_fixture_confirmations": 61,
+      "observations": [
+        {
+          "season": "2024-25",
+          "canonical": "Sampdoria",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/I2.ec5aa4ff25da520a.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/it.2.json",
+          "source_sha256": "ec5aa4ff25da520a1c03a4f6cf7bc87d318acd25b22270fa9e0080d95ac81b7d"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Sampdoria",
+          "same_date_role_score_observations": 23,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/I2.ed4bcece92bb8b09.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+          "source_sha256": "ed4bcece92bb8b09aa94768bc77d3529fa29339ec70fa7867a9fbc3ca0954731"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Sassuolo",
+      "canonical": "Sassuolo Calcio",
+      "complete_exact_fixture_confirmations": 38,
+      "observations": [
+        {
+          "season": "2024-25",
+          "canonical": "Sassuolo Calcio",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/I2.ec5aa4ff25da520a.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/it.2.json",
+          "source_sha256": "ec5aa4ff25da520a1c03a4f6cf7bc87d318acd25b22270fa9e0080d95ac81b7d"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Spal",
+      "canonical": "SPAL 2013 Ferrara",
+      "complete_exact_fixture_confirmations": 38,
+      "observations": [
+        {
+          "season": "2020-21",
+          "canonical": "SPAL 2013 Ferrara",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/I2.818657ec29ace24b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/it.2.json",
+          "source_sha256": "818657ec29ace24bdb83e86714d329cb330527f0ca8694086967b1c8e957aa20"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Spezia",
+      "canonical": "Spezia Calcio",
+      "complete_exact_fixture_confirmations": 138,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Spezia Calcio",
+          "same_date_role_score_observations": 35,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/I2.0771dc9ccac8b1e3.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/it.2.json",
+          "source_sha256": "0771dc9ccac8b1e36e6430aeba4e6bddb960eae14b6e196191998ab2fdaa3a82"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "Spezia Calcio",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/I2.6c953bdefef757bb.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/it.2.json",
+          "source_sha256": "6c953bdefef757bb702c80683d859aa8dc0a2926424f8052a5acd519294983a2"
+        },
+        {
+          "season": "2024-25",
+          "canonical": "Spezia Calcio",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/I2.ec5aa4ff25da520a.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/it.2.json",
+          "source_sha256": "ec5aa4ff25da520a1c03a4f6cf7bc87d318acd25b22270fa9e0080d95ac81b7d"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Spezia Calcio",
+          "same_date_role_score_observations": 26,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/I2.ed4bcece92bb8b09.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+          "source_sha256": "ed4bcece92bb8b09aa94768bc77d3529fa29339ec70fa7867a9fbc3ca0954731"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Sudtirol",
+      "canonical": "FC Südtirol",
+      "complete_exact_fixture_confirmations": 61,
+      "observations": [
+        {
+          "season": "2024-25",
+          "canonical": "FC Südtirol",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2024-25/I2.ec5aa4ff25da520a.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/it.2.json",
+          "source_sha256": "ec5aa4ff25da520a1c03a4f6cf7bc87d318acd25b22270fa9e0080d95ac81b7d"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "FC Südtirol",
+          "same_date_role_score_observations": 23,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/I2.ed4bcece92bb8b09.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+          "source_sha256": "ed4bcece92bb8b09aa94768bc77d3529fa29339ec70fa7867a9fbc3ca0954731"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Trapani",
+      "canonical": "Trapani Calcio",
+      "complete_exact_fixture_confirmations": 38,
+      "observations": [
+        {
+          "season": "2019-20",
+          "canonical": "Trapani Calcio",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/I2.6c953bdefef757bb.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/it.2.json",
+          "source_sha256": "6c953bdefef757bb702c80683d859aa8dc0a2926424f8052a5acd519294983a2"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Venezia",
+      "canonical": "Venezia FC",
+      "complete_exact_fixture_confirmations": 139,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Venezia FC",
+          "same_date_role_score_observations": 35,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/I2.0771dc9ccac8b1e3.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/it.2.json",
+          "source_sha256": "0771dc9ccac8b1e36e6430aeba4e6bddb960eae14b6e196191998ab2fdaa3a82"
+        },
+        {
+          "season": "2019-20",
+          "canonical": "Venezia FC",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/I2.6c953bdefef757bb.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/it.2.json",
+          "source_sha256": "6c953bdefef757bb702c80683d859aa8dc0a2926424f8052a5acd519294983a2"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Venezia FC",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/I2.818657ec29ace24b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/it.2.json",
+          "source_sha256": "818657ec29ace24bdb83e86714d329cb330527f0ca8694086967b1c8e957aa20"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Venezia FC",
+          "same_date_role_score_observations": 28,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/I2.ed4bcece92bb8b09.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+          "source_sha256": "ed4bcece92bb8b09aa94768bc77d3529fa29339ec70fa7867a9fbc3ca0954731"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Verona",
+      "canonical": "Hellas Verona",
+      "complete_exact_fixture_confirmations": 35,
+      "observations": [
+        {
+          "season": "2018-19",
+          "canonical": "Hellas Verona",
+          "same_date_role_score_observations": 35,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2018-19/I2.0771dc9ccac8b1e3.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/it.2.json",
+          "source_sha256": "0771dc9ccac8b1e36e6430aeba4e6bddb960eae14b6e196191998ab2fdaa3a82"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Vicenza",
+      "canonical": "L.R. Vicenza Virtus",
+      "complete_exact_fixture_confirmations": 38,
+      "observations": [
+        {
+          "season": "2020-21",
+          "canonical": "L.R. Vicenza Virtus",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/I2.818657ec29ace24b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/it.2.json",
+          "source_sha256": "818657ec29ace24bdb83e86714d329cb330527f0ca8694086967b1c8e957aa20"
+        }
+      ]
+    },
+    {
+      "league": "IT2",
+      "native_name": "Virtus Entella",
+      "canonical": "Virtus Entella",
+      "complete_exact_fixture_confirmations": 102,
+      "observations": [
+        {
+          "season": "2019-20",
+          "canonical": "Virtus Entella",
+          "same_date_role_score_observations": 38,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2019-20/I2.6c953bdefef757bb.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2019-20/it.2.json",
+          "source_sha256": "6c953bdefef757bb702c80683d859aa8dc0a2926424f8052a5acd519294983a2"
+        },
+        {
+          "season": "2020-21",
+          "canonical": "Virtus Entella",
+          "same_date_role_score_observations": 37,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2020-21/I2.818657ec29ace24b.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/it.2.json",
+          "source_sha256": "818657ec29ace24bdb83e86714d329cb330527f0ca8694086967b1c8e957aa20"
+        },
+        {
+          "season": "2025-26",
+          "canonical": "Virtus Entella",
+          "same_date_role_score_observations": 26,
+          "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/I2.ed4bcece92bb8b09.csv",
+          "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2025-26/it.2.json",
+          "source_sha256": "ed4bcece92bb8b09aa94768bc77d3529fa29339ec70fa7867a9fbc3ca0954731"
+        }
+      ]
+    }
+  ],
+  "unresolved": [],
+  "score_disagreements": [],
+  "limitations": [
+    "Source spellings may change; aliases connect only identities supported by overlapping real fixtures.",
+    "A score disagreement is not resolved by changing raw data; preserve sources and use documented league-season precedence."
+  ]
+}

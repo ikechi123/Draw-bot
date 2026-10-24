@@ -1,0 +1,26 @@
+{
+  "source_name": "Football-Data.co.uk",
+  "source_url": "https://www.football-data.co.uk/mmz4281/1819/F2.csv",
+  "downloaded_at": "2026-10-24T14:10:53.722091+00:00",
+  "sha256": "83d90c5520088aae55eee86948acd8fb52dc33e5142c464c5364a7a4ae05b7ab",
+  "data_version": "83d90c5520088aae55eee86948acd8fb52dc33e5142c464c5364a7a4ae05b7ab",
+  "league": "FR2",
+  "competition": "France — Ligue 2",
+  "season": "2018-19",
+  "bytes": 91815,
+  "etag": "\"166a7-5a8a07f4ef582\"",
+  "last_modified": "Sun, 21 Jun 2020 23:29:27 GMT",
+  "completed_matches": 380,
+  "first_date": "2018-07-27T00:00:00+00:00",
+  "last_date": "2019-05-17T00:00:00+00:00",
+  "matches_with_full_1x2": 380,
+  "historical_odds_timestamp": null,
+  "kickoff_timezone_verified": false,
+  "data_terms": "Freely downloadable for personal research; provider retains its data terms. No paid services used.",
+  "limitations": [
+    "Date-only historical features; provider clock time is not relabelled UTC.",
+    "Unknown awarded/abandoned/neutral flags may remain in source.",
+    "Exact historical quote collection times unavailable; prices are not early-time executable evidence."
+  ],
+  "exclusions": []
+}

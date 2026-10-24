@@ -1,0 +1,41 @@
+{
+  "updated_at": "2026-10-24T14:32:40.666949+00:00",
+  "outcomes": [
+    {
+      "league": "EN2",
+      "season": "2025-26",
+      "status": "unchanged",
+      "path": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/E1.98954c319950f191.csv"
+    },
+    {
+      "league": "EN2",
+      "season": "2026-27",
+      "status": "unchanged",
+      "path": "/workspace/Draw-bot/data/raw/phase2/football-data/2026-27/E1.def7976296198087.csv"
+    },
+    {
+      "league": "FR2",
+      "season": "2025-26",
+      "status": "unchanged",
+      "path": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/F2.dcedf4dd66f3e0ac.csv"
+    },
+    {
+      "league": "FR2",
+      "season": "2026-27",
+      "status": "unchanged",
+      "path": "/workspace/Draw-bot/data/raw/phase2/football-data/2026-27/F2.48aaf2f17954c3ca.csv"
+    },
+    {
+      "league": "IT2",
+      "season": "2025-26",
+      "status": "unchanged",
+      "path": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/I2.ed4bcece92bb8b09.csv"
+    },
+    {
+      "league": "IT2",
+      "season": "2026-27",
+      "status": "unchanged",
+      "path": "/workspace/Draw-bot/data/raw/phase2/football-data/2026-27/I2.bd696fdd141fb79b.csv"
+    }
+  ]
+}

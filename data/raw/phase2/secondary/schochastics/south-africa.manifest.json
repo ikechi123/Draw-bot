@@ -1,0 +1,35 @@
+{
+  "source_name": "schochastics/football-data, by David Schoch",
+  "source_commit": "6ba5e7e8f8657b6ccdeb0e89778765423f8d5aaf",
+  "source_url": "https://raw.githubusercontent.com/schochastics/football-data/6ba5e7e8f8657b6ccdeb0e89778765423f8d5aaf/data/results/games.parquet",
+  "retrieved_at": "2026-10-24T14:11:06.184521+00:00",
+  "retrieval_method": "Pinned Git checkout; source Parquet cached privately unchanged",
+  "original_source_sha256": "a3f4ec5d922179bd15a7fba889471e71cffa4800cb5109982e956610e658db8d",
+  "original_source_bytes": 16400261,
+  "sha256": "53fd4457370979e166df813b0757874459cff137011d62478464f362cc774f00",
+  "bytes": 1161677,
+  "artifact_kind": "derived_source_slice_NOT_original_raw",
+  "extraction": {
+    "predicate": "competition == 'south-africa'",
+    "columns": "all original 17 fields",
+    "serializer": "pandas CSV UTF-8 LF, index=False",
+    "reader": "pyarrow20.0.0"
+  },
+  "competition": "ZA1",
+  "source_competition": "south-africa",
+  "source_rows": 6170,
+  "minimum_date": "2000-08-08",
+  "maximum_date": "2025-09-21",
+  "license": "Open Data Commons Attribution License 1.0",
+  "license_url": "https://opendatacommons.org/licenses/by/1-0/",
+  "attribution": "David Schoch, schochastics/football-data; DrawBot selected country-specific rows and serialized them to CSV. No endorsement implied.",
+  "season_metadata": null,
+  "training_ready": false,
+  "limitations": [
+    "Country/top-tier source label verified; exact source season and stage labels unavailable",
+    "Null or invalid goals excluded despite full_time F",
+    "No bookmaker odds or historical price timestamps",
+    "No reliable UTC kickoff zone",
+    "Historical archive only; no live fixtures and no inferred seasons"
+  ]
+}

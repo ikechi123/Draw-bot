@@ -1,0 +1,26 @@
+{
+  "source_name": "Football-Data.co.uk",
+  "source_url": "https://www.football-data.co.uk/mmz4281/2021/I2.csv",
+  "downloaded_at": "2026-10-24T14:10:52.619544+00:00",
+  "sha256": "818657ec29ace24bdb83e86714d329cb330527f0ca8694086967b1c8e957aa20",
+  "data_version": "818657ec29ace24bdb83e86714d329cb330527f0ca8694086967b1c8e957aa20",
+  "league": "IT2",
+  "competition": "Italy — Serie B",
+  "season": "2020-21",
+  "bytes": 170381,
+  "etag": "\"2998d-5c508a4506530\"",
+  "last_modified": "Fri, 18 Jun 2021 11:29:50 GMT",
+  "completed_matches": 380,
+  "first_date": "2020-09-25T00:00:00+00:00",
+  "last_date": "2021-05-10T00:00:00+00:00",
+  "matches_with_full_1x2": 379,
+  "historical_odds_timestamp": null,
+  "kickoff_timezone_verified": false,
+  "data_terms": "Freely downloadable for personal research; provider retains its data terms. No paid services used.",
+  "limitations": [
+    "Date-only historical features; provider clock time is not relabelled UTC.",
+    "Unknown awarded/abandoned/neutral flags may remain in source.",
+    "Exact historical quote collection times unavailable; prices are not early-time executable evidence."
+  ],
+  "exclusions": []
+}

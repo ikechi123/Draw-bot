@@ -1,0 +1,26 @@
+{
+  "source_name": "Football-Data.co.uk",
+  "source_url": "https://www.football-data.co.uk/mmz4281/2324/F2.csv",
+  "downloaded_at": "2026-10-24T14:10:54.391454+00:00",
+  "sha256": "1a8f4ac24e6c345b67b6837bc8ca3c853fe2d18c0aad933175286b6e219bb0a4",
+  "data_version": "1a8f4ac24e6c345b67b6837bc8ca3c853fe2d18c0aad933175286b6e219bb0a4",
+  "league": "FR2",
+  "competition": "France — Ligue 2",
+  "season": "2023-24",
+  "bytes": 167269,
+  "etag": "\"28d65-618d60292ba69\"",
+  "last_modified": "Sun, 19 May 2024 22:21:45 GMT",
+  "completed_matches": 379,
+  "first_date": "2023-08-05T00:00:00+00:00",
+  "last_date": "2024-05-17T00:00:00+00:00",
+  "matches_with_full_1x2": 379,
+  "historical_odds_timestamp": null,
+  "kickoff_timezone_verified": false,
+  "data_terms": "Freely downloadable for personal research; provider retains its data terms. No paid services used.",
+  "limitations": [
+    "Date-only historical features; provider clock time is not relabelled UTC.",
+    "Unknown awarded/abandoned/neutral flags may remain in source.",
+    "Exact historical quote collection times unavailable; prices are not early-time executable evidence."
+  ],
+  "exclusions": []
+}

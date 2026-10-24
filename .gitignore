@@ -18,3 +18,7 @@ data/processed/
 reports/matches.csv
 reports/historical_predictions.csv
 reports/evaluation-command.json
+reports/phase2/model.pkl
+reports/phase2/matches.csv
+reports/phase2/historical_predictions.csv
+reports/phase2/features.csv

@@ -1,0 +1,26 @@
+{
+  "source_name": "Football-Data.co.uk",
+  "source_url": "https://www.football-data.co.uk/mmz4281/2021/F2.csv",
+  "downloaded_at": "2026-10-24T14:10:53.980107+00:00",
+  "sha256": "41de477b2939c204d24c7475365dcbddb6602321584a801916f3b09807994f00",
+  "data_version": "41de477b2939c204d24c7475365dcbddb6602321584a801916f3b09807994f00",
+  "league": "FR2",
+  "competition": "France — Ligue 2",
+  "season": "2020-21",
+  "bytes": 170365,
+  "etag": "\"2997d-5c27a105c45d3\"",
+  "last_modified": "Sun, 16 May 2021 22:33:19 GMT",
+  "completed_matches": 380,
+  "first_date": "2020-08-22T00:00:00+00:00",
+  "last_date": "2021-05-15T00:00:00+00:00",
+  "matches_with_full_1x2": 380,
+  "historical_odds_timestamp": null,
+  "kickoff_timezone_verified": false,
+  "data_terms": "Freely downloadable for personal research; provider retains its data terms. No paid services used.",
+  "limitations": [
+    "Date-only historical features; provider clock time is not relabelled UTC.",
+    "Unknown awarded/abandoned/neutral flags may remain in source.",
+    "Exact historical quote collection times unavailable; prices are not early-time executable evidence."
+  ],
+  "exclusions": []
+}

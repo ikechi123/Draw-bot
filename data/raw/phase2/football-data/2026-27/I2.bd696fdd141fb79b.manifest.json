@@ -1,0 +1,26 @@
+{
+  "source_name": "Football-Data.co.uk",
+  "source_url": "https://www.football-data.co.uk/mmz4281/2627/I2.csv",
+  "downloaded_at": "2026-10-24T14:10:53.388158+00:00",
+  "sha256": "bd696fdd141fb79b6e3bfd1df25a84b8c9fce075ef061df7e71486ecf018add5",
+  "data_version": "bd696fdd141fb79b6e3bfd1df25a84b8c9fce075ef061df7e71486ecf018add5",
+  "league": "IT2",
+  "competition": "Italy — Serie B",
+  "season": "2026-27",
+  "bytes": 33764,
+  "etag": "\"83e4-65e41f1546524\"",
+  "last_modified": "Tue, 20 Oct 2026 09:06:14 GMT",
+  "completed_matches": 70,
+  "first_date": "2026-08-21T00:00:00+00:00",
+  "last_date": "2026-10-18T00:00:00+00:00",
+  "matches_with_full_1x2": 70,
+  "historical_odds_timestamp": null,
+  "kickoff_timezone_verified": false,
+  "data_terms": "Freely downloadable for personal research; provider retains its data terms. No paid services used.",
+  "limitations": [
+    "Date-only historical features; provider clock time is not relabelled UTC.",
+    "Unknown awarded/abandoned/neutral flags may remain in source.",
+    "Exact historical quote collection times unavailable; prices are not early-time executable evidence."
+  ],
+  "exclusions": []
+}
