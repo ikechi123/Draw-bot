@@ -13,9 +13,13 @@ if errorlevel 1 goto failed
 if errorlevel 1 goto failed
 .venv\Scripts\python.exe -m pip install --disable-pip-version-check -e . --no-deps
 if errorlevel 1 goto failed
-.venv\Scripts\python.exe -m drawbot prepare
+.venv\Scripts\python.exe -m drawbot phase2-prepare
 if errorlevel 1 goto failed
-.venv\Scripts\python.exe -m drawbot evaluate
+if exist "reports\phase2\model.pkl" (
+  .venv\Scripts\python.exe -m drawbot phase2-train
+) else (
+  .venv\Scripts\python.exe -m drawbot phase2-evaluate
+)
 if errorlevel 1 goto failed
 .venv\Scripts\python.exe -m pytest -q
 if errorlevel 1 goto failed

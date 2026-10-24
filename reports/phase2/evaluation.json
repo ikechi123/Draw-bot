@@ -1,0 +1,455 @@
+{
+  "protocol": "phase2-v1-202210-202607-protected-phase1",
+  "protocol_document": "docs/PHASE2_PROTOCOL.md",
+  "generated_at": "2026-10-24T14:30:39.245179+00:00",
+  "dataset_hash": "ce792ca65b1dd82858dacce7b05884eebb1ea3ab6068817b4a487d0e9f8f876b",
+  "selected_model": "baseline",
+  "calibration_method": "identity",
+  "model_version": "drawbot-phase2-ce792ca65b1d-baseline-identity",
+  "partitions": {
+    "training": {
+      "n": 4310,
+      "by_league": {
+        "EN2": 1950,
+        "FR2": 1156,
+        "IT2": 1204
+      },
+      "start": "2018-11-23T00:00:00+00:00",
+      "end": "2022-05-14T00:00:00+00:00"
+    },
+    "selection": {
+      "n": 1259,
+      "by_league": {
+        "EN2": 542,
+        "FR2": 361,
+        "IT2": 356
+      },
+      "start": "2022-07-30T00:00:00+00:00",
+      "end": "2023-06-02T00:00:00+00:00"
+    },
+    "calibration_fit": {
+      "n": 637,
+      "by_league": {
+        "EN2": 286,
+        "FR2": 180,
+        "IT2": 171
+      },
+      "start": "2023-08-05T00:00:00+00:00",
+      "end": "2023-12-29T00:00:00+00:00"
+    },
+    "calibration_decision": {
+      "n": 631,
+      "by_league": {
+        "EN2": 252,
+        "FR2": 189,
+        "IT2": 190
+      },
+      "start": "2024-01-01T00:00:00+00:00",
+      "end": "2024-05-17T00:00:00+00:00"
+    },
+    "test": {
+      "n": 1212,
+      "by_league": {
+        "EN2": 547,
+        "FR2": 290,
+        "IT2": 375
+      },
+      "start": "2025-08-08T00:00:00+00:00",
+      "end": "2026-05-09T00:00:00+00:00"
+    },
+    "coefficient_refit": {
+      "n": 5569,
+      "by_league": {
+        "EN2": 2492,
+        "FR2": 1517,
+        "IT2": 1560
+      },
+      "start": "2018-11-23T00:00:00+00:00",
+      "end": "2023-06-02T00:00:00+00:00"
+    },
+    "test_n": 1212
+  },
+  "selection_rule": "Baseline retained unless selection Brier improvement >=0.001 and paired date bootstrap95% upper difference<0",
+  "selection_candidates": {
+    "baseline": {
+      "n": 1259,
+      "draws": 355,
+      "brier": 0.20221046759302302,
+      "log_loss": 0.5941900896157373,
+      "mean_probability": 0.28864496336511514,
+      "draw_rate": 0.2819698173153296
+    },
+    "poisson": {
+      "n": 1259,
+      "draws": 355,
+      "brier": 0.20251532901644126,
+      "log_loss": 0.5949315525300328,
+      "mean_probability": 0.2711669647010253,
+      "draw_rate": 0.2819698173153296
+    },
+    "dixon_coles": {
+      "n": 1259,
+      "draws": 355,
+      "brier": 0.20240569324737023,
+      "log_loss": 0.5946362551574861,
+      "mean_probability": 0.2838073715701687,
+      "draw_rate": 0.2819698173153296
+    },
+    "pooled_logistic": {
+      "n": 1259,
+      "draws": 355,
+      "brier": 0.20121938324138733,
+      "log_loss": 0.5917257654434084,
+      "mean_probability": 0.2929729629848886,
+      "draw_rate": 0.2819698173153296
+    },
+    "interaction_logistic": {
+      "n": 1259,
+      "draws": 355,
+      "brier": 0.20128404799072785,
+      "log_loss": 0.5918886383283721,
+      "mean_probability": 0.29360314833355544,
+      "draw_rate": 0.2819698173153296
+    }
+  },
+  "selection_vs_baseline": {
+    "poisson": {
+      "n": 1259,
+      "mean_difference": 0.0003048614234182473,
+      "date_blocks": 170,
+      "interval_95": [
+        -0.0011856606604488773,
+        0.0018170453647498304
+      ],
+      "method": "Paired UTC-date block bootstrap, 200 resamples, seed 1729; sampling variability only"
+    },
+    "dixon_coles": {
+      "n": 1259,
+      "mean_difference": 0.00019522565434719155,
+      "date_blocks": 170,
+      "interval_95": [
+        -0.0012158969220417586,
+        0.0015260441538697855
+      ],
+      "method": "Paired UTC-date block bootstrap, 200 resamples, seed 1729; sampling variability only"
+    },
+    "pooled_logistic": {
+      "n": 1259,
+      "mean_difference": -0.0009910843516356825,
+      "date_blocks": 170,
+      "interval_95": [
+        -0.002785120770070689,
+        0.0007046390097647581
+      ],
+      "method": "Paired UTC-date block bootstrap, 200 resamples, seed 1729; sampling variability only"
+    },
+    "interaction_logistic": {
+      "n": 1259,
+      "mean_difference": -0.0009264196022951486,
+      "date_blocks": 170,
+      "interval_95": [
+        -0.002603593883163781,
+        0.0008115599431365512
+      ],
+      "method": "Paired UTC-date block bootstrap, 200 resamples, seed 1729; sampling variability only"
+    }
+  },
+  "selection_by_league": {
+    "EN2": {
+      "n": 542,
+      "draws": 144,
+      "brier": 0.19516559671694628,
+      "log_loss": 0.5790964644219083,
+      "mean_probability": 0.2671345594274046,
+      "draw_rate": 0.2656826568265683
+    },
+    "FR2": {
+      "n": 361,
+      "draws": 95,
+      "brier": 0.1952311357815647,
+      "log_loss": 0.5795708692305694,
+      "mean_probability": 0.29868267239602325,
+      "draw_rate": 0.2631578947368421
+    },
+    "IT2": {
+      "n": 356,
+      "draws": 116,
+      "brier": 0.22001344174687143,
+      "log_loss": 0.631994256509279,
+      "mean_probability": 0.31121526104511876,
+      "draw_rate": 0.3258426966292135
+    }
+  },
+  "calibration_by_league": {
+    "EN2": {
+      "n": 252,
+      "draws": 58,
+      "brier": 0.17833417685937905,
+      "log_loss": 0.5425108452444909,
+      "mean_probability": 0.2633158460557083,
+      "draw_rate": 0.23015873015873015
+    },
+    "FR2": {
+      "n": 189,
+      "draws": 52,
+      "brier": 0.1999074882956395,
+      "log_loss": 0.58944681121514,
+      "mean_probability": 0.29484255974920354,
+      "draw_rate": 0.2751322751322751
+    },
+    "IT2": {
+      "n": 190,
+      "draws": 63,
+      "brier": 0.2220680603942295,
+      "log_loss": 0.6362915026872843,
+      "mean_probability": 0.3128414399853082,
+      "draw_rate": 0.33157894736842103
+    }
+  },
+  "calibration_decision": {
+    "identity": {
+      "n": 631,
+      "draws": 173,
+      "brier": 0.19796459481987796,
+      "log_loss": 0.5848075528238623,
+      "mean_probability": 0.2876714906431798,
+      "draw_rate": 0.27416798732171155
+    },
+    "sigmoid": {
+      "n": 631,
+      "draws": 173,
+      "brier": 0.19789705872645727,
+      "log_loss": 0.5846076862779664,
+      "mean_probability": 0.2785339124180773,
+      "draw_rate": 0.27416798732171155
+    },
+    "comparison": {
+      "n": 631,
+      "mean_difference": -6.753609342068827e-05,
+      "date_blocks": 82,
+      "interval_95": [
+        -0.0007599270993641448,
+        0.0005895425991453449
+      ],
+      "method": "Paired UTC-date block bootstrap, 200 resamples, seed 1729; sampling variability only"
+    },
+    "retained": "identity",
+    "sigmoid_fitted": true,
+    "reason": "Insufficient separate validation evidence for a calibration change"
+  },
+  "calibrator_fit_n": 637,
+  "final_test": {
+    "n": 1212,
+    "draws": 351,
+    "brier": 0.2054073684420128,
+    "log_loss": 0.6009973453030477,
+    "mean_probability": 0.28695015152596626,
+    "draw_rate": 0.2896039603960396
+  },
+  "final_test_uncalibrated": {
+    "n": 1212,
+    "draws": 351,
+    "brier": 0.2054073684420128,
+    "log_loss": 0.6009973453030477,
+    "mean_probability": 0.28695015152596626,
+    "draw_rate": 0.2896039603960396
+  },
+  "final_test_candidates": {
+    "baseline": {
+      "n": 1212,
+      "draws": 351,
+      "brier": 0.2054073684420128,
+      "log_loss": 0.6009973453030477,
+      "mean_probability": 0.28695015152596626,
+      "draw_rate": 0.2896039603960396
+    },
+    "poisson": {
+      "n": 1212,
+      "draws": 351,
+      "brier": 0.2061873828742998,
+      "log_loss": 0.6029549426522038,
+      "mean_probability": 0.26239042076941765,
+      "draw_rate": 0.2896039603960396
+    },
+    "dixon_coles": {
+      "n": 1212,
+      "draws": 351,
+      "brier": 0.20567028042771268,
+      "log_loss": 0.6016303736705636,
+      "mean_probability": 0.2747257160553574,
+      "draw_rate": 0.2896039603960396
+    },
+    "pooled_logistic": {
+      "n": 1212,
+      "draws": 351,
+      "brier": 0.20569221641263805,
+      "log_loss": 0.6016984744812617,
+      "mean_probability": 0.3027270053816283,
+      "draw_rate": 0.2896039603960396
+    },
+    "interaction_logistic": {
+      "n": 1212,
+      "draws": 351,
+      "brier": 0.20517308336400136,
+      "log_loss": 0.6007094033348883,
+      "mean_probability": 0.30027420027270596,
+      "draw_rate": 0.2896039603960396
+    }
+  },
+  "final_test_by_league": {
+    "EN2": {
+      "n": 547,
+      "draws": 145,
+      "brier": 0.19486430541502106,
+      "log_loss": 0.5784359135993403,
+      "mean_probability": 0.2651083570782426,
+      "draw_rate": 0.26508226691042047
+    },
+    "FR2": {
+      "n": 290,
+      "draws": 89,
+      "brier": 0.21319766492155648,
+      "log_loss": 0.6177710760188208,
+      "mean_probability": 0.28710671410056343,
+      "draw_rate": 0.30689655172413793
+    },
+    "IT2": {
+      "n": 375,
+      "draws": 117,
+      "brier": 0.2147616870998709,
+      "log_loss": 0.620935268594658,
+      "mean_probability": 0.31868897396935725,
+      "draw_rate": 0.312
+    }
+  },
+  "final_test_by_season": {
+    "2025-26": {
+      "n": 1212,
+      "draws": 351,
+      "brier": 0.2054073684420128,
+      "log_loss": 0.6009973453030477,
+      "mean_probability": 0.28695015152596626,
+      "draw_rate": 0.2896039603960396
+    }
+  },
+  "final_test_by_month": {
+    "2025-08": {
+      "n": 86,
+      "draws": 31,
+      "brier": 0.23352803993821156,
+      "log_loss": 0.6605321440553413,
+      "mean_probability": 0.282246048280267,
+      "draw_rate": 0.36046511627906974
+    },
+    "2025-09": {
+      "n": 108,
+      "draws": 38,
+      "brier": 0.23329170617668715,
+      "log_loss": 0.6613549262114196,
+      "mean_probability": 0.2884249131684908,
+      "draw_rate": 0.35185185185185186
+    },
+    "2025-10": {
+      "n": 136,
+      "draws": 37,
+      "brier": 0.1956855311614626,
+      "log_loss": 0.5795100996653919,
+      "mean_probability": 0.2895419397650355,
+      "draw_rate": 0.27205882352941174
+    },
+    "2025-11": {
+      "n": 133,
+      "draws": 32,
+      "brier": 0.18487926337560878,
+      "log_loss": 0.5571054076787321,
+      "mean_probability": 0.28561973513931427,
+      "draw_rate": 0.24060150375939848
+    },
+    "2025-12": {
+      "n": 130,
+      "draws": 39,
+      "brier": 0.21032905911627,
+      "log_loss": 0.611707218561442,
+      "mean_probability": 0.2850226874430173,
+      "draw_rate": 0.3
+    },
+    "2026-01": {
+      "n": 143,
+      "draws": 32,
+      "brier": 0.17757087537244676,
+      "log_loss": 0.5414408763464328,
+      "mean_probability": 0.28453586837155265,
+      "draw_rate": 0.22377622377622378
+    },
+    "2026-02": {
+      "n": 146,
+      "draws": 43,
+      "brier": 0.2070029344408958,
+      "log_loss": 0.604147624897511,
+      "mean_probability": 0.2877034841519977,
+      "draw_rate": 0.2945205479452055
+    },
+    "2026-03": {
+      "n": 130,
+      "draws": 35,
+      "brier": 0.19636812842450543,
+      "log_loss": 0.5815398451107485,
+      "mean_probability": 0.290586815075336,
+      "draw_rate": 0.2692307692307692
+    },
+    "2026-04": {
+      "n": 150,
+      "draws": 55,
+      "brier": 0.24010153775546111,
+      "log_loss": 0.6758141384208456,
+      "mean_probability": 0.28494633887989135,
+      "draw_rate": 0.36666666666666664
+    },
+    "2026-05": {
+      "n": 50,
+      "draws": 9,
+      "brier": 0.15943423865571094,
+      "log_loss": 0.5028491143769694,
+      "mean_probability": 0.2946176054180835,
+      "draw_rate": 0.18
+    }
+  },
+  "uncertainty": {
+    "method": "UTC-date block bootstrap; 200 resamples; seed 1729; no individual-match confidence claim",
+    "brier_95": [
+      0.19607685850972034,
+      0.21872821975761544
+    ],
+    "log_loss_95": [
+      0.5810158735398497,
+      0.6295829393835692
+    ]
+  },
+  "selected_test_vs_baseline": {
+    "n": 1212,
+    "mean_difference": 0.0,
+    "date_blocks": 161,
+    "interval_95": [
+      0.0,
+      0.0
+    ],
+    "method": "Paired UTC-date block bootstrap, 200 resamples, seed 1729; sampling variability only"
+  },
+  "cold_start_excluded": 1173,
+  "phase1_protection": {
+    "start": "2024-07-01",
+    "end_exclusive": "2025-07-01",
+    "rows_excluded_from_fit_choice_calibration": 1566,
+    "policy": "Old final outcomes may update causal count/Elo/form states for later dates; never fit likelihood/classifier/calibrator labels or selection scores"
+  },
+  "limitations": [
+    "New test is not pristine prospective history: some source records previously entered Phase 1 deployment fitting.",
+    "Source date-only cutoffs cannot reconstruct unknown intraday quote/kickoff timestamps.",
+    "Classifier and calibration coefficients frozen before decision/test; no post-test refit or search.",
+    "Goal models refit monthly using only earlier dates and excluding the prior protected test; no same-day outcomes.",
+    "Unknown injuries/lineups/xG/incentives/weather are not invented; missing leagues remain pending.",
+    "Date-block intervals omit some cross-date dependence, parameter uncertainty and source uncertainty.",
+    "Calibration is retained only with separate validation support, not guaranteed per league.",
+    "No BET status or established betting edge; bookmaker prices do not enter these models."
+  ]
+}

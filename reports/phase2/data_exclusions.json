@@ -1,0 +1,65 @@
+[
+  {
+    "source_file": "/workspace/Draw-bot/data/raw/phase2/football-data/2025-26/F2.dcedf4dd66f3e0ac.csv",
+    "row": 137,
+    "date": "05/12/2025",
+    "home": "Bastia",
+    "away": "Red Star",
+    "reason": "No completed full-time result"
+  },
+  {
+    "match_id": "aafe5cd3617b9039377369ec",
+    "league": "EN2",
+    "season": "2018-19",
+    "date": "2019-04-27",
+    "home": "Bolton Wanderers",
+    "away": "Brentford FC",
+    "reason": "Known awarded result excluded from played regulation-time modelling",
+    "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/en.2.json",
+    "source_status": "awarded"
+  },
+  {
+    "match_id": "f66d2f543b74ee0e2a9584fd",
+    "league": "IT2",
+    "season": "2018-19",
+    "date": "2018-09-01",
+    "home": "Cosenza Calcio",
+    "away": "Hellas Verona",
+    "reason": "Known awarded result excluded from played regulation-time modelling",
+    "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2018-19/it.2.json",
+    "source_status": "awarded"
+  },
+  {
+    "match_id": "44710026d9eecb8c5cea16f1",
+    "league": "FR2",
+    "season": "2020-21",
+    "date": "2020-12-22",
+    "home": "Chamois Niortais",
+    "away": "Valenciennes FC",
+    "reason": "Known awarded result excluded from played regulation-time modelling",
+    "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/fr.2.json",
+    "source_status": "awarded"
+  },
+  {
+    "match_id": "8d07836250711cdc12e21ad0",
+    "league": "IT2",
+    "season": "2020-21",
+    "date": "2020-10-31",
+    "home": "US Salernitana 1919",
+    "away": "AC Reggiana 1919",
+    "reason": "Known awarded result excluded from played regulation-time modelling",
+    "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2020-21/it.2.json",
+    "source_status": "awarded"
+  },
+  {
+    "match_id": "9d162d24e8d74fe34f9d62b2",
+    "league": "IT2",
+    "season": "2024-25",
+    "date": "2024-08-27",
+    "home": "AS Cittadella",
+    "away": "Pisa SC",
+    "reason": "Known awarded result excluded from played regulation-time modelling",
+    "reference_file": "/workspace/Draw-bot/data/raw/openfootball/2024-25/it.2.json",
+    "source_status": "awarded"
+  }
+]

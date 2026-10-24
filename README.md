@@ -1,8 +1,29 @@
 # DrawBot
 
+Phase 2 verification: **259 tests passed**; see [commands and results](docs/PHASE2_VERIFICATION.md).
+
 A small, independent Python application for researching the probability of a football match being a draw after 90 minutes plus stoppage time. It includes historical data validation, chronological model comparisons, separate probability/value rankings, a private prediction ledger and a local browser dashboard. All dependencies and retained data sources are free.
 
 **Current result:** the league draw-rate baseline was retained. More complicated models did not justify replacing it on validation. No betting advantage or profitability has been established. Forecasts are `RESEARCH` or `PASS`; there is no `BET` status or automatic betting.
+
+## Phase 2 development
+
+The Phase 2 view now contains **10,815 season-verified matches**, including **10,486** primary-league results through **18–20 October 2026** and **329** partial Serie C Group A results. Another **18,081** dated results for Iran, South Africa and Kenya are archived but excluded from training until season/stage metadata is verified. Both Argentine competitions remain pending. Original Phase 1 datasets, reports, model artifacts and private prediction history are preserved.
+
+The new model comparison retained the league baseline: the match-specific candidates did not pass the predefined validation gate. The separate 2025–26 test contains **1,212** fixtures, Brier **0.205407**, log loss **0.600997**. Sigmoid calibration was tested on separate periods and was not retained. No betting edge is established; statuses remain `RESEARCH`/`PASS`.
+
+After activating the existing environment, use:
+
+```bat
+python -m drawbot phase2-prepare
+python -m drawbot phase2-evaluate
+python -m drawbot fixtures --refresh
+python -m drawbot serve
+```
+
+Run `phase2-evaluate` once when its artifact is absent. For later data refreshes use `python -m drawbot update --retrain` or `python -m drawbot phase2-train`, without reopening selection. The dashboard adds **Scheduled fixtures**. The downloaded feed's kickoff timezone is not documented, so automatic schedule entries remain PASS until timing is confirmed; verified timezone-aware fixture CSVs remain supported with `python -m drawbot predict --phase2 fixtures.csv`. Downloaded prices are not treated as fresh timestamped quotes.
+
+See [Phase 2 usage, coverage and measured results](docs/PHASE2.md), its [predeclared protocol](docs/PHASE2_PROTOCOL.md), and [Phase 2 outputs](reports/phase2/RESEARCH.md). The historical Phase 1 snapshot and results below are retained for reproducibility.
 
 ## Start on Windows
 
@@ -11,11 +32,11 @@ A small, independent Python application for researching the probability of a foo
 3. Double-click **`install.bat`** once. It installs dependencies, validates the included historical archives, rebuilds the model and runs the tests. Keep the window open if it reports an error.
 4. Double-click **`start.bat`**. The dashboard opens in your browser; keep its console window running. If the browser opens before the server is ready, refresh it.
 
-The dashboard is private to this computer at `http://127.0.0.1:8765`. Close its console or press Ctrl+C to stop it. It requires no account, paid API, Docker or database server. Windows batch scripts are provided, but execution was verified in Linux rather than Windows. The package requires Python 3.11 or newer; the pinned beginner setup uses 3.12.
+The dashboard is private to this computer at `http://127.0.0.1:8765`. Close its console or press Ctrl+C to stop it. It requires no account, paid API, Docker or database server. The user confirmed Phase 1 installation, dashboard startup and all 166 original tests on Windows. Phase 2 checks were performed in Linux; its updated scripts still need native Windows confirmation. The package requires Python 3.11 or newer; the pinned beginner setup uses 3.12.
 
 On Linux/macOS, run `bash setup.sh`, then `.venv/bin/python -m drawbot serve`.
 
-## What the included data supports
+## Preserved Phase 1 data snapshot
 
 The preserved research snapshot contains **7,595 accepted regular-season matches**. Original raw files and acquisition manifests are retained; processed tables are reproducible.
 
@@ -77,7 +98,7 @@ python -m drawbot history
 python -m drawbot performance
 ```
 
-`update` checks the public result archives, preserves verified cached data on failed or invalid refreshes, and settles saved fixtures when matching completed results are available. `--retrain` refreshes the previously selected deployment model without reopening model selection or the final test. Source gaps and refresh errors are recorded. No current fixture feed or bookmaker feed is configured; automatic refresh is off by default; starting the dashboard alone does not refresh external data. For optional automatic result/model refresh while the dashboard is running, use `python -m drawbot serve --refresh-hours 6` instead of `start.bat`. This checks immediately and then every six hours, records failures, and stops when the process stops. A powered-off computer performs no updates.
+`update` checks the public result archives, preserves verified cached data on failed or invalid refreshes, and settles saved fixtures when matching completed results are available. `--retrain` now refreshes the separate Phase 2 history references without retuning frozen coefficients, reopening model selection or replacing the Phase 1 artifact. Source gaps and refresh errors are recorded. Phase 2 adds a cached fixture feed with explicit timing warnings; no fresh bookmaker feed is configured, and automatic refresh is off by default; starting the dashboard alone does not refresh external data. For optional automatic result/model refresh while the dashboard is running, use `python -m drawbot serve --refresh-hours 6` instead of `start.bat`. This checks immediately and then every six hours, records failures, and stops when the process stops. A powered-off computer performs no updates.
 
 To record a confirmed regulation-time result, substitute a saved fixture ID and its real scores:
 
@@ -87,7 +108,7 @@ python -m drawbot result FIXTURE_ID --home-goals HOME_SCORE --away-goals AWAY_SC
 
 Use `python -m drawbot result FIXTURE_ID --void` for a void. Results are recorded separately from forecasts; revisions are retained. Performance counts each fixture once and excludes VOID records from settled hit rate and hypothetical yield. Returns are paper research returns, not actual recorded bets.
 
-To reproduce the preserved historical workflow:
+To reproduce the preserved Phase 1 workflow explicitly (the Phase 2 commands above preserve these existing outputs):
 
 ```bat
 python -m drawbot prepare
@@ -95,9 +116,9 @@ python -m drawbot evaluate
 python -m pytest -q
 ```
 
-`evaluate` uses the [predeclared protocol](docs/EVALUATION_PROTOCOL.md). Reruns reproduce that protocol; do not tune models repeatedly against its final test. Use `python -m drawbot train` for a deployment refit after data changes. `acquire` fills absent historical caches from the pinned source revision; `acquire --refresh` checks the current public source. Historical-data acquisition is not required for the first installation because verified archives are included.
+`evaluate` uses the [predeclared protocol](docs/EVALUATION_PROTOCOL.md). Reruns reproduce that protocol; do not tune models repeatedly against its final test. Use `python -m drawbot phase2-train` for a Phase 2 history refresh after data changes; `train` prefers the Phase 2 artifact when present. `acquire` fills absent historical caches from the pinned source revision; `acquire --refresh` checks the current public source. Historical-data acquisition is not required for the first installation because verified archives are included.
 
-## Measured research result
+## Preserved Phase 1 research result
 
 Training contains 1,720 eligible fixtures before July 2020; validation contains 1,812 fixtures from July 2020 to July 2022. The July 2024–June 2025 final test contains **1,168 eligible fixtures**, including 336 draws. It was not used for model selection. Some source history was previously inspected in Sportbot, so this is not a pristine prospective assessment.
 

@@ -1,0 +1,10 @@
+{
+  "protocol_document": "docs/PHASE2_PROTOCOL.md",
+  "protocol_sha256": "0723ceee033d17400eaf15774c4dc85905c08befd897b9993a7d5f8fe709b0f2",
+  "dataset_hash": "ce792ca65b1dd82858dacce7b05884eebb1ea3ab6068817b4a487d0e9f8f876b",
+  "primary_index_snapshot": "primary_index_snapshot.json",
+  "primary_index_sha256": "75967103c4a6a6b4318aa23e952fdd95ab2edcb444735a55221b96a92a7e1b50",
+  "aliases_sha256": "0e1f5876594e7e7af9cd7ca7d45cb86044dff70778144d5b8109e320917f13b8",
+  "phase1_reference": "data/phase1_fingerprints.json",
+  "note": "Raw versions immutable. Index snapshot identifies exact league-season source files; later updates do not replace this research snapshot."
+}

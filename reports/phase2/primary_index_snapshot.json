@@ -1,0 +1,195 @@
+{
+  "format": 1,
+  "updated_at": "2026-10-24T14:17:25.115540+00:00",
+  "entries": {
+    "EN2/2018-19": {
+      "league": "EN2",
+      "season": "2018-19",
+      "file": "2018-19/E1.112eedf787e26e00.csv",
+      "manifest": "2018-19/E1.112eedf787e26e00.manifest.json",
+      "sha256": "112eedf787e26e00aac1442ef86e7fee5d4a43f86552ff2dac31ceb95a849487"
+    },
+    "EN2/2019-20": {
+      "league": "EN2",
+      "season": "2019-20",
+      "file": "2019-20/E1.f31450c623c0b74b.csv",
+      "manifest": "2019-20/E1.f31450c623c0b74b.manifest.json",
+      "sha256": "f31450c623c0b74b89692584a85924cc652d33ec89757acf4b2dda5e26261d57"
+    },
+    "EN2/2020-21": {
+      "league": "EN2",
+      "season": "2020-21",
+      "file": "2020-21/E1.cf93295e310c60e5.csv",
+      "manifest": "2020-21/E1.cf93295e310c60e5.manifest.json",
+      "sha256": "cf93295e310c60e5b97ae7466d772f8ec6a908ad401e38fceb7e8617369d5073"
+    },
+    "EN2/2021-22": {
+      "league": "EN2",
+      "season": "2021-22",
+      "file": "2021-22/E1.a181451be4801b9f.csv",
+      "manifest": "2021-22/E1.a181451be4801b9f.manifest.json",
+      "sha256": "a181451be4801b9f838daf5f6aaf21e9f09d36042be9e6c15388e71001e772ea"
+    },
+    "EN2/2022-23": {
+      "league": "EN2",
+      "season": "2022-23",
+      "file": "2022-23/E1.cd38ab0586ea8cb4.csv",
+      "manifest": "2022-23/E1.cd38ab0586ea8cb4.manifest.json",
+      "sha256": "cd38ab0586ea8cb4d573c363ff70749117f116da5b2741e5b0ea37da05860b1b"
+    },
+    "EN2/2023-24": {
+      "league": "EN2",
+      "season": "2023-24",
+      "file": "2023-24/E1.5737f6cc95c95092.csv",
+      "manifest": "2023-24/E1.5737f6cc95c95092.manifest.json",
+      "sha256": "5737f6cc95c95092b28317f41d3123e2fb09345434efc1c84bbdf15830849ab3"
+    },
+    "EN2/2024-25": {
+      "league": "EN2",
+      "season": "2024-25",
+      "file": "2024-25/E1.f34c340446c91637.csv",
+      "manifest": "2024-25/E1.f34c340446c91637.manifest.json",
+      "sha256": "f34c340446c916374be66bdc2fb25b87ee7f2662712ca009653d03ac705535f9"
+    },
+    "EN2/2025-26": {
+      "league": "EN2",
+      "season": "2025-26",
+      "file": "2025-26/E1.98954c319950f191.csv",
+      "manifest": "2025-26/E1.98954c319950f191.manifest.json",
+      "sha256": "98954c319950f19158624b17a154ef1c56eb7b8d169ef317f28f06d11d0b9a74"
+    },
+    "EN2/2026-27": {
+      "league": "EN2",
+      "season": "2026-27",
+      "file": "2026-27/E1.def7976296198087.csv",
+      "manifest": "2026-27/E1.def7976296198087.manifest.json",
+      "sha256": "def79762961980873aa4cd9bc867bcf548d5c82cae5dff7143e9ad368796489f"
+    },
+    "FR2/2018-19": {
+      "league": "FR2",
+      "season": "2018-19",
+      "file": "2018-19/F2.83d90c5520088aae.csv",
+      "manifest": "2018-19/F2.83d90c5520088aae.manifest.json",
+      "sha256": "83d90c5520088aae55eee86948acd8fb52dc33e5142c464c5364a7a4ae05b7ab"
+    },
+    "FR2/2019-20": {
+      "league": "FR2",
+      "season": "2019-20",
+      "file": "2019-20/F2.4bd1d80273c3d488.csv",
+      "manifest": "2019-20/F2.4bd1d80273c3d488.manifest.json",
+      "sha256": "4bd1d80273c3d488281c390cf82ac7fc9a315a6e9b67e970d6bd5003ac9d60c1"
+    },
+    "FR2/2020-21": {
+      "league": "FR2",
+      "season": "2020-21",
+      "file": "2020-21/F2.41de477b2939c204.csv",
+      "manifest": "2020-21/F2.41de477b2939c204.manifest.json",
+      "sha256": "41de477b2939c204d24c7475365dcbddb6602321584a801916f3b09807994f00"
+    },
+    "FR2/2021-22": {
+      "league": "FR2",
+      "season": "2021-22",
+      "file": "2021-22/F2.bc8bdef7a2c73f97.csv",
+      "manifest": "2021-22/F2.bc8bdef7a2c73f97.manifest.json",
+      "sha256": "bc8bdef7a2c73f97e78726bd7a550c851a02b9848f4825230bbec803ab77b41b"
+    },
+    "FR2/2022-23": {
+      "league": "FR2",
+      "season": "2022-23",
+      "file": "2022-23/F2.14915d41e6e31375.csv",
+      "manifest": "2022-23/F2.14915d41e6e31375.manifest.json",
+      "sha256": "14915d41e6e31375f4ea082eb1be888d209b91166e277a157acf15d5d1b29d19"
+    },
+    "FR2/2023-24": {
+      "league": "FR2",
+      "season": "2023-24",
+      "file": "2023-24/F2.1a8f4ac24e6c345b.csv",
+      "manifest": "2023-24/F2.1a8f4ac24e6c345b.manifest.json",
+      "sha256": "1a8f4ac24e6c345b67b6837bc8ca3c853fe2d18c0aad933175286b6e219bb0a4"
+    },
+    "FR2/2024-25": {
+      "league": "FR2",
+      "season": "2024-25",
+      "file": "2024-25/F2.0cb8c06cb611e63c.csv",
+      "manifest": "2024-25/F2.0cb8c06cb611e63c.manifest.json",
+      "sha256": "0cb8c06cb611e63cd3f393c2a61e4e224efc8bac3d7f6f5532e498e0cb5a3f37"
+    },
+    "FR2/2025-26": {
+      "league": "FR2",
+      "season": "2025-26",
+      "file": "2025-26/F2.dcedf4dd66f3e0ac.csv",
+      "manifest": "2025-26/F2.dcedf4dd66f3e0ac.manifest.json",
+      "sha256": "dcedf4dd66f3e0ac8efb8ccd2e5489882068e5630c041702b15c1d0fe70c6017"
+    },
+    "FR2/2026-27": {
+      "league": "FR2",
+      "season": "2026-27",
+      "file": "2026-27/F2.48aaf2f17954c3ca.csv",
+      "manifest": "2026-27/F2.48aaf2f17954c3ca.manifest.json",
+      "sha256": "48aaf2f17954c3ca4d40a2034266abf8d7d4cd1e1c8c8b47e2a7463edb38ea60"
+    },
+    "IT2/2018-19": {
+      "league": "IT2",
+      "season": "2018-19",
+      "file": "2018-19/I2.0771dc9ccac8b1e3.csv",
+      "manifest": "2018-19/I2.0771dc9ccac8b1e3.manifest.json",
+      "sha256": "0771dc9ccac8b1e36e6430aeba4e6bddb960eae14b6e196191998ab2fdaa3a82"
+    },
+    "IT2/2019-20": {
+      "league": "IT2",
+      "season": "2019-20",
+      "file": "2019-20/I2.6c953bdefef757bb.csv",
+      "manifest": "2019-20/I2.6c953bdefef757bb.manifest.json",
+      "sha256": "6c953bdefef757bb702c80683d859aa8dc0a2926424f8052a5acd519294983a2"
+    },
+    "IT2/2020-21": {
+      "league": "IT2",
+      "season": "2020-21",
+      "file": "2020-21/I2.818657ec29ace24b.csv",
+      "manifest": "2020-21/I2.818657ec29ace24b.manifest.json",
+      "sha256": "818657ec29ace24bdb83e86714d329cb330527f0ca8694086967b1c8e957aa20"
+    },
+    "IT2/2021-22": {
+      "league": "IT2",
+      "season": "2021-22",
+      "file": "2021-22/I2.ec660d62521407d2.csv",
+      "manifest": "2021-22/I2.ec660d62521407d2.manifest.json",
+      "sha256": "ec660d62521407d28954db8a136d59a2fd54a036e082b0d82341df6bbb7189ac"
+    },
+    "IT2/2022-23": {
+      "league": "IT2",
+      "season": "2022-23",
+      "file": "2022-23/I2.00a504d72d16705e.csv",
+      "manifest": "2022-23/I2.00a504d72d16705e.manifest.json",
+      "sha256": "00a504d72d16705e8e22e0647138ff185119d1cf0ca12be20ee6e1220857ef70"
+    },
+    "IT2/2023-24": {
+      "league": "IT2",
+      "season": "2023-24",
+      "file": "2023-24/I2.b51d65f34c5a7949.csv",
+      "manifest": "2023-24/I2.b51d65f34c5a7949.manifest.json",
+      "sha256": "b51d65f34c5a7949af3ec030f2fa587f8145ced9bffa1e64291a228f1bdad80b"
+    },
+    "IT2/2024-25": {
+      "league": "IT2",
+      "season": "2024-25",
+      "file": "2024-25/I2.ec5aa4ff25da520a.csv",
+      "manifest": "2024-25/I2.ec5aa4ff25da520a.manifest.json",
+      "sha256": "ec5aa4ff25da520a1c03a4f6cf7bc87d318acd25b22270fa9e0080d95ac81b7d"
+    },
+    "IT2/2025-26": {
+      "league": "IT2",
+      "season": "2025-26",
+      "file": "2025-26/I2.ed4bcece92bb8b09.csv",
+      "manifest": "2025-26/I2.ed4bcece92bb8b09.manifest.json",
+      "sha256": "ed4bcece92bb8b09aa94768bc77d3529fa29339ec70fa7867a9fbc3ca0954731"
+    },
+    "IT2/2026-27": {
+      "league": "IT2",
+      "season": "2026-27",
+      "file": "2026-27/I2.bd696fdd141fb79b.csv",
+      "manifest": "2026-27/I2.bd696fdd141fb79b.manifest.json",
+      "sha256": "bd696fdd141fb79b6e3bfd1df25a84b8c9fce075ef061df7e71486ecf018add5"
+    }
+  }
+}

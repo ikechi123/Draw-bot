@@ -11,9 +11,14 @@ import matplotlib.pyplot as plt
 import pandas as pd
 
 ROOT=Path(__file__).resolve().parents[1]
-report=json.loads((ROOT/'reports/evaluation.json').read_text())
-all_bands=pd.read_csv(ROOT/'reports/calibration.csv')
-league_bands=pd.read_csv(ROOT/'reports/calibration_by_league.csv')
+import argparse
+parser=argparse.ArgumentParser()
+parser.add_argument('--phase2',action='store_true',help='Export the separate Phase 2 reliability report')
+args=parser.parse_args()
+REPORT=ROOT/'reports/phase2' if args.phase2 else ROOT/'reports'
+report=json.loads((REPORT/'evaluation.json').read_text())
+all_bands=pd.read_csv(REPORT/'calibration.csv')
+league_bands=pd.read_csv(REPORT/'calibration_by_league.csv')
 plt.rcParams.update({'font.family':'DejaVu Sans','font.size':10,'svg.hashsalt':'drawbot-reliability-v1'})
 fig,axes=plt.subplots(2,2,figsize=(9,8),sharex=True,sharey=True)
 for axis,(code,title) in zip(axes.flat,[('ALL','All leagues'),('EN2','Championship'),('FR2','Ligue 2'),('IT2','Serie B')]):
@@ -27,9 +32,9 @@ for axis,(code,title) in zip(axes.flat,[('ALL','All leagues'),('EN2','Championsh
     axis.grid(alpha=.18)
 for axis in axes[-1]:axis.set_xlabel('Mean predicted draw probability')
 for axis in axes[:,0]:axis.set_ylabel('Observed draw frequency')
-fig.suptitle('DrawBot final test 2024–25: empirical reliability',fontsize=14,y=.98)
+fig.suptitle('DrawBot Phase 2 test 2025–26: empirical reliability' if args.phase2 else 'DrawBot final test 2024–25: empirical reliability',fontsize=14,y=.98)
 fig.text(.5,.02,'Selected league baseline. No post-hoc calibration. Intervals describe bin-level sampling uncertainty.',ha='center',fontsize=9)
 fig.tight_layout(rect=(0,.045,1,.95))
-fig.savefig(ROOT/'reports/reliability.svg',metadata={'Date':None,'Description':'Dataset '+report['dataset_hash']+'; source calibration.csv/calibration_by_league.csv; fixed v1 final test.'})
+fig.savefig(REPORT/'reliability.svg',metadata={'Date':None,'Description':'Dataset '+report['dataset_hash']+'; source calibration.csv/calibration_by_league.csv; fixed v1 final test.'})
 plt.close(fig)
-print('Saved reports/reliability.svg')
+print('Saved',REPORT/'reliability.svg')

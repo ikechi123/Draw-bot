@@ -7,3 +7,4 @@
 data/raw/** -text -whitespace
 # Matplotlib's generated SVG path formatting is preserved.
 reports/*.svg -whitespace
+reports/**/*.svg -whitespace

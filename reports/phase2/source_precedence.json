@@ -1,0 +1,218 @@
+[
+  {
+    "league": "EN2",
+    "season": "2018-19",
+    "selected_source": "Football-Data.co.uk",
+    "accepted_matches": 551,
+    "preserved_phase1_matches": 551,
+    "policy": "Replace whole competition-season in the derived view; original sources remain untouched"
+  },
+  {
+    "league": "EN2",
+    "season": "2019-20",
+    "selected_source": "Football-Data.co.uk",
+    "accepted_matches": 552,
+    "preserved_phase1_matches": 552,
+    "policy": "Replace whole competition-season in the derived view; original sources remain untouched"
+  },
+  {
+    "league": "EN2",
+    "season": "2020-21",
+    "selected_source": "Football-Data.co.uk",
+    "accepted_matches": 552,
+    "preserved_phase1_matches": 552,
+    "policy": "Replace whole competition-season in the derived view; original sources remain untouched"
+  },
+  {
+    "league": "EN2",
+    "season": "2021-22",
+    "selected_source": "Football-Data.co.uk",
+    "accepted_matches": 552,
+    "preserved_phase1_matches": 552,
+    "policy": "Replace whole competition-season in the derived view; original sources remain untouched"
+  },
+  {
+    "league": "EN2",
+    "season": "2022-23",
+    "selected_source": "Football-Data.co.uk",
+    "accepted_matches": 552,
+    "preserved_phase1_matches": 552,
+    "policy": "Replace whole competition-season in the derived view; original sources remain untouched"
+  },
+  {
+    "league": "EN2",
+    "season": "2023-24",
+    "selected_source": "Football-Data.co.uk",
+    "accepted_matches": 552,
+    "preserved_phase1_matches": 552,
+    "policy": "Replace whole competition-season in the derived view; original sources remain untouched"
+  },
+  {
+    "league": "EN2",
+    "season": "2024-25",
+    "selected_source": "Football-Data.co.uk",
+    "accepted_matches": 552,
+    "preserved_phase1_matches": 552,
+    "policy": "Replace whole competition-season in the derived view; original sources remain untouched"
+  },
+  {
+    "league": "EN2",
+    "season": "2025-26",
+    "selected_source": "Football-Data.co.uk",
+    "accepted_matches": 552,
+    "preserved_phase1_matches": 518,
+    "policy": "Replace whole competition-season in the derived view; original sources remain untouched"
+  },
+  {
+    "league": "EN2",
+    "season": "2026-27",
+    "selected_source": "Football-Data.co.uk",
+    "accepted_matches": 132,
+    "preserved_phase1_matches": 0,
+    "policy": "Replace whole competition-season in the derived view; original sources remain untouched"
+  },
+  {
+    "league": "FR2",
+    "season": "2018-19",
+    "selected_source": "Football-Data.co.uk",
+    "accepted_matches": 380,
+    "preserved_phase1_matches": 380,
+    "policy": "Replace whole competition-season in the derived view; original sources remain untouched"
+  },
+  {
+    "league": "FR2",
+    "season": "2019-20",
+    "selected_source": "Football-Data.co.uk",
+    "accepted_matches": 280,
+    "preserved_phase1_matches": 280,
+    "policy": "Replace whole competition-season in the derived view; original sources remain untouched"
+  },
+  {
+    "league": "FR2",
+    "season": "2020-21",
+    "selected_source": "Football-Data.co.uk",
+    "accepted_matches": 379,
+    "preserved_phase1_matches": 379,
+    "policy": "Replace whole competition-season in the derived view; original sources remain untouched"
+  },
+  {
+    "league": "FR2",
+    "season": "2021-22",
+    "selected_source": "Football-Data.co.uk",
+    "accepted_matches": 380,
+    "preserved_phase1_matches": 0,
+    "policy": "Replace whole competition-season in the derived view; original sources remain untouched"
+  },
+  {
+    "league": "FR2",
+    "season": "2022-23",
+    "selected_source": "Football-Data.co.uk",
+    "accepted_matches": 380,
+    "preserved_phase1_matches": 0,
+    "policy": "Replace whole competition-season in the derived view; original sources remain untouched"
+  },
+  {
+    "league": "FR2",
+    "season": "2023-24",
+    "selected_source": "Football-Data.co.uk",
+    "accepted_matches": 379,
+    "preserved_phase1_matches": 0,
+    "policy": "Replace whole competition-season in the derived view; original sources remain untouched"
+  },
+  {
+    "league": "FR2",
+    "season": "2024-25",
+    "selected_source": "Football-Data.co.uk",
+    "accepted_matches": 306,
+    "preserved_phase1_matches": 306,
+    "policy": "Replace whole competition-season in the derived view; original sources remain untouched"
+  },
+  {
+    "league": "FR2",
+    "season": "2025-26",
+    "selected_source": "Football-Data.co.uk",
+    "accepted_matches": 305,
+    "preserved_phase1_matches": 107,
+    "policy": "Replace whole competition-season in the derived view; original sources remain untouched"
+  },
+  {
+    "league": "FR2",
+    "season": "2026-27",
+    "selected_source": "Football-Data.co.uk",
+    "accepted_matches": 81,
+    "preserved_phase1_matches": 0,
+    "policy": "Replace whole competition-season in the derived view; original sources remain untouched"
+  },
+  {
+    "league": "IT2",
+    "season": "2018-19",
+    "selected_source": "Football-Data.co.uk",
+    "accepted_matches": 341,
+    "preserved_phase1_matches": 341,
+    "policy": "Replace whole competition-season in the derived view; original sources remain untouched"
+  },
+  {
+    "league": "IT2",
+    "season": "2019-20",
+    "selected_source": "Football-Data.co.uk",
+    "accepted_matches": 380,
+    "preserved_phase1_matches": 380,
+    "policy": "Replace whole competition-season in the derived view; original sources remain untouched"
+  },
+  {
+    "league": "IT2",
+    "season": "2020-21",
+    "selected_source": "Football-Data.co.uk",
+    "accepted_matches": 379,
+    "preserved_phase1_matches": 379,
+    "policy": "Replace whole competition-season in the derived view; original sources remain untouched"
+  },
+  {
+    "league": "IT2",
+    "season": "2021-22",
+    "selected_source": "Football-Data.co.uk",
+    "accepted_matches": 380,
+    "preserved_phase1_matches": 0,
+    "policy": "Replace whole competition-season in the derived view; original sources remain untouched"
+  },
+  {
+    "league": "IT2",
+    "season": "2022-23",
+    "selected_source": "Football-Data.co.uk",
+    "accepted_matches": 380,
+    "preserved_phase1_matches": 0,
+    "policy": "Replace whole competition-season in the derived view; original sources remain untouched"
+  },
+  {
+    "league": "IT2",
+    "season": "2023-24",
+    "selected_source": "Football-Data.co.uk",
+    "accepted_matches": 380,
+    "preserved_phase1_matches": 0,
+    "policy": "Replace whole competition-season in the derived view; original sources remain untouched"
+  },
+  {
+    "league": "IT2",
+    "season": "2024-25",
+    "selected_source": "Football-Data.co.uk",
+    "accepted_matches": 379,
+    "preserved_phase1_matches": 379,
+    "policy": "Replace whole competition-season in the derived view; original sources remain untouched"
+  },
+  {
+    "league": "IT2",
+    "season": "2025-26",
+    "selected_source": "Football-Data.co.uk",
+    "accepted_matches": 380,
+    "preserved_phase1_matches": 283,
+    "policy": "Replace whole competition-season in the derived view; original sources remain untouched"
+  },
+  {
+    "league": "IT2",
+    "season": "2026-27",
+    "selected_source": "Football-Data.co.uk",
+    "accepted_matches": 70,
+    "preserved_phase1_matches": 0,
+    "policy": "Replace whole competition-season in the derived view; original sources remain untouched"
+  }
+]
