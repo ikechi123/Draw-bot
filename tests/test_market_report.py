@@ -19,7 +19,7 @@ def report(tmp_path,rows):
     source=tmp_path/'predictions.csv';out=tmp_path/'report.json'
     pd.DataFrame(rows).to_csv(source,index=False)
     result=generate_market_report(source,out)
-    assert result==json.loads(out.read_text())
+    assert result==json.loads(out.read_text(encoding='utf-8'))
     return result
 
 

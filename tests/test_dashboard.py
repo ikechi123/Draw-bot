@@ -2,7 +2,9 @@
 from datetime import datetime,timedelta,timezone
 import http.client
 import json
-from threading import Thread
+import select
+import socket
+from threading import Event, Thread
 
 import pytest
 
@@ -15,8 +17,8 @@ from drawbot.storage import PredictionStore
 def running_server(tmp_path,monkeypatch):
     reports=tmp_path/'reports'; reports.mkdir()
     (reports/'evaluation.json').write_text(json.dumps({'selected_model':'baseline','final_test':{'n':10,'brier':.2},
-                                                     'partitions':{'test_n':10}}))
-    (reports/'coverage.json').write_text(json.dumps([{'league':'EN2','name':'Unit competition','completed_matches':10,'training_ready':True,'seasons':['unit']}]))
+                                                     'partitions':{'test_n':10}}), encoding='utf-8')
+    (reports/'coverage.json').write_text(json.dumps([{'league':'EN2','name':'Unit competition','completed_matches':10,'training_ready':True,'seasons':['unit']}]), encoding='utf-8')
     monkeypatch.setattr(dashboard,'REPORT_DIR',reports)
     db=tmp_path/'history.sqlite'
     now=datetime.now(timezone.utc)
@@ -82,14 +84,14 @@ def test_research_missing_and_malformed_reports(tmp_path,monkeypatch):
     assert summary['evaluation'] is None
     assert len(summary['coverage']) == 9
     assert not any(c['training_ready'] for c in summary['coverage'])
-    (tmp_path/'evaluation.json').write_text('broken json')
+    (tmp_path/'evaluation.json').write_text('broken json', encoding='utf-8')
     assert dashboard.research_summary()['errors'] == ['evaluation.json could not be read: JSONDecodeError']
 
 
 @pytest.mark.parametrize('text',['[]', '{"brier":NaN}'])
 def test_research_invalid_report_structure_is_reported(tmp_path,monkeypatch,text):
     monkeypatch.setattr(dashboard,'REPORT_DIR',tmp_path)
-    (tmp_path/'evaluation.json').write_text(text)
+    (tmp_path/'evaluation.json').write_text(text, encoding='utf-8')
     result=dashboard.research_summary()
     assert result['evaluation'] is None
     assert result['errors'] == ['evaluation.json could not be read: ValueError']
@@ -130,3 +132,127 @@ def test_invalid_content_type_and_unknown_route(running_server):
 def test_private_server_rejects_public_bind(tmp_path):
     with pytest.raises(ValueError,match='localhost'):
         make_server(tmp_path/'private.sqlite',host='0.0.0.0',port=0)
+
+
+@pytest.mark.parametrize('path,headers,expected',[
+    ('/api/odds', {'Host': 'attacker.example'}, 403),
+    ('/api/odds', {'Origin': 'https://attacker.example'}, 403),
+    ('/api/odds', {'Content-Type': 'text/plain'}, 400),
+    ('/missing', {}, 404),
+])
+def test_rejected_post_consumes_delayed_body_before_response(running_server, monkeypatch, path, headers, expected):
+    server, db = running_server
+    before = PredictionStore(db).list_predictions(latest=False)
+    entered = Event()
+    original = server.RequestHandlerClass.do_POST
+
+    def observed_post(handler):
+        entered.set()
+        return original(handler)
+
+    monkeypatch.setattr(server.RequestHandlerClass, 'do_POST', observed_post)
+    connection = http.client.HTTPConnection('127.0.0.1', server.server_address[1], timeout=5)
+    try:
+        # Headers and body can arrive in separate TCP packets on Windows.
+        connection.putrequest('POST', path, skip_host='Host' in headers)
+        connection.putheader('Content-Length', '2')
+        connection.putheader('Connection', 'keep-alive')
+        for name, value in headers.items():
+            connection.putheader(name, value)
+        connection.endheaders()
+        assert entered.wait(2)
+        assert not select.select([connection.sock], [], [], .1)[0]
+        connection.send(b'{')
+        assert not select.select([connection.sock], [], [], .1)[0]
+        connection.send(b'}')
+        response = connection.getresponse()
+        body = response.read()
+        assert response.status == expected
+        assert response.getheader('Connection') == 'close'
+        assert len(body) == int(response.getheader('Content-Length'))
+        assert json.loads(body)['error']
+    finally:
+        connection.close()
+    assert PredictionStore(db).list_predictions(latest=False) == before
+
+
+def framed_post(server, headers, body=b'', truncate=False):
+    connection = http.client.HTTPConnection('127.0.0.1', server.server_address[1], timeout=3)
+    try:
+        connection.putrequest('POST', '/api/odds')
+        connection.putheader('Content-Type', 'application/json')
+        for name, value in headers:
+            connection.putheader(name, value)
+        connection.endheaders(body)
+        if truncate:
+            connection.sock.shutdown(socket.SHUT_WR)
+        response = connection.getresponse()
+        raw = response.read()
+        assert response.getheader('Connection') == 'close'
+        assert len(raw) == int(response.getheader('Content-Length'))
+        return response.status, json.loads(raw)
+    finally:
+        connection.close()
+
+
+@pytest.mark.parametrize('headers',[
+    [],
+    [('Content-Length', 'abc')],
+    [('Content-Length', '-1')],
+    [('Content-Length', '+2')],
+    [('Content-Length', '0')],
+    [('Content-Length', '16385')],
+    [('Content-Length', '2'), ('Content-Length', '2')],
+    [('Content-Length', '2'), ('Content-Length', '3')],
+    [('Content-Length', '2, 2')],
+    [('Transfer-Encoding', 'chunked')],
+    [('Transfer-Encoding', 'chunked'), ('Content-Length', '2')],
+])
+def test_invalid_post_framing_rejected_without_waiting_for_body(running_server, headers):
+    server, db = running_server
+    before = PredictionStore(db).list_predictions(latest=False)
+    status, body = framed_post(server, headers)
+    assert status == 400 and body['error']
+    assert PredictionStore(db).list_predictions(latest=False) == before
+
+
+@pytest.mark.parametrize('truncate,expected',[
+    (True, 'Incomplete request body'),
+    (False, 'Request body timed out'),
+])
+def test_incomplete_post_body_cannot_save_revision(running_server, monkeypatch, truncate, expected):
+    server, db = running_server
+    before = PredictionStore(db).list_predictions(latest=False)
+    monkeypatch.setattr(dashboard, '_POST_BODY_TIMEOUT', .2)
+    # This is valid odds JSON, but shorter than the advertised length.
+    body = json.dumps(dict(fixture_id='unit-http', odds_draw=4, bookmaker='Unit',
+        odds_timestamp=(datetime.now(timezone.utc)-timedelta(seconds=10)).isoformat())).encode('utf-8')
+    status, result = framed_post(server, [('Content-Length', str(len(body)+1))], body, truncate)
+    assert status == 400 and result['error'] == expected
+    assert PredictionStore(db).list_predictions(latest=False) == before
+
+
+@pytest.mark.parametrize('name', ['Host', 'Origin'])
+@pytest.mark.parametrize('attacker_first', [False, True])
+def test_duplicate_host_or_origin_rejected(running_server, name, attacker_first):
+    server, db = running_server
+    before = PredictionStore(db).list_predictions(latest=False)
+    host = f'127.0.0.1:{server.server_address[1]}'
+    values = [host, 'attacker.example'] if name == 'Host' else ['http://'+host, 'https://attacker.example']
+    if attacker_first:
+        values.reverse()
+    for method in ['GET', 'POST']:
+        connection = http.client.HTTPConnection('127.0.0.1', server.server_address[1], timeout=3)
+        try:
+            connection.putrequest(method, '/api/odds', skip_host=name == 'Host')
+            for value in values:
+                connection.putheader(name, value)
+            if method == 'POST':
+                connection.putheader('Content-Length', '2')
+            connection.endheaders(b'{}' if method == 'POST' else None)
+            response = connection.getresponse()
+            assert response.status == 403
+            assert json.loads(response.read())['error']
+        finally:
+            connection.close()
+    assert PredictionStore(db).list_predictions(latest=False) == before

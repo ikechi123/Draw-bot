@@ -16,7 +16,7 @@ parser=argparse.ArgumentParser()
 parser.add_argument('--phase2',action='store_true',help='Export the separate Phase 2 reliability report')
 args=parser.parse_args()
 REPORT=ROOT/'reports/phase2' if args.phase2 else ROOT/'reports'
-report=json.loads((REPORT/'evaluation.json').read_text())
+report=json.loads((REPORT/'evaluation.json').read_text(encoding='utf-8'))
 all_bands=pd.read_csv(REPORT/'calibration.csv')
 league_bands=pd.read_csv(REPORT/'calibration_by_league.csv')
 plt.rcParams.update({'font.family':'DejaVu Sans','font.size':10,'svg.hashsalt':'drawbot-reliability-v1'})

@@ -101,7 +101,7 @@ def snapshot_phase2_inputs(raw_dir,outdir,primary_index=None):
     write_json(report/'primary_index_snapshot.json',index)
     write_json(report/'input_manifest.json',{'protocol_document':'docs/PHASE2_PROTOCOL.md',
         'protocol_sha256':hashlib.sha256((ROOT/'docs/PHASE2_PROTOCOL.md').read_bytes()).hexdigest(),
-        'dataset_hash':json.loads((report/'evaluation.json').read_text())['dataset_hash'],
+        'dataset_hash':json.loads((report/'evaluation.json').read_text(encoding='utf-8'))['dataset_hash'],
         'primary_index_snapshot':'primary_index_snapshot.json',
         'primary_index_sha256':hashlib.sha256((report/'primary_index_snapshot.json').read_bytes()).hexdigest(),
         'aliases_sha256':hashlib.sha256((ROOT/'data/team_aliases_phase2.json').read_bytes()).hexdigest(),

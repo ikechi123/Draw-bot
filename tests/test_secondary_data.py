@@ -49,7 +49,7 @@ def test_real_country_slices_are_regulation_only_and_season_withheld():
 
 
 def text_file(tmp_path,body,filename='3-seriec_a.txt'):
-    p=tmp_path/filename;p.write_text('= Italian Serie C (North & Central West) 2024/25\n'+body)
+    p=tmp_path/filename;p.write_text('= Italian Serie C (North & Central West) 2024/25\n'+body, encoding='utf-8')
     return p
 
 
@@ -86,8 +86,29 @@ def test_no_wrong_group_or_unknown_source_season(tmp_path):
 
 def country_file(tmp_path,tail):
     p=tmp_path/'country.csv'
-    p.write_text('home,away,date,gh,ga,full_time,competition,home_ident,away_ident,level\n'+tail)
+    p.write_text('home,away,date,gh,ga,full_time,competition,home_ident,away_ident,level\n'+tail, encoding='utf-8')
     return p
+
+
+def test_synthetic_sources_use_utf8_under_cp1252_default(tmp_path,monkeypatch):
+    original_open=Path.open
+
+    def cp1252_open(path,mode='r',buffering=-1,encoding=None,errors=None,newline=None):
+        # Emulate the Windows locale for callers that leave encoding implicit.
+        if 'b' not in mode and encoding in (None,'locale'):
+            encoding='cp1252'
+        return original_open(path,mode,buffering,encoding,errors,newline)
+
+    monkeypatch.setattr(Path,'open',cp1252_open)
+    football=text_file(tmp_path,'▪ Matchday 1\nFri Aug 23 2024\n  Unit Łódź v Unit 東京 1-1\n')
+    assert '▪'.encode('utf-8') in football.read_bytes()
+    rows,exc=parse_serie_c_text(football)
+    assert not exc and (rows[0]['home'],rows[0]['away'])==('Unit Łódź','Unit 東京')
+
+    country=country_file(tmp_path,'Unit Łódź,Unit 東京,2022-01-01,1,1,F,iran,HID,AID,national\n')
+    assert '東京'.encode('utf-8') in country.read_bytes()
+    rows,exc=parse_worldfootball_slice(country,'IR1')
+    assert not exc and (rows[0]['home'],rows[0]['away'])==('Unit Łódź','Unit 東京')
 
 
 @pytest.mark.parametrize('tail',[

@@ -1,6 +1,6 @@
 # DrawBot
 
-Phase 2 verification: **259 tests passed**; see [commands and results](docs/PHASE2_VERIFICATION.md).
+Phase 2 Windows compatibility fixes: **281 tests passed on Linux** (all original 259 plus 22 regressions). See [causes, verification and Windows retest commands](docs/WINDOWS_PHASE2_FIX.md); the [original Phase 2 verification record](docs/PHASE2_VERIFICATION.md) is preserved.
 
 A small, independent Python application for researching the probability of a football match being a draw after 90 minutes plus stoppage time. It includes historical data validation, chronological model comparisons, separate probability/value rankings, a private prediction ledger and a local browser dashboard. All dependencies and retained data sources are free.
 
@@ -32,7 +32,7 @@ See [Phase 2 usage, coverage and measured results](docs/PHASE2.md), its [predecl
 3. Double-click **`install.bat`** once. It installs dependencies, validates the included historical archives, rebuilds the model and runs the tests. Keep the window open if it reports an error.
 4. Double-click **`start.bat`**. The dashboard opens in your browser; keep its console window running. If the browser opens before the server is ready, refresh it.
 
-The dashboard is private to this computer at `http://127.0.0.1:8765`. Close its console or press Ctrl+C to stop it. It requires no account, paid API, Docker or database server. The user confirmed Phase 1 installation, dashboard startup and all 166 original tests on Windows. Phase 2 checks were performed in Linux; its updated scripts still need native Windows confirmation. The package requires Python 3.11 or newer; the pinned beginner setup uses 3.12.
+The dashboard is private to this computer at `http://127.0.0.1:8765`. Close its console or press Ctrl+C to stop it. It requires no account, paid API, Docker or database server. The user confirmed Phase 1 installation, dashboard startup and all 166 original tests on Windows. The Phase 2 Windows run found nine encoding/HTTP portability failures; the [compatibility patch](docs/WINDOWS_PHASE2_FIX.md) addresses them and awaits native Windows confirmation. The package requires Python 3.11 or newer; the pinned beginner setup uses 3.12.
 
 On Linux/macOS, run `bash setup.sh`, then `.venv/bin/python -m drawbot serve`.
 

@@ -18,7 +18,7 @@ def synthetic_match(**overrides):
 
 
 def archive(tmp_path,matches,name='English Championship 2024/25'):
-    p=tmp_path/'archive.json';p.write_text(json.dumps({'name':name,'matches':matches}))
+    p=tmp_path/'archive.json';p.write_text(json.dumps({'name':name,'matches':matches}), encoding='utf-8')
     return p
 
 
@@ -31,7 +31,7 @@ def test_real_archives_integrity_coverage_and_aliases(tmp_path):
     assert 'Sheffield Weds' not in set(frame.home)
     assert 'Sheffield Wednesday FC' in set(frame.home)
     assert len(LEAGUES)==9
-    coverage=json.loads((tmp_path/'coverage.json').read_text())
+    coverage=json.loads((tmp_path/'coverage.json').read_text(encoding='utf-8'))
     assert sum(x['training_ready'] for x in coverage)==3
     assert sum(x['completed_matches'] for x in coverage)==len(frame)
 
@@ -95,7 +95,7 @@ def test_football_data_invalid_division_score_and_odds(tmp_path):
     header='Div,Date,HomeTeam,AwayTeam,FTHG,FTAG,FTR,B365H,B365D,B365A\n'
     invalid=['I2,01/08/2024,H,A,1,1,D,2,3,4','E1,01/08/2024,H,A,1,1,H,2,3,4',
              'E1,01/08/2024,H,A,1,1,D,2,nan,4','E1,01/08/2024,H,A,1,1,D,2,1,4']
-    p=tmp_path/'input.csv';p.write_text(header+'\n'.join(invalid))
+    p=tmp_path/'input.csv';p.write_text(header+'\n'.join(invalid), encoding='utf-8')
     rows,exc=data.parse_football_data(p,'EN2','2024-25')
     assert not rows and len(exc)==4
 
@@ -135,22 +135,22 @@ def test_failed_or_invalid_refresh_keeps_verified_bytes(tmp_path):
 
 
 def test_fixture_csv_validation_and_empty(tmp_path):
-    p=tmp_path/'fixtures.csv';p.write_text('league,season,kickoff,home,away\n')
+    p=tmp_path/'fixtures.csv';p.write_text('league,season,kickoff,home,away\n', encoding='utf-8')
     assert data.read_fixtures(p).empty
-    p.write_text('league,season,kickoff,home,away\nEN2,2024-25,2024-08-01T15:00:00Z,Unit Home,Unit Away\n')
+    p.write_text('league,season,kickoff,home,away\nEN2,2024-25,2024-08-01T15:00:00Z,Unit Home,Unit Away\n', encoding='utf-8')
     assert data.read_fixtures(p).iloc[0].date.tzinfo is not None
-    p.write_text(p.read_text().replace('15:00:00Z','15:00:00'))
+    p.write_text(p.read_text(encoding='utf-8').replace('15:00:00Z','15:00:00'), encoding='utf-8')
     with pytest.raises(ValueError,match='timezone'):data.read_fixtures(p)
-    p.write_text('league,season,kickoff,home,away\nIR1,2024-25,2024-08-01T15:00:00Z,H,A\n')
+    p.write_text('league,season,kickoff,home,away\nIR1,2024-25,2024-08-01T15:00:00Z,H,A\n', encoding='utf-8')
     with pytest.raises(ValueError,match='pending'):data.read_fixtures(p)
 
 
 def test_duplicate_fixture_import_and_unknown_team(tmp_path):
     p=tmp_path/'fixtures.csv';line='EN2,2024-25,2024-08-01T15:00:00Z,H,A\n'
-    p.write_text('league,season,kickoff,home,away\n'+line+line)
+    p.write_text('league,season,kickoff,home,away\n'+line+line, encoding='utf-8')
     with pytest.raises(ValueError,match='Duplicate'):data.read_fixtures(p)
     known=pd.DataFrame([{'league':'EN2','home':'Known Home','away':'Known Away'}])
-    p.write_text('league,season,kickoff,home,away\n'+line)
+    p.write_text('league,season,kickoff,home,away\n'+line, encoding='utf-8')
     with pytest.raises(ValueError,match='Unknown'):data.read_fixtures(p,known)
 
 
@@ -167,4 +167,4 @@ def test_processed_duplicate_matches_deduplicate_or_reject(tmp_path,conflicting)
     else:
         frame=data.load_matches(raw,report_dir=tmp_path/'reports')
         assert len(frame)==1 and frame.match_id.is_unique
-        assert json.loads((tmp_path/'reports/exclusions.json').read_text())[0]['reason']=='Duplicate fixture'
+        assert json.loads((tmp_path/'reports/exclusions.json').read_text(encoding='utf-8'))[0]['reason']=='Duplicate fixture'

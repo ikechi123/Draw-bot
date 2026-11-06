@@ -6,6 +6,7 @@ import ipaddress
 import json
 import socket
 from pathlib import Path
+from time import monotonic
 from urllib.parse import urlsplit
 
 from .odds import rank_predictions
@@ -13,6 +14,8 @@ from .storage import PredictionStore
 from .leagues import LEAGUES
 
 REPORT_DIR = Path(__file__).resolve().parents[1] / "reports"
+_MAX_POST_BYTES = 16_384
+_POST_BODY_TIMEOUT = 5.0
 
 
 def _report(path: Path, expected, errors: list, label: str):
@@ -99,7 +102,11 @@ def make_server(db_path, host="127.0.0.1", port=8765) -> ThreadingHTTPServer:
                     return False
             except ValueError:
                 return False
-            request_host = self.headers.get("Host", "")
+            hosts = self.headers.get_all("Host", [])
+            origins = self.headers.get_all("Origin", [])
+            if len(hosts) != 1 or len(origins) > 1:
+                return False
+            request_host = hosts[0]
             try:
                 parsed = urlsplit("//" + request_host)
                 if (parsed.hostname not in {"127.0.0.1", "localhost", "::1"}
@@ -116,16 +123,47 @@ def make_server(db_path, host="127.0.0.1", port=8765) -> ThreadingHTTPServer:
                 return False
 
         def _send(self, payload, status=200, html=False):
-            raw = payload.encode() if html else json.dumps(payload, ensure_ascii=False, allow_nan=False).encode()
+            raw = payload.encode('utf-8') if html else json.dumps(payload, ensure_ascii=False, allow_nan=False).encode('utf-8')
+            self.close_connection = True
             self.send_response(status)
             self.send_header("Content-Type", "text/html; charset=utf-8" if html else "application/json; charset=utf-8")
             self.send_header("Content-Length", str(len(raw)))
+            self.send_header("Connection", "close")
             self.send_header("Cache-Control", "no-store")
             self.send_header("X-Content-Type-Options", "nosniff")
             self.send_header("X-Frame-Options", "DENY")
             self.send_header("Content-Security-Policy", "default-src 'self'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'")
             self.end_headers()
             self.wfile.write(raw)
+
+        def _read_post_body(self):
+            lengths = self.headers.get_all("Content-Length", [])
+            if self.headers.get_all("Transfer-Encoding") or len(lengths) != 1:
+                raise ValueError("Expected a single Content-Length without Transfer-Encoding")
+            length = lengths[0].strip()
+            if not length.isascii() or not length.isdecimal():
+                raise ValueError("Invalid request size")
+            size = int(length)
+            if not 0 < size <= _MAX_POST_BYTES:
+                raise ValueError("Invalid request size")
+            body = bytearray()
+            deadline = monotonic() + _POST_BODY_TIMEOUT
+            previous_timeout = self.connection.gettimeout()
+            try:
+                while len(body) < size:
+                    remaining = deadline - monotonic()
+                    if remaining <= 0:
+                        raise TimeoutError
+                    self.connection.settimeout(remaining)
+                    chunk = self.rfile.read1(size - len(body))
+                    if not chunk:
+                        raise ValueError("Incomplete request body")
+                    body.extend(chunk)
+            except TimeoutError as exc:
+                raise ValueError("Request body timed out") from exc
+            finally:
+                self.connection.settimeout(previous_timeout)
+            return body
 
         def do_GET(self):
             if not self._allowed():
@@ -146,17 +184,24 @@ def make_server(db_path, host="127.0.0.1", port=8765) -> ThreadingHTTPServer:
             return self._send({"error": "Not found"}, 404)
 
         def do_POST(self):
-            if not self._allowed():
-                return self._send({"error": "Local same-origin requests only"}, 403)
-            if urlsplit(self.path).path != "/api/odds":
-                return self._send({"error": "Not found"}, 404)
+            allowed = self._allowed()
+            body, body_error = None, None
             try:
-                size = int(self.headers.get("Content-Length", "0"))
-                if size <= 0 or size > 16_384:
-                    raise ValueError("Invalid request size")
+                # Drain a bounded, framed body even when rejecting the request.
+                # Closing with unread incoming bytes can abort Windows responses.
+                body = self._read_post_body()
+            except ValueError as exc:
+                body_error = str(exc)
+            if not allowed:
+                return self._send({"error": "Local same-origin requests only"}, 403)
+            try:
+                if urlsplit(self.path).path != "/api/odds":
+                    return self._send({"error": "Not found"}, 404)
+                if body_error is not None:
+                    raise ValueError(body_error)
                 if self.headers.get_content_type() != "application/json":
                     raise ValueError("Expected application/json")
-                data = json.loads(self.rfile.read(size))
+                data = json.loads(body)
                 p = store.add_odds(data["fixture_id"], data["odds_draw"], data["bookmaker"], data["odds_timestamp"])
                 return self._send(p, 201)
             except (ValueError, TypeError, KeyError, json.JSONDecodeError) as exc:

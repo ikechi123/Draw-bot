@@ -58,7 +58,7 @@ def team_name(value):
 def canonical_team(league, value):
     name = team_name(value)
     aliases_path = ROOT/'data/team_aliases.json'
-    aliases = json.loads(aliases_path.read_text()) if aliases_path.exists() else {}
+    aliases = json.loads(aliases_path.read_text(encoding='utf-8')) if aliases_path.exists() else {}
     mapping = aliases.get(league,{})
     normalized = {team_name(k).casefold():team_name(v) for k,v in mapping.items()}
     return normalized.get(name.casefold(),name)
@@ -159,7 +159,7 @@ def download_archive(league, season, raw_dir=None, refresh=False):
     manifest = destination.with_suffix('.manifest.json')
     metadata = None
     if destination.exists() and manifest.exists():
-        metadata=json.loads(manifest.read_text())
+        metadata=json.loads(manifest.read_text(encoding='utf-8'))
         if sha256(destination.read_bytes())!=metadata['sha256']: raise ValueError(f'Cache integrity failure: {destination}')
         if not refresh:
             return {'league':league,'season':season,'status':'cached','path':str(destination)}
@@ -273,13 +273,13 @@ def load_matches(raw_dir=None, report_dir=None):
             path=raw_dir/'openfootball'/season/(LEAGUES[league]['source']+'.json')
             if not path.exists(): continue
             manifest=path.with_suffix('.manifest.json')
-            if not manifest.exists() or json.loads(manifest.read_text())['sha256']!=sha256(path.read_bytes()):
+            if not manifest.exists() or json.loads(manifest.read_text(encoding='utf-8'))['sha256']!=sha256(path.read_bytes()):
                 raise ValueError(f'Unverified source file: {path}')
             rows,exc=parse_openfootball(path,league,season)
             # Verified CSV preferred for the whole EN2 season, avoiding cross-source identity ambiguity.
             supplemental=raw_dir/'sportbot'/season/'E1.csv'
             if league=='EN2' and supplemental.exists():
-                metadata=json.loads(supplemental.with_suffix('.manifest.json').read_text())
+                metadata=json.loads(supplemental.with_suffix('.manifest.json').read_text(encoding='utf-8'))
                 if metadata['sha256']!=sha256(supplemental.read_bytes()): raise ValueError('Supplemental integrity failure')
                 provider_rows,extra=parse_football_data(supplemental,league,season)
                 left={(r['date'],r['home'],r['away']):(r['hg'],r['ag']) for r in rows}

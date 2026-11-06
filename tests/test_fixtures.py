@@ -59,7 +59,7 @@ def test_failed_refresh_keeps_bytes_and_cache_then_staleness(tmp_path):
     with patch('urllib.request.urlopen',side_effect=OSError('offline')):
         failed=refresh_fixtures(cache,raw,now=NOW)
     assert cache.read_bytes()==original and failed['refresh_failed']
-    assert json.loads((tmp_path/'fixtures.last_error.json').read_text())['cached_data_preserved']
+    assert json.loads((tmp_path/'fixtures.last_error.json').read_text(encoding='utf-8'))['cached_data_preserved']
     cached=load_fixture_cache(cache,'2026-10-25T15:00:01Z')
     assert cached['stale'] and all(r['status']=='PASS' for r in cached['fixtures'])
 

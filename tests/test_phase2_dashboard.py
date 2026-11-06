@@ -59,14 +59,14 @@ def test_phase2_report_preferred_and_phase1_preserved(tmp_path, monkeypatch):
     second = {'selected_model': 'unit-phase2', 'calibration_method': 'identity',
               'final_test': {'n': 20, 'brier': .19, 'log_loss': .5}}
     original = tmp_path/'evaluation.json'
-    original.write_text(json.dumps(first))
+    original.write_text(json.dumps(first), encoding='utf-8')
     (tmp_path/'phase2').mkdir()
-    (tmp_path/'phase2/evaluation.json').write_text(json.dumps(second))
-    (tmp_path/'coverage.json').write_text(json.dumps([{'league': 'EN2', 'completed_matches': 10}]))
+    (tmp_path/'phase2/evaluation.json').write_text(json.dumps(second), encoding='utf-8')
+    (tmp_path/'coverage.json').write_text(json.dumps([{'league': 'EN2', 'completed_matches': 10}]), encoding='utf-8')
     coverage = [{'league': 'EN2', 'training_ready': True, 'completed_matches': 100},
                 {'league': 'IR1', 'training_ready': False, 'completed_matches': 0,
                  'historical_archive_count': 50, 'note': 'Season metadata unresolved'}]
-    (tmp_path/'phase2/coverage.json').write_text(json.dumps(coverage))
+    (tmp_path/'phase2/coverage.json').write_text(json.dumps(coverage), encoding='utf-8')
     before = original.read_bytes()
     result = dashboard.research_summary()
     assert result['phase'] == 2
@@ -79,9 +79,9 @@ def test_phase2_report_preferred_and_phase1_preserved(tmp_path, monkeypatch):
 
 def test_phase2_bad_report_falls_back_to_phase1(tmp_path, monkeypatch):
     monkeypatch.setattr(dashboard, 'REPORT_DIR', tmp_path)
-    (tmp_path/'evaluation.json').write_text('{"selected_model":"baseline"}')
+    (tmp_path/'evaluation.json').write_text('{"selected_model":"baseline"}', encoding='utf-8')
     (tmp_path/'phase2').mkdir()
-    (tmp_path/'phase2/evaluation.json').write_text('not json')
+    (tmp_path/'phase2/evaluation.json').write_text('not json', encoding='utf-8')
     result = dashboard.research_summary()
     assert result['phase'] == 1
     assert result['evaluation']['selected_model'] == 'baseline'
@@ -93,7 +93,7 @@ def test_phase2_bad_report_falls_back_to_phase1(tmp_path, monkeypatch):
 def test_phase2_bad_coverage_preserves_safe_fallback(tmp_path, monkeypatch, invalid):
     monkeypatch.setattr(dashboard, 'REPORT_DIR', tmp_path)
     (tmp_path/'phase2').mkdir()
-    (tmp_path/'phase2/coverage.json').write_text(invalid)
+    (tmp_path/'phase2/coverage.json').write_text(invalid, encoding='utf-8')
     result = dashboard.research_summary()
     assert len(result['coverage']) == 9
     assert result['errors'] == ['phase2/coverage.json could not be read: ValueError']
@@ -129,7 +129,7 @@ def test_fixture_cache_unavailable_and_corrupt_do_not_break_api(server, tmp_path
     missing = tmp_path/'missing.json'
     monkeypatch.setattr(fixtures, 'CACHE_PATH', missing)
     assert json.loads(request(server, '/api/fixtures')[1])['status'] == 'unavailable'
-    missing.write_text('not json')
+    missing.write_text('not json', encoding='utf-8')
     status, raw = request(server, '/api/fixtures')
     assert status == 200 and json.loads(raw)['status'] == 'error'
     assert json.loads(raw)['fixtures'] == []

@@ -55,7 +55,7 @@ def test_valid_refresh_promotes_bytes_and_preserves_prior_version(tmp_path):
     assert path.read_bytes()==updated
     versions=list(path.parent.glob('en.2.*.archive.json'))
     assert len(versions)==1 and versions[0].read_bytes()==content()
-    assert json.loads(versions[0].with_suffix('.manifest.json').read_text())['sha256']==data.sha256(content())
+    assert json.loads(versions[0].with_suffix('.manifest.json').read_text(encoding='utf-8'))['sha256']==data.sha256(content())
     frame=data.load_matches(raw)
     assert len(frame)==1 and frame.hg.iloc[0]==2 and frame.ag.iloc[0]==1
     assert next(x for x in result if x['league']=='EN2')['status']=='downloaded'
@@ -74,7 +74,7 @@ def test_cross_source_invalid_refresh_rejects_whole_candidate(tmp_path):
     assert any('Cross-source' in e and 'unchanged' in e for e in errors)
     assert next(x for x in result if x['league']=='EN2')['status']=='rejected'
     assert not any('drawbot-refresh-' in str(x) for x in result)
-    recorded=json.loads((tmp_path/'acquisition.json').read_text())
+    recorded=json.loads((tmp_path/'acquisition.json').read_text(encoding='utf-8'))
     assert recorded['outcomes']==result
 
 

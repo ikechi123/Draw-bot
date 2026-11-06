@@ -99,31 +99,31 @@ def test_initial_acquisition_then_cached_reads_and_integrity(tmp_path):
     with patch('urllib.request.urlopen',side_effect=download) as fetch:
         out=p.acquire_primary(root,['2024-25'])
         assert all(not x.args[0].full_url.endswith('/E1.csv') for x in fetch.call_args_list)
-    index=json.loads((root/'index.json').read_text());entry=index['entries']['EN2/2024-25']
+    index=json.loads((root/'index.json').read_text(encoding='utf-8'));entry=index['entries']['EN2/2024-25']
     (root/entry['file']).write_bytes(b'corrupt')
     with pytest.raises(ValueError,match='integrity'):p.load_primary(root)
 
 
 def test_failed_refresh_preserves_previous_version_and_active_entry(tmp_path):
     with patch('urllib.request.urlopen',side_effect=download):p.acquire_primary(tmp_path,['2024-25'])
-    old=json.loads((tmp_path/'index.json').read_text())['entries']
+    old=json.loads((tmp_path/'index.json').read_text(encoding='utf-8'))['entries']
     files={str(f):f.read_bytes() for f in tmp_path.rglob('*') if f.suffix in ('.csv',) or f.name.endswith('.manifest.json')}
     with patch('urllib.request.urlopen',side_effect=OSError('Synthetic offline')):out=p.acquire_primary(tmp_path,['2024-25'],refresh=True)
     assert all(x['status']=='error' for x in out)
-    assert json.loads((tmp_path/'index.json').read_text())['entries']==old
+    assert json.loads((tmp_path/'index.json').read_text(encoding='utf-8'))['entries']==old
     assert all(Path(path).read_bytes()==content for path,content in files.items())
     assert len(p.load_primary(tmp_path))==1
 
 
 def test_invalid_refresh_keeps_usable_cache(tmp_path):
     with patch('urllib.request.urlopen',side_effect=download):p.acquire_primary(tmp_path,['2024-25'])
-    before=json.loads((tmp_path/'index.json').read_text())['entries']
+    before=json.loads((tmp_path/'index.json').read_text(encoding='utf-8'))['entries']
     def invalid(request,timeout):
         if request.full_url.endswith('/E1.csv'):return Response(b'not a historical CSV')
         raise OSError('Synthetic missing')
     with patch('urllib.request.urlopen',side_effect=invalid):out=p.acquire_primary(tmp_path,['2024-25'],True)
     assert all(x['status']=='error' for x in out)
-    assert json.loads((tmp_path/'index.json').read_text())['entries']==before
+    assert json.loads((tmp_path/'index.json').read_text(encoding='utf-8'))['entries']==before
     assert len(p.load_primary(tmp_path))==1
 
 
@@ -145,7 +145,7 @@ def test_real_primary_snapshot_and_reviewed_alias_evidence():
     assert len(frame)>10000 and frame.match_id.is_unique
     assert set(frame.league)=={'IT2','FR2','EN2'}
     assert frame.groupby('league').date.max().min()>=pd.Timestamp('2026-10-18',tz='UTC')
-    evidence=json.loads((p.ROOT/'data/team_aliases_phase2_evidence.json').read_text())
+    evidence=json.loads((p.ROOT/'data/team_aliases_phase2_evidence.json').read_text(encoding='utf-8'))
     assert evidence['minimum_confirmations']==3
     assert all(item['complete_exact_fixture_confirmations']>=3 for item in evidence['aliases'])
     assert all(item['same_date_role_score_observations']>=3 for row in evidence['aliases'] for item in row['observations'])

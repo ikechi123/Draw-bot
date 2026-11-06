@@ -40,12 +40,12 @@ def test_cli_prepare_then_empty_real_fixture_path(tmp_path):
     assert p.returncode==0,p.stderr
     assert json.loads(p.stdout)['matches']>=7000
     assert (reports/'coverage.json').exists()
-    csv=tmp_path/'fixtures.csv';csv.write_text('league,season,kickoff,home,away\n')
+    csv=tmp_path/'fixtures.csv';csv.write_text('league,season,kickoff,home,away\n', encoding='utf-8')
     # Empty input produces empty rankings without requiring a fitted artifact.
     out=tmp_path/'empty.json'
     p=subprocess.run(command+['predict',str(csv),'--output',str(out)],cwd=ROOT,capture_output=True,text=True)
     assert p.returncode==0,p.stderr
-    result=json.loads(out.read_text())
+    result=json.loads(out.read_text(encoding='utf-8'))
     assert result['saved']==0 and result['withheld']==[]
     assert result['rankings']=={'most_likely_draws':[],'best_estimated_value':[]}
 
