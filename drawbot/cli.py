@@ -36,6 +36,7 @@ def _parser():
     pred.add_argument('--upcoming',action='store_true',help='Use fresh cached fixtures with explicitly configured kickoff timezone')
     schedule=sub.add_parser('fixtures',help='Read cached scheduled fixtures; optionally refresh the free source')
     schedule.add_argument('--refresh',action='store_true')
+    schedule.add_argument('--source',choices=('football-data','open-matchday'),default='football-data',help='Choose the existing feed or the no-account open-matchday schedule')
     schedule.add_argument('--source-timezone',help='Set only after confirming provider clock convention, e.g. Europe/London')
     schedule.add_argument('--clear-timezone',action='store_true',help='Remove any configured source timezone assumption')
     odds=sub.add_parser('odds',help='Record an observed draw price as a new immutable prediction revision')
@@ -182,10 +183,15 @@ def main(argv=None):
             return 0
         if args.command=='fixtures':
             from .fixtures import refresh_fixtures,load_fixture_cache
+            if args.source == 'open-matchday' and (args.source_timezone or args.clear_timezone):raise ValueError('open-matchday source times are retained as unverified; timezone options are not accepted')
             if args.source_timezone and args.clear_timezone:raise ValueError('Choose a source timezone or clear it, not both')
             current=load_fixture_cache()
             zone=None if args.clear_timezone else args.source_timezone or current.get('source_timezone')
-            output=refresh_fixtures(source_timezone=zone) if args.refresh or args.source_timezone or args.clear_timezone else current
+            if args.refresh and args.source == 'open-matchday':
+                from .open_matchday import refresh_open_matchday_fixtures
+                output=refresh_open_matchday_fixtures()
+            else:
+                output=refresh_fixtures(source_timezone=zone) if args.refresh or args.source_timezone or args.clear_timezone else current
         elif args.command in ('odds','result','history','performance'):
             from .storage import PredictionStore
             store=PredictionStore(args.db)
