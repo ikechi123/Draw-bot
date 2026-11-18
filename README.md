@@ -56,6 +56,18 @@ The three initial leagues have results from 2018–19 onwards, with incomplete s
 
 See [data sources](docs/SOURCES.md), the [Sportbot audit](docs/SPORTBOT_AUDIT.md) and generated [coverage report](reports/coverage.json). Sportbot was inspected read-only; DrawBot does not import or depend on its checkout.
 
+## Refresh the no-account fixture schedule
+
+The optional **open-matchday** source supplies public 2026–27 CSV schedules for the three Phase 2 leagues without registration, API keys or payment. To download and validate all three schedules:
+
+```bat
+python -m drawbot fixtures --refresh --source open-matchday
+```
+
+The importer preserves the downloaded source bytes and checksum, maps team names against the verified Phase 2 history, reports unmatched names, and shows upcoming rows in the dashboard's **Scheduled fixtures** tab. It does not import bookmaker odds. The provider documents a fixed UTC+1 time convention rather than reliable league-local timezones, so DrawBot deliberately leaves UTC kickoff unset and keeps every imported row at PASS; the schedule can be tested and reviewed, but these rows cannot yet generate probabilities or be settled automatically. Verify kickoff times against official league/club sources before using a timezone-aware manual fixture CSV.
+
+**Data-use restriction:** open-matchday grants informational, non-commercial use only, with attribution to [open-matchday](https://github.com/oladeeayo/open-matchday). Its disclaimer says the data is provided without warranty and provider terms still apply. Do not use this source in a commercial product without obtaining the required permissions.
+
 ## Use real upcoming fixtures
 
 Open a Command Prompt in the DrawBot folder and activate its environment:
