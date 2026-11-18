@@ -7,15 +7,13 @@ as None so DrawBot cannot forecast or settle based on an assumed timezone.
 from __future__ import annotations
 
 import csv
-from datetime import datetime, timezone
-import hashlib
+from datetime import datetime
 import io
 from pathlib import Path
 import urllib.request
 
 from .data import ROOT, atomic_bytes, fixture_id, sha256, write_json
-from .fixtures import _now, _season, _cache_source
-from .leagues import LEAGUES
+from .fixtures import _now, _season
 from .primary_data import canonical_primary_team
 
 SOURCE_ROOT = "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data"
@@ -26,6 +24,17 @@ SOURCES = {
 }
 CACHE_PATH = ROOT / ".drawbot/fixtures.json"
 RAW_ROOT = ROOT / "data/raw/phase2/fixtures/open-matchday"
+
+
+def _parse_source_date(value: str):
+    """Accept ISO dates and common day-first CSV dates without guessing."""
+    value = (value or "").strip()
+    for date_format in ("%Y-%m-%d", "%d/%m/%Y", "%d/%m/%y"):
+        try:
+            return datetime.strptime(value, date_format).date()
+        except ValueError:
+            continue
+    raise ValueError("Invalid fixture date")
 
 
 def parse_open_matchday(content: bytes, league: str, known_teams, now=None):
@@ -42,13 +51,13 @@ def parse_open_matchday(content: bytes, league: str, known_teams, now=None):
     rows, exclusions, seen = [], [], set()
     for number, item in enumerate(reader, 2):
         try:
-            date = datetime.strptime(item["date"], "%Y-%m-%d").date()
+            date = _parse_source_date(item["date"])
             if date < reference.date():
                 continue
             clock = (item.get("time") or "").strip()
             if clock:
                 clock = datetime.strptime(clock, "%H:%M").strftime("%H:%M")
-            home_raw, away_raw = item["home"].strip(), item["away"].strip()
+            home_raw, away_raw = (item.get("home") or "").strip(), (item.get("away") or "").strip()
             if not home_raw or not away_raw:
                 raise ValueError("Missing home or away team")
             home_candidate = canonical_primary_team(league, home_raw)
